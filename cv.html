@@ -3,164 +3,301 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emre Güneş — CV</title>
+  <title>Emre Güneş — CV (Software Developer & Performance Advertiser)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    @page { size: A4; margin: 12mm; }
+    @page { size: A4; margin: 11mm 13mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       color: #0f172a;
-      background: #f1f5f9;
-      line-height: 1.45;
-      font-size: 10.5pt;
+      background: #050811;
+      line-height: 1.42;
+      font-size: 10pt;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Screen-only Dark Cohesive Toolbar */
+    .toolbar-wrap {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(5, 8, 17, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      padding: 12px 16px;
     }
     .toolbar {
       max-width: 210mm;
-      margin: 16px auto 0;
+      margin: 0 auto;
       display: flex;
-      justify-content: flex-end;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 10px;
     }
+    .tb-left, .tb-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      background: #4f46e5;
-      color: #fff;
-      border: none;
-      padding: 8px 16px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      cursor: pointer; text-decoration: none; border: 1px solid transparent; transition: .2s;
     }
-    .btn.secondary { background: #334155; }
+    .btn-primary { background: linear-gradient(135deg, #38bdf8, #818cf8); color: #030712; font-weight: 700; }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-ghost { background: rgba(255,255,255,0.06); color: #f8fafc; border-color: rgba(148,163,184,0.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.12); }
+    .lang-pill {
+      display: inline-flex; background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(148,163,184,0.2); border-radius: 999px; padding: 3px;
+    }
+    .lang-pill button {
+      border: none; background: transparent; color: #94a3b8;
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-pill button.active { background: #fff; color: #050811; }
+
+    /* Single-Column ATS Paper Sheet */
+    .page-shell { padding: 20px 14px 40px; }
     .page {
       max-width: 210mm;
       min-height: 297mm;
-      margin: 12px auto 32px;
-      background: #fff;
-      padding: 16mm 18mm;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 14mm 16mm;
+      border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
     }
-    header {
+
+    header.cv-head {
       border-bottom: 2px solid #0f172a;
-      padding-bottom: 10px;
-      margin-bottom: 14px;
+      padding-bottom: 9px;
+      margin-bottom: 12px;
     }
-    h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.5px; }
-    .subtitle { font-size: 11pt; color: #334155; font-weight: 600; margin-top: 2px; }
-    .contact { font-size: 9.2pt; color: #475569; margin-top: 6px; }
-    .contact a { color: #1d4ed8; text-decoration: none; }
-    section { margin-bottom: 13px; }
+    h1 { font-size: 21pt; font-weight: 800; letter-spacing: -0.5px; color: #0f172a; }
+    .subtitle { font-size: 10.5pt; color: #1e3a5f; font-weight: 700; margin-top: 2px; }
+    .contact { font-size: 9pt; color: #334155; margin-top: 6px; line-height: 1.5; }
+    .contact a { color: #1d4ed8; text-decoration: none; font-weight: 500; }
+    .contact a:hover { text-decoration: underline; }
+
+    section { margin-bottom: 11px; }
     h2 {
-      font-size: 10.5pt;
+      font-size: 10pt;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: #1e293b;
+      letter-spacing: 0.7px;
+      color: #0f172a;
       border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 3px;
-      margin-bottom: 7px;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
     }
-    .item { margin-bottom: 9px; }
-    .item-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 10.2pt; }
-    .item-sub { display: flex; justify-content: space-between; font-size: 9.5pt; color: #475569; font-style: italic; margin-bottom: 3px; }
+    .summary { font-size: 9.5pt; color: #1e293b; }
+    .item { margin-bottom: 8px; }
+    .item-header {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+      font-weight: 700; font-size: 9.8pt; color: #0f172a;
+    }
+    .item-sub {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+      font-size: 9pt; color: #475569; font-style: italic; margin-bottom: 3px;
+    }
     ul { padding-left: 16px; }
-    li { margin-bottom: 3px; font-size: 9.8pt; }
-    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; font-size: 9.6pt; }
+    li { margin-bottom: 3px; font-size: 9.4pt; color: #1e293b; }
+    .skill-line { font-size: 9.3pt; color: #1e293b; margin-bottom: 3px; }
+    code { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 8.8pt; color: #0f172a; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; }
+
+    @media (max-width: 640px) {
+      .page-shell { padding: 12px 8px 28px; }
+      .page { padding: 20px 16px; min-height: auto; border-radius: 12px; }
+      h1 { font-size: 18pt; }
+      .item-header, .item-sub { flex-direction: column; gap: 2px; }
+    }
+
     @media print {
-      body { background: #fff; }
-      .toolbar { display: none; }
-      .page { margin: 0; padding: 0; box-shadow: none; min-height: auto; }
+      body { background: #fff; font-size: 9.8pt; }
+      .toolbar-wrap { display: none !important; }
+      .page-shell { padding: 0; }
+      .page {
+        margin: 0; padding: 0; border-radius: 0;
+        box-shadow: none; min-height: auto; max-width: none;
+      }
+      code { background: transparent; padding: 0; }
     }
   </style>
 </head>
 <body>
-  <div class="toolbar">
-    <a href="index.html" class="btn secondary">← Back to Portfolio</a>
-    <button onclick="window.print()" class="btn">Print / Save as PDF</button>
+  <div class="toolbar-wrap">
+    <div class="toolbar">
+      <div class="tb-left">
+        <a href="index.html" class="btn btn-ghost" data-i18n="tb_back">← Back to Portfolio</a>
+      </div>
+      <div class="tb-right">
+        <div class="lang-pill" role="group" aria-label="CV Language">
+          <button id="btnEn" class="active" onclick="setLang('en')">EN</button>
+          <button id="btnTr" onclick="setLang('tr')">TR</button>
+        </div>
+        <button onclick="window.print()" class="btn btn-primary" data-i18n="tb_pdf">Print / Save as PDF</button>
+      </div>
+    </div>
   </div>
 
-  <div class="page">
-    <header>
-      <h1>EMRE GÜNEŞ</h1>
-      <div class="subtitle">Software Developer | Web Engineering, AI Automation &amp; Performance Marketing</div>
-      <div class="contact">
-        Alanya, Türkiye &nbsp;|&nbsp;
-        <a href="mailto:emrecan1.xy@gmail.com">emrecan1.xy@gmail.com</a> &nbsp;|&nbsp;
-        <a href="https://emregunessoftware.github.io">emregunessoftware.github.io</a> &nbsp;|&nbsp;
-        <a href="https://github.com/emregunessoftware">github.com/emregunessoftware</a> &nbsp;|&nbsp;
-        <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/">LinkedIn</a>
-      </div>
-    </header>
+  <div class="page-shell">
+    <main class="page">
+      <header class="cv-head">
+        <h1>EMRE GÜNEŞ</h1>
+        <div class="subtitle" data-i18n="sub">Software Developer &amp; Performance Marketing Specialist</div>
+        <div class="contact">
+          Alanya, Türkiye &nbsp;|&nbsp;
+          <a href="mailto:emrecan1.xy@gmail.com">emrecan1.xy@gmail.com</a> &nbsp;|&nbsp;
+          <a href="https://emregunessoftware.github.io">emregunessoftware.github.io</a> &nbsp;|&nbsp;
+          <a href="https://github.com/emregunessoftware">github.com/emregunessoftware</a> &nbsp;|&nbsp;
+          <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/">LinkedIn</a>
+        </div>
+      </header>
 
-    <section>
-      <h2>Profile</h2>
-      <p style="font-size: 9.8pt; color: #1e293b;">
-        Software Developer and university student at Alanya Alaaddin Keykubat University (ALKÜ) with prior Software Engineering coursework and hands-on commercial experience in web development, AI workflow automation, and performance marketing. Independent builder of responsive web applications, WhatsApp AI lead-qualification chatbots, and Meta/Google Ads campaigns. Actively focused on connecting Turkish university tech talent with European scientific conferences, hackathons, and startup ecosystems.
-      </p>
-    </section>
+      <section>
+        <h2 data-i18n="h_profile">Profile</h2>
+        <p class="summary" data-i18n="p_profile">
+          Software Developer and Performance Marketing Specialist based in Alanya, Türkiye, combining web engineering, AI workflow automation, and data-driven Meta &amp; Google Ads acquisition. Built and launched 6+ live commercial websites paired with automated WhatsApp lead systems and paid social/search campaigns. Actively focused on contributing technical and growth capabilities to European scientific conferences, hackathons, and international startup ecosystems.
+        </p>
+      </section>
 
-    <section>
-      <h2>Education</h2>
-      <div class="item">
-        <div class="item-header">
-          <span>Alanya Alaaddin Keykubat University (ALKÜ)</span>
-          <span>Alanya, Türkiye</span>
+      <section>
+        <h2 data-i18n="h_edu">Education</h2>
+        <div class="item">
+          <div class="item-header">
+            <span data-i18n="edu1_school">Alanya Alaaddin Keykubat University (ALKÜ)</span>
+            <span>Alanya, Türkiye</span>
+          </div>
+          <div class="item-sub">
+            <span data-i18n="edu1_deg">Software &amp; Technology Studies</span>
+            <span data-i18n="edu1_date">Active Student</span>
+          </div>
         </div>
-        <div class="item-sub">
-          <span>Software &amp; Technology Studies</span>
-          <span>Active Student</span>
+        <div class="item">
+          <div class="item-header">
+            <span data-i18n="edu2_school">Eastern Mediterranean University (EMU)</span>
+            <span>Famagusta</span>
+          </div>
+          <div class="item-sub">
+            <span data-i18n="edu2_deg">Software Engineering (Prior Coursework, Transferred to ALKÜ)</span>
+            <span data-i18n="edu2_date">2023 – 2026</span>
+          </div>
         </div>
-      </div>
-      <div class="item">
-        <div class="item-header">
-          <span>Eastern Mediterranean University (EMU)</span>
-          <span>Famagusta</span>
-        </div>
-        <div class="item-sub">
-          <span>Software Engineering (Prior Coursework, Transferred to ALKÜ)</span>
-          <span>Foundational Terms</span>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section>
-      <h2>Experience</h2>
-      <div class="item">
-        <div class="item-header">
-          <span>Independent Web Developer &amp; Performance Marketing Specialist</span>
-          <span>2024 – Present</span>
+      <section>
+        <h2 data-i18n="h_exp">Work Experience</h2>
+        <div class="item">
+          <div class="item-header">
+            <span data-i18n="exp1_role">Independent Software Developer &amp; Performance Advertiser</span>
+            <span data-i18n="exp1_date">2024 – Present</span>
+          </div>
+          <div class="item-sub">
+            <span data-i18n="exp1_sub">Commercial Web, Meta/Google Ads &amp; AI Automation</span>
+            <span>Alanya, Türkiye</span>
+          </div>
+          <ul>
+            <li data-i18n-html="exp1_b1"><strong>Lowered inbound lead cost by 18%</strong> (from 15.66 TRY to 12.89 TRY/lead across <strong>367+ verified Instagram DM leads in 14 days</strong>) by engineering 365-day audience exclusion shields, age/geo segmentation, day-parting schedules, and A/B video creative tests.</li>
+            <li data-i18n-html="exp1_b2">Designed, coded, and deployed <strong>6 live commercial websites</strong> (HTML5, CSS3, JavaScript, SEO structured data) integrated with Google/Meta Ads and 1-click WhatsApp conversion flows.</li>
+            <li data-i18n-html="exp1_b3">Built automated <strong>WhatsApp AI lead-qualification assistants</strong> and Python-assisted short-form video creative pipelines to respond to incoming ad traffic 24/7.</li>
+            <li data-i18n-html="exp1_b4">Managed multi-channel short-term rental occupancy across <strong>Airbnb, Booking.com, and local real estate portals</strong> for Mediterranean property owners on a pure performance-commission model.</li>
+          </ul>
         </div>
-        <div class="item-sub">
-          <span>Freelance &amp; Commercial Client Operations</span>
-          <span>Alanya, Türkiye</span>
-        </div>
+      </section>
+
+      <section>
+        <h2 data-i18n="h_proj">Projects</h2>
         <ul>
-          <li>Design and deploy responsive business websites, landing pages, and web interfaces using HTML5, Tailwind CSS, JavaScript, and GitHub Pages.</li>
-          <li>Architect and manage Meta (Facebook/Instagram) and Google Ads performance campaigns for real estate, hospitality, and local service businesses, driving qualified B2B and B2C leads.</li>
-          <li>Build custom WhatsApp AI chatbots and automated inquiry workflows to qualify international and domestic leads 24/7.</li>
-          <li>Manage multilingual digital visibility and short-term rental operations (Airbnb, Booking.com) for international clientele in the Mediterranean region.</li>
+          <li data-i18n-html="pr1"><strong>Live Client Web Deployments (6 Production Sites):</strong> Built and launched mobile-first commercial websites for <code>elivamoss.com.tr</code>, <code>elivadigital.com.tr</code>, <code>alanyaklimatemizligi.com</code>, <code>alanyaevtemizlik.com.tr</code>, <code>alanyacekicicilingir.com.tr</code>, and <code>ladyluks.com.tr</code>.</li>
+          <li data-i18n-html="pr2"><strong>AI Media &amp; Automation Workflows (Python):</strong> Developed local Python audio/video processing scripts and interactive HTML lead-tracking panels to accelerate ad creative iteration and campaign reporting.</li>
+          <li data-i18n-html="pr3"><strong>University Tech &amp; European Ecosystem Outreach:</strong> Active participant in Turkish university engineering and entrepreneurship communities, connecting students with European tech summits and scientific conferences.</li>
         </ul>
-      </div>
-    </section>
+      </section>
 
-    <section>
-      <h2>Selected Projects &amp; Community</h2>
-      <ul>
-        <li><strong>Live Commercial Web &amp; Ad Deployments:</strong> Built and launched production websites paired with Google/Meta Ads and WhatsApp lead capture for <code>elivamoss.com.tr</code>, <code>elivadigital.com.tr</code>, <code>alanyaklimatemizligi.com</code>, <code>alanyaevtemizlik.com.tr</code>, <code>alanyacekicicilingir.com.tr</code>, and <code>ladyluks.com.tr</code>.</li>
-        <li><strong>WhatsApp AI Lead &amp; Appointment Automation:</strong> Developed automated conversational flows integrated with paid social campaigns to capture, qualify, and route customer inquiries 24/7.</li>
-        <li><strong>University Tech Ecosystem &amp; European Outreach:</strong> Active participant in Turkish university engineering and entrepreneurship communities; focused on cross-border collaborations with European tech conferences and hackathons.</li>
-      </ul>
-    </section>
+      <section>
+        <h2 data-i18n="h_skills">Technical Skills</h2>
+        <div class="skill-line" data-i18n-html="sk1"><strong>Web &amp; Programming:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Python, Git, GitHub Pages, Technical SEO</div>
+        <div class="skill-line" data-i18n-html="sk2"><strong>Performance Marketing:</strong> Meta Ads Manager, Google Ads, Audience Segmentation, A/B Creative Testing, Conversion Tracking</div>
+        <div class="skill-line" data-i18n-html="sk3"><strong>AI &amp; Platforms:</strong> WhatsApp AI Automation, Prompt Engineering, Short-Form AI Video Production, Airbnb &amp; Booking.com Ops</div>
+      </section>
 
-    <section>
-      <h2>Technical Skills &amp; Languages</h2>
-      <div class="skills-grid">
-        <div><strong>Web &amp; Code:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Git, GitHub Pages</div>
-        <div><strong>Marketing:</strong> Meta Business Suite, Meta Ads, Google Ads, Lead Funnels, SEO</div>
-        <div><strong>Automation:</strong> WhatsApp AI Chatbots, Prompt Engineering, Workflow Automation</div>
-        <div><strong>Languages:</strong> Turkish (Native), English (Intermediate / B1–B2, Working)</div>
-      </div>
-    </section>
+      <section style="margin-bottom: 0;">
+        <h2 data-i18n="h_lang">Languages</h2>
+        <div class="skill-line" data-i18n-html="lang_line"><strong>Turkish:</strong> Native &nbsp;|&nbsp; <strong>English:</strong> Intermediate (B1–B2, Professional Working Proficiency)</div>
+      </section>
+    </main>
   </div>
+
+  <script>
+    const cvDict = {
+      en: {
+        title: "Emre Güneş — CV (Software Developer & Performance Advertiser)",
+        tb_back: "← Back to Portfolio", tb_pdf: "Print / Save as PDF",
+        sub: "Software Developer & Performance Marketing Specialist",
+        h_profile: "Profile",
+        p_profile: "Software Developer and Performance Marketing Specialist based in Alanya, Türkiye, combining web engineering, AI workflow automation, and data-driven Meta & Google Ads acquisition. Built and launched 6+ live commercial websites paired with automated WhatsApp lead systems and paid social/search campaigns. Actively focused on contributing technical and growth capabilities to European scientific conferences, hackathons, and international startup ecosystems.",
+        h_edu: "Education",
+        edu1_school: "Alanya Alaaddin Keykubat University (ALKÜ)", edu1_deg: "Software & Technology Studies", edu1_date: "Active Student",
+        edu2_school: "Eastern Mediterranean University (EMU)", edu2_deg: "Software Engineering (Prior Coursework, Transferred to ALKÜ)", edu2_date: "2023 – 2026",
+        h_exp: "Work Experience",
+        exp1_role: "Independent Software Developer & Performance Advertiser", exp1_date: "2024 – Present", exp1_sub: "Commercial Web, Meta/Google Ads & AI Automation",
+        exp1_b1: "<strong>Lowered inbound lead cost by 18%</strong> (from 15.66 TRY to 12.89 TRY/lead across <strong>367+ verified Instagram DM leads in 14 days</strong>) by engineering 365-day audience exclusion shields, age/geo segmentation, day-parting schedules, and A/B video creative tests.",
+        exp1_b2: "Designed, coded, and deployed <strong>6 live commercial websites</strong> (HTML5, CSS3, JavaScript, SEO structured data) integrated with Google/Meta Ads and 1-click WhatsApp conversion flows.",
+        exp1_b3: "Built automated <strong>WhatsApp AI lead-qualification assistants</strong> and Python-assisted short-form video creative pipelines to respond to incoming ad traffic 24/7.",
+        exp1_b4: "Managed multi-channel short-term rental occupancy across <strong>Airbnb, Booking.com, and local real estate portals</strong> for Mediterranean property owners on a pure performance-commission model.",
+        h_proj: "Projects",
+        pr1: "<strong>Live Client Web Deployments (6 Production Sites):</strong> Built and launched mobile-first commercial websites for <code>elivamoss.com.tr</code>, <code>elivadigital.com.tr</code>, <code>alanyaklimatemizligi.com</code>, <code>alanyaevtemizlik.com.tr</code>, <code>alanyacekicicilingir.com.tr</code>, and <code>ladyluks.com.tr</code>.",
+        pr2: "<strong>AI Media &amp; Automation Workflows (Python):</strong> Developed local Python audio/video processing scripts and interactive HTML lead-tracking panels to accelerate ad creative iteration and campaign reporting.",
+        pr3: "<strong>University Tech &amp; European Ecosystem Outreach:</strong> Active participant in Turkish university engineering and entrepreneurship communities, connecting students with European tech summits and scientific conferences.",
+        h_skills: "Technical Skills",
+        sk1: "<strong>Web &amp; Programming:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Python, Git, GitHub Pages, Technical SEO",
+        sk2: "<strong>Performance Marketing:</strong> Meta Ads Manager, Google Ads, Audience Segmentation, A/B Creative Testing, Conversion Tracking",
+        sk3: "<strong>AI &amp; Platforms:</strong> WhatsApp AI Automation, Prompt Engineering, Short-Form AI Video Production, Airbnb &amp; Booking.com Ops",
+        h_lang: "Languages",
+        lang_line: "<strong>Turkish:</strong> Native &nbsp;|&nbsp; <strong>English:</strong> Intermediate (B1–B2, Professional Working Proficiency)"
+      },
+      tr: {
+        title: "Emre Güneş — Özgeçmiş (Dijital Reklamcı & Yazılım Geliştirici)",
+        tb_back: "← Portfolyoya Dön", tb_pdf: "Yazdır / PDF Kaydet",
+        sub: "Dijital Reklamcı & Yazılım Geliştirici",
+        h_profile: "Profil",
+        p_profile: "Alanya merkezli Dijital Reklamcı ve Yazılım Geliştirici. Web yazılımı, yapay zeka otomasyonu ve veri odaklı Instagram (Meta) & Google Ads müşteri kazanım sistemlerini tek çatıda birleştiriyorum. 6'dan fazla canlı ticari web sitesi, 7/24 çalışan WhatsApp AI asistanları ve yüksek dönüşümlü reklam kampanyaları kurdum. 2027'de Avrupa teknoloji konferansları ve uluslararası dijital projelerde aktif rol alıyorum.",
+        h_edu: "Eğitim",
+        edu1_school: "Alanya Alaaddin Keykubat Üniversitesi (ALKÜ)", edu1_deg: "Yazılım & Teknoloji Eğitimi", edu1_date: "Aktif Öğrenci",
+        edu2_school: "Doğu Akdeniz Üniversitesi (DAÜ)", edu2_deg: "Yazılım Mühendisliği (Önceki Dönemler, ALKÜ'ye Geçiş)", edu2_date: "2023 – 2026",
+        h_exp: "İş Deneyimi",
+        exp1_role: "Bağımsız Dijital Reklamcı & Yazılım Geliştirici", exp1_date: "2024 – Günümüz", exp1_sub: "Ticari Web Siteleri, Meta/Google Ads & AI Otomasyon",
+        exp1_b1: "<strong>Müşteri başı reklam maliyetini %18 düşürdüm</strong> (14 günde <strong>367+ doğrulanmış Instagram DM talebinde</strong> 15,66 ₺ → 12,89 ₺/talep); 365 günlük hariç tutma kalkanı, yaş/konum segmentasyonu, gün-saat planlaması ve A/B video testi uyguladım.",
+        exp1_b2: "Google/Meta reklamları ve tek tıkla WhatsApp randevu akışıyla entegre <strong>6 canlı ticari web sitesi</strong> (HTML5, CSS3, JavaScript, SEO) geliştirip yayına aldım.",
+        exp1_b3: "Reklamlardan gelen talepleri 7/24 karşılayan <strong>WhatsApp AI müşteri asistanları</strong> ve Python destekli kısa video reklam üretim akışları kurdum.",
+        exp1_b4: "Alanya'daki ev sahipleri için <strong>Airbnb, Booking.com ve emlak portalları</strong> üzerinden sıfır ön ücretli, performans komisyonlu doluluk ve müşteri operasyonu yönettim.",
+        h_proj: "Projeler",
+        pr1: "<strong>Canlı Müşteri Web Siteleri (6 Yayında Site):</strong> <code>elivamoss.com.tr</code>, <code>elivadigital.com.tr</code>, <code>alanyaklimatemizligi.com</code>, <code>alanyaevtemizlik.com.tr</code>, <code>alanyacekicicilingir.com.tr</code> ve <code>ladyluks.com.tr</code> projelerini yayına aldım.",
+        pr2: "<strong>AI Medya &amp; Otomasyon Araçları (Python):</strong> Reklam kreatif üretimini ve kampanya takibini hızlandıran yerel Python ses/video scriptleri ve özel HTML takip panelleri geliştirdim.",
+        pr3: "<strong>Üniversite Teknoloji &amp; Avrupa Ağı:</strong> Türkiye'deki üniversite geliştirici ve girişimcilik topluluklarında aktif rol alarak Avrupa teknoloji zirveleriyle uluslararası iş birlikleri yürütüyorum.",
+        h_skills: "Teknik Yetkinlikler",
+        sk1: "<strong>Web &amp; Yazılım:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Python, Git, GitHub Pages, Teknik SEO",
+        sk2: "<strong>Performans Reklamcılığı:</strong> Meta Ads Manager, Google Ads, Hedef Kitle Segmentasyonu, A/B Video Testi, Dönüşüm Takibi",
+        sk3: "<strong>Yapay Zeka &amp; Platformlar:</strong> WhatsApp AI Otomasyon, Prompt Mühendisliği, AI Video Reklam Üretimi, Airbnb &amp; Booking.com",
+        h_lang: "Diller",
+        lang_line: "<strong>Türkçe:</strong> Anadil &nbsp;|&nbsp; <strong>İngilizce:</strong> Orta-İleri (B1–B2, Profesyonel Çalışma Seviyesi)"
+      }
+    };
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.title = cvDict[l].title;
+      document.getElementById('btnEn').classList.toggle('active', l === 'en');
+      document.getElementById('btnTr').classList.toggle('active', l === 'tr');
+      const d = cvDict[l];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (d[k]) el.textContent = d[k];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const k = el.getAttribute('data-i18n-html');
+        if (d[k]) el.innerHTML = d[k];
+      });
+    }
+  </script>
 </body>
 </html>
