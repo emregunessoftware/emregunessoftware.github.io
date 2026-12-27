@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emre Güneş — CV</title>
+  <style>
+    @page { size: A4; margin: 12mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #0f172a;
+      background: #f1f5f9;
+      line-height: 1.45;
+      font-size: 10.5pt;
+    }
+    .toolbar {
+      max-width: 210mm;
+      margin: 16px auto 0;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      background: #4f46e5;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn.secondary { background: #334155; }
+    .page {
+      max-width: 210mm;
+      min-height: 297mm;
+      margin: 12px auto 32px;
+      background: #fff;
+      padding: 16mm 18mm;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.5px; }
+    .subtitle { font-size: 11pt; color: #334155; font-weight: 600; margin-top: 2px; }
+    .contact { font-size: 9.2pt; color: #475569; margin-top: 6px; }
+    .contact a { color: #1d4ed8; text-decoration: none; }
+    section { margin-bottom: 13px; }
+    h2 {
+      font-size: 10.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #1e293b;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+    .item { margin-bottom: 9px; }
+    .item-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 10.2pt; }
+    .item-sub { display: flex; justify-content: space-between; font-size: 9.5pt; color: #475569; font-style: italic; margin-bottom: 3px; }
+    ul { padding-left: 16px; }
+    li { margin-bottom: 3px; font-size: 9.8pt; }
+    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; font-size: 9.6pt; }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .page { margin: 0; padding: 0; box-shadow: none; min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn secondary">← Back to Portfolio</a>
+    <button onclick="window.print()" class="btn">Print / Save as PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>EMRE GÜNEŞ</h1>
+      <div class="subtitle">Computer Programming Student | Web Developer, AI Automation &amp; Performance Marketing</div>
+      <div class="contact">
+        Alanya, Antalya, Türkiye &nbsp;|&nbsp;
+        <a href="mailto:emrecan1.xy@gmail.com">emrecan1.xy@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://emregunessoftware.github.io">emregunessoftware.github.io</a> &nbsp;|&nbsp;
+        <a href="https://github.com/emregunessoftware">github.com/emregunessoftware</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/">LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p style="font-size: 9.8pt; color: #1e293b;">
+        Computer Programming student at Alanya Alaaddin Keykubat University (ALKÜ) with prior Software Engineering coursework and hands-on commercial experience in web development, AI workflow automation, and performance marketing. Independent builder of responsive web applications, WhatsApp AI lead-qualification chatbots, and Meta/Google Ads campaigns. Actively focused on connecting Turkish university tech talent with European scientific conferences, hackathons, and startup ecosystems.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Alanya Alaaddin Keykubat University (ALKÜ) — ALTSO Vocational School</span>
+          <span>Alanya, Türkiye</span>
+        </div>
+        <div class="item-sub">
+          <span>Associate Degree in Computer Programming</span>
+          <span>Active Student</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>Eastern Mediterranean University (EMU)</span>
+          <span>Famagusta</span>
+        </div>
+        <div class="item-sub">
+          <span>Software Engineering (Prior Coursework, Transferred to ALKÜ)</span>
+          <span>Foundational Terms</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Independent Web Developer &amp; Performance Marketing Specialist</span>
+          <span>2024 – Present</span>
+        </div>
+        <div class="item-sub">
+          <span>Freelance &amp; Commercial Client Operations</span>
+          <span>Antalya, Türkiye</span>
+        </div>
+        <ul>
+          <li>Design and deploy responsive business websites, landing pages, and web interfaces using HTML5, Tailwind CSS, JavaScript, and GitHub Pages.</li>
+          <li>Architect and manage Meta (Facebook/Instagram) and Google Ads performance campaigns for real estate, hospitality, and local service businesses, driving qualified B2B and B2C leads.</li>
+          <li>Build custom WhatsApp AI chatbots and automated inquiry workflows to qualify international and domestic leads 24/7.</li>
+          <li>Manage multilingual digital visibility and short-term rental operations (Airbnb, Booking.com) for international clientele in the Mediterranean region.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects &amp; Community</h2>
+      <ul>
+        <li><strong>Güneş Climate Service Web Showcase:</strong> Built a mobile-first service website integrated with local Google/Meta ad funnels and direct WhatsApp booking workflows (<code>github.com/emregunessoftware/gunes-klima</code>).</li>
+        <li><strong>WhatsApp AI Lead &amp; Appointment Automation:</strong> Developed automated conversational funnels integrated with paid social campaigns to capture, qualify, and route customer inquiries.</li>
+        <li><strong>University Tech Ecosystem &amp; European Outreach:</strong> Active participant in Turkish university engineering and innovation communities; focused on building cross-border collaborations with European tech conferences and hackathons.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Skills &amp; Languages</h2>
+      <div class="skills-grid">
+        <div><strong>Web &amp; Code:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Git, GitHub Pages</div>
+        <div><strong>Marketing:</strong> Meta Business Suite, Meta Ads, Google Ads, Lead Funnels, SEO</div>
+        <div><strong>Automation:</strong> WhatsApp AI Chatbots, Prompt Engineering, Workflow Automation</div>
+        <div><strong>Languages:</strong> Turkish (Native), English (Intermediate / B1–B2, Working)</div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
