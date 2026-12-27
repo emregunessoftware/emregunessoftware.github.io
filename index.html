@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emre Güneş — Web Developer, AI Automation & Performance Marketing</title>
-  <meta name="description" content="Emre Güneş — Computer Programming student at Alanya Alaaddin Keykubat University (ALKÜ). Independent Web Developer, AI WhatsApp Automation Builder, and Meta & Google Ads Performance Marketer." />
+  <title>Emre Güneş — Software Developer, AI Automation & Performance Marketing</title>
+  <meta name="description" content="Emre Güneş — Software Developer, Web Engineer, AI Automation Builder, and Performance Marketing Specialist based in Antalya, Türkiye." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://emregunessoftware.github.io/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Emre Güneş — Web Developer, AI Automation & Performance Marketing" />
-  <meta property="og:description" content="Building fast web applications, WhatsApp AI automation workflows, and high-converting Meta & Google Ads funnels." />
+  <meta property="og:title" content="Emre Güneş — Software Developer & Digital Growth Specialist" />
+  <meta property="og:description" content="Custom web applications, WhatsApp AI automation systems, and high-converting Meta & Google Ads lead funnels." />
   <meta property="og:url" content="https://emregunessoftware.github.io/" />
   <script type="application/ld+json">
   {
@@ -18,7 +18,7 @@
     "name": "Emre Güneş",
     "url": "https://emregunessoftware.github.io/",
     "email": "mailto:emrecan1.xy@gmail.com",
-    "jobTitle": "Web Developer & Performance Marketing Specialist",
+    "jobTitle": "Software Developer & Digital Growth Specialist",
     "affiliation": {
       "@type": "CollegeOrUniversity",
       "name": "Alanya Alaaddin Keykubat University (ALKÜ)"
@@ -35,356 +35,619 @@
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Inter', sans-serif; }
-    .glass {
-      background: rgba(255, 255, 255, 0.03);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+    :root {
+      --navy: #123a5e;
+      --navy-dark: #0b2239;
+      --navy-2: #1c507d;
+      --ink: #0f2033;
+      --body: #3f4d63;
+      --muted: #6b7a90;
+      --accent: #2e6fa8;
+      --accent-d: #245b8c;
+      --emerald: #0f9d76;
+      --line: #e6ebf2;
+      --bg: #ffffff;
+      --soft: #f5f8fb;
+      --radius: 14px;
+      --max: 1160px;
     }
-    .glass:hover {
-      border-color: rgba(99, 102, 241, 0.35);
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--body);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
-    .grid-bg {
-      background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
-      background-size: 28px 28px;
+    a { text-decoration: none; color: inherit; }
+    h1, h2, h3, h4 { color: var(--ink); line-height: 1.18; font-weight: 800; letter-spacing: -0.02em; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-weight: 600; font-size: 14.5px; padding: 12px 22px; border-radius: 10px;
+      cursor: pointer; transition: all .2s ease; border: 1.5px solid transparent;
+    }
+    .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(46,111,168,.22); }
+    .btn-primary:hover { background: var(--accent-d); transform: translateY(-1px); }
+    .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+    .btn-ghost:hover { border-color: var(--navy); color: var(--navy); transform: translateY(-1px); }
+    .btn-light { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.28); }
+    .btn-light:hover { background: rgba(255,255,255,.22); }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(255,255,255,.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--ink); }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 9px;
+      background: linear-gradient(135deg, var(--navy), var(--accent));
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800;
+    }
+    .brand .dot { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 14px; font-weight: 600; color: var(--body); }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .lang-btn {
+      padding: 7px 13px; border-radius: 8px; border: 1.5px solid var(--line);
+      background: var(--soft); color: var(--ink); font-size: 12.5px; font-weight: 700;
+      cursor: pointer; transition: .2s;
+    }
+    .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 78px 0 64px;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(46,111,168,.10), transparent 42%),
+        radial-gradient(circle at 12% 85%, rgba(18,58,94,.06), transparent 40%),
+        #ffffff;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+      color: var(--accent); margin-bottom: 14px;
+    }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #edf5fc; border: 1px solid #d1e4f6; color: var(--navy);
+      padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); }
+    .hero h1 { font-size: clamp(34px, 4.4vw, 54px); margin-bottom: 18px; }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+    .hero-lead { font-size: 17px; color: var(--body); max-width: 560px; margin-bottom: 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; color: var(--muted); font-weight: 500; }
+
+    /* Hero Visual Ecosystem Card */
+    .eco-card {
+      background: linear-gradient(155deg, var(--navy-dark) 0%, var(--navy) 55%, var(--navy-2) 100%);
+      border-radius: 20px; padding: 26px; color: #fff;
+      box-shadow: 0 28px 65px rgba(11,34,57,.22);
+      position: relative; overflow: hidden;
+    }
+    .eco-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .eco-dots { display: flex; gap: 6px; }
+    .eco-dots span { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.28); }
+    .eco-tag { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: rgba(255,255,255,.12); padding: 4px 10px; border-radius: 999px; color: #dbeafe; }
+    .eco-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+    .eco-box {
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12);
+      border-radius: 12px; padding: 14px; transition: .2s;
+    }
+    .eco-box:hover { background: rgba(255,255,255,.13); transform: translateY(-2px); }
+    .eco-val { font-size: 20px; font-weight: 800; color: #fff; }
+    .eco-lbl { font-size: 11.5px; color: #cbd5e1; margin-top: 2px; }
+    .eco-list { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; padding: 14px; }
+    .eco-row { display: flex; justify-content: space-between; align-items: center; padding: 7px 0; font-size: 12.5px; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .eco-row:last-child { border-bottom: none; }
+    .badge-ok { background: rgba(15,157,118,.22); color: #6ee7b7; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+
+    /* Quick Services Bar */
+    .qsb { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 24px 0; }
+    .qsb-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .qsb-title { font-size: 14px; font-weight: 700; color: var(--ink); }
+    .qsb-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .qsb-pill {
+      background: #fff; border: 1px solid var(--line); border-radius: 999px;
+      padding: 8px 16px; font-size: 13px; font-weight: 600; color: var(--navy);
+      transition: .2s;
+    }
+    .qsb-pill:hover { border-color: var(--accent); background: #edf5fc; transform: translateY(-1px); }
+
+    /* Sections */
+    section { padding: 80px 0; }
+    section.soft { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 660px; margin-bottom: 42px; }
+    .sec-head h2 { font-size: clamp(26px, 3.2vw, 38px); margin-bottom: 12px; }
+    .sec-head p { font-size: 16px; color: var(--body); }
+
+    /* Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .scard {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 28px; transition: all .25s ease;
+    }
+    .scard:hover { box-shadow: 0 18px 40px rgba(11,34,57,.08); transform: translateY(-4px); border-color: #cbd8e8; }
+    .scard-num {
+      width: 38px; height: 38px; border-radius: 10px; background: #edf5fc; color: var(--navy);
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .scard h3 { font-size: 19px; margin-bottom: 10px; }
+    .scard p { font-size: 14.5px; color: var(--body); }
+
+    /* Project Cards */
+    .pcard {
+      background: #fff; border: 1px solid var(--line); border-radius: 16px;
+      padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+      transition: all .25s ease;
+    }
+    .pcard:hover { box-shadow: 0 18px 40px rgba(11,34,57,.10); transform: translateY(-4px); border-color: #cbd8e8; }
+    .pcard-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .pcard-tag { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: #edf5fc; color: var(--navy); padding: 5px 11px; border-radius: 999px; }
+    .pcard-year { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+    .pcard h3 { font-size: 20px; margin-bottom: 10px; }
+    .pcard p { font-size: 14.5px; color: var(--body); margin-bottom: 18px; }
+    .pcard-foot { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; font-weight: 700; color: var(--accent); }
+    .pcard-foot a:hover { text-decoration: underline; }
+
+    /* Process */
+    .step-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .step-idx { font-size: 12px; font-weight: 800; color: var(--accent); letter-spacing: .08em; margin-bottom: 8px; }
+    .step h4 { font-size: 16px; margin-bottom: 8px; }
+    .step p { font-size: 13.5px; color: var(--body); }
+
+    /* About & Education */
+    .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: start; }
+    .edu-card { background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-bottom: 14px; }
+    .edu-card h4 { font-size: 16px; margin-bottom: 4px; }
+    .edu-card p { font-size: 13.5px; color: var(--muted); }
+
+    /* FAQ */
+    .faq-item { background: #fff; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+    .faq-q {
+      width: 100%; text-align: left; background: none; border: none; padding: 18px 22px;
+      font-size: 15.5px; font-weight: 700; color: var(--ink); cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .faq-a { display: none; padding: 0 22px 18px; font-size: 14.5px; color: var(--body); }
+    .faq-item.open .faq-a { display: block; }
+
+    /* CTA Band */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, var(--navy-2) 100%);
+      border-radius: 22px; padding: 52px 44px; color: #fff;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px;
+    }
+    .cta-band h2 { color: #fff; font-size: clamp(24px, 3vw, 34px); margin-bottom: 10px; }
+    .cta-band p { color: #cbd5e1; max-width: 560px; font-size: 15.5px; }
+
+    footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13px; color: var(--muted); }
+    .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .grid-2, .step-grid, .about-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .cta-band { padding: 36px 24px; }
     }
   </style>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+<body>
 
   <!-- Header -->
-  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/85 backdrop-blur-md">
-    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-      <a href="#" class="flex items-center gap-2.5 text-lg font-extrabold tracking-tight text-white">
-        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-xs font-bold text-white">EG</span>
-        <span>Emre Güneş<span class="text-indigo-400">.</span></span>
+  <header>
+    <div class="wrap nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-badge">EG</span>
+        <span>Emre Güneş<span class="dot">.</span></span>
       </a>
-      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
-        <a href="#capabilities" data-i18n="nav_capabilities" class="transition hover:text-white">Capabilities</a>
-        <a href="#projects" data-i18n="nav_projects" class="transition hover:text-white">Projects</a>
-        <a href="#education" data-i18n="nav_education" class="transition hover:text-white">Education</a>
-        <a href="cv.html" data-i18n="nav_cv" class="transition hover:text-indigo-400">1-Page CV</a>
-        <a href="#contact" data-i18n="nav_contact" class="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-500">Contact</a>
+      <nav class="nav-links">
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#process" data-i18n="nav_process">Process</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="cv.html" data-i18n="nav_cv">1-Page CV</a>
       </nav>
-      <div class="flex items-center gap-2">
-        <button id="langToggle" onclick="toggleLang()" class="rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:bg-white/10">
-          TR / EN
-        </button>
+      <div class="nav-right">
+        <button class="lang-btn" onclick="toggleLang()" id="langBtn">TR / EN</button>
+        <a href="#contact" class="btn btn-primary" style="padding: 9px 16px; font-size: 13.5px;" data-i18n="nav_cta">Contact</a>
       </div>
     </div>
   </header>
 
   <!-- Hero -->
-  <section class="grid-bg relative overflow-hidden py-24 sm:py-32">
-    <div class="pointer-events-none absolute -top-28 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-indigo-600/20 blur-3xl"></div>
-    <div class="mx-auto max-w-5xl px-6">
-      <div class="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-1.5 text-xs font-medium text-indigo-300">
-        <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-400"></span>
-        <span data-i18n="hero_badge">Open to European Tech Conferences, Student Volunteer Roles &amp; Digital Collaborations</span>
-      </div>
-      <h1 class="mt-6 max-w-3xl text-4xl font-extrabold tracking-tight text-white sm:text-6xl" data-i18n-html="hero_title">
-        Web Developer, AI Automation Builder &amp; <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Performance Marketer</span>
-      </h1>
-      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300" data-i18n-html="hero_desc">
-        I am <strong>Emre Güneş</strong>, a Computer Programming student at Alanya Alaaddin Keykubat University (ALKÜ) based in Antalya, Türkiye. I build responsive web applications, WhatsApp AI lead automation systems, and high-converting Meta &amp; Google Ads campaigns for local and international businesses.
-      </p>
-      <div class="mt-9 flex flex-wrap items-center gap-3.5">
-        <a href="#contact" data-i18n="cta_contact" class="rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-600/25 transition hover:bg-indigo-500">
-          Get in Touch
-        </a>
-        <a href="cv.html" data-i18n="cta_cv" class="rounded-xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
-          View / Download 1-Page CV
-        </a>
-        <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-5 py-3 text-sm font-medium text-slate-300 transition hover:border-white/30 hover:text-white">
-          GitHub ↗
-        </a>
-        <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-5 py-3 text-sm font-medium text-slate-300 transition hover:border-white/30 hover:text-white">
-          LinkedIn ↗
-        </a>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span data-i18n="hero_badge">Available for European Tech Conferences, Partnerships &amp; Software Projects</span>
+        </div>
+        <h1 data-i18n-html="hero_title">Software &amp; growth.<br><em>Built to perform.</em></h1>
+        <p class="hero-lead" data-i18n-html="hero_lead">
+          I'm <strong>Emre Güneş</strong> — a Software Developer &amp; Digital Growth Specialist in Antalya, Türkiye. I build custom web applications, WhatsApp AI automation systems, and high-converting Meta &amp; Google Ads funnels.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary" data-i18n="cta_start">Start a Conversation →</a>
+          <a href="cv.html" class="btn btn-ghost" data-i18n="cta_cv">View / Download 1-Page CV</a>
+          <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span data-i18n="meta_loc">📍 Alanya / Antalya, Türkiye</span>
+          <span data-i18n="meta_role">💻 Software Developer &amp; AI Automation</span>
+          <span data-i18n="meta_eu">🌍 EU &amp; TR Tech Ecosystem</span>
+        </div>
       </div>
 
-      <!-- Highlights -->
-      <div class="mt-16 grid grid-cols-2 gap-4 sm:grid-cols-4">
-        <div class="glass rounded-2xl p-5 transition">
-          <div class="text-2xl font-bold text-white">Web Apps</div>
-          <div class="mt-1 text-xs text-slate-400" data-i18n="stat_1">HTML5, Tailwind CSS, JS &amp; Modern UI</div>
+      <!-- Visual Ecosystem Panel -->
+      <div class="eco-card" aria-label="Software and performance dashboard showcase">
+        <div class="eco-top">
+          <div class="eco-dots"><span></span><span></span><span></span></div>
+          <span class="eco-tag" data-i18n="eco_tag">Live Capabilities</span>
         </div>
-        <div class="glass rounded-2xl p-5 transition">
-          <div class="text-2xl font-bold text-white">Meta &amp; Google</div>
-          <div class="mt-1 text-xs text-slate-400" data-i18n="stat_2">B2B / B2C Lead-Gen Ad Funnels</div>
+        <div class="eco-metrics">
+          <div class="eco-box">
+            <div class="eco-val">Web &amp; UI</div>
+            <div class="eco-lbl" data-i18n="eco_m1">Fast, SEO-Ready Architectures</div>
+          </div>
+          <div class="eco-box">
+            <div class="eco-val">Meta &amp; Google</div>
+            <div class="eco-lbl" data-i18n="eco_m2">B2B / B2C Lead Funnels</div>
+          </div>
         </div>
-        <div class="glass rounded-2xl p-5 transition">
-          <div class="text-2xl font-bold text-white">AI Chatbots</div>
-          <div class="mt-1 text-xs text-slate-400" data-i18n="stat_3">24/7 WhatsApp &amp; Workflow Automation</div>
-        </div>
-        <div class="glass rounded-2xl p-5 transition">
-          <div class="text-2xl font-bold text-white">EU &amp; TR</div>
-          <div class="mt-1 text-xs text-slate-400" data-i18n="stat_4">Tech Summits &amp; Student Communities</div>
+        <div class="eco-list">
+          <div class="eco-row">
+            <span data-i18n="eco_r1">WhatsApp AI Lead Assistants</span>
+            <span class="badge-ok">24/7 Active</span>
+          </div>
+          <div class="eco-row">
+            <span data-i18n="eco_r2">Custom Landing &amp; Business Sites</span>
+            <span class="badge-ok">Production</span>
+          </div>
+          <div class="eco-row">
+            <span data-i18n="eco_r3">Multilingual EU / TR Ad Campaigns</span>
+            <span class="badge-ok">Conversion</span>
+          </div>
+          <div class="eco-row">
+            <span data-i18n="eco_r4">Conference &amp; Community Tech Ops</span>
+            <span class="badge-ok">2027 Ready</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Capabilities -->
-  <section id="capabilities" class="border-t border-white/10 py-20">
-    <div class="mx-auto max-w-5xl px-6">
-      <h2 class="text-xs font-semibold uppercase tracking-widest text-indigo-400" data-i18n="cap_eyebrow">Core Capabilities</h2>
-      <h3 class="mt-2 text-3xl font-bold text-white" data-i18n="cap_heading">Bridging Software Engineering with Measurable Growth</h3>
-      <div class="mt-10 grid gap-6 md:grid-cols-3">
-        <div class="glass rounded-2xl p-6 transition">
-          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-300 font-bold">01</div>
-          <div class="text-lg font-semibold text-white" data-i18n="cap_1_title">Frontend &amp; Web Engineering</div>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cap_1_desc">
-            Designing and shipping fast, mobile-first business websites, landing pages, and web interfaces with clean HTML5, Tailwind CSS, JavaScript, and SEO structured data.
-          </p>
-        </div>
-        <div class="glass rounded-2xl p-6 transition">
-          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-300 font-bold">02</div>
-          <div class="text-lg font-semibold text-white" data-i18n="cap_2_title">Performance Marketing</div>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cap_2_desc">
-            Full-funnel Meta (Facebook/Instagram) and Google Ads campaign setup, audience targeting, retargeting, and conversion optimization for real estate, hospitality, and service brands.
-          </p>
-        </div>
-        <div class="glass rounded-2xl p-6 transition">
-          <div class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300 font-bold">03</div>
-          <div class="text-lg font-semibold text-white" data-i18n="cap_3_title">AI &amp; WhatsApp Automation</div>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="cap_3_desc">
-            Developing automated WhatsApp AI assistants, lead qualification flows, and booking pipelines that connect directly to paid ad campaigns for instant 24/7 customer response.
-          </p>
-        </div>
+  <!-- Quick Services Bar -->
+  <div class="qsb">
+    <div class="wrap qsb-inner">
+      <span class="qsb-title" data-i18n="qsb_title">Focus areas &amp; direct collaboration tracks:</span>
+      <div class="qsb-pills">
+        <a href="#services" class="qsb-pill" data-i18n="qsb_1">Web Development</a>
+        <a href="#services" class="qsb-pill" data-i18n="qsb_2">Meta &amp; Google Ads</a>
+        <a href="#services" class="qsb-pill" data-i18n="qsb_3">WhatsApp AI Bots</a>
+        <a href="#projects" class="qsb-pill" data-i18n="qsb_4">Client Showcases</a>
+        <a href="cv.html" class="qsb-pill" data-i18n="qsb_5">1-Page PDF CV</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="srv_eyebrow">Core Capabilities</div>
+        <h2 data-i18n-html="srv_title">Clean design.<br>Reliable software.</h2>
+        <p data-i18n="srv_desc">Combining hands-on software engineering with performance marketing so every website and automation system generates measurable results.</p>
+      </div>
+      <div class="grid-3">
+        <article class="scard">
+          <div class="scard-num">01</div>
+          <h3 data-i18n="s1_t">Web &amp; Interface Development</h3>
+          <p data-i18n="s1_d">Responsive corporate websites, high-speed landing pages, and clean web applications engineered with HTML5, modern CSS, JavaScript, and structured SEO.</p>
+        </article>
+        <article class="scard">
+          <div class="scard-num">02</div>
+          <h3 data-i18n="s2_t">Performance Marketing</h3>
+          <p data-i18n="s2_d">End-to-end Meta (Facebook/Instagram) and Google Ads campaign architecture, retargeting pipelines, and B2B/B2C lead generation for local and international clients.</p>
+        </article>
+        <article class="scard">
+          <div class="scard-num">03</div>
+          <h3 data-i18n="s3_t">AI &amp; WhatsApp Automation</h3>
+          <p data-i18n="s3_d">Custom WhatsApp AI chatbots and automated booking/qualification workflows that respond to incoming ad leads in seconds and run 24/7.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="border-t border-white/10 py-20">
-    <div class="mx-auto max-w-5xl px-6">
-      <h2 class="text-xs font-semibold uppercase tracking-widest text-indigo-400" data-i18n="proj_eyebrow">Selected Work</h2>
-      <h3 class="mt-2 text-3xl font-bold text-white" data-i18n="proj_heading">Projects &amp; Live Operations</h3>
-      <div class="mt-10 grid gap-6 md:grid-cols-2">
-
-        <div class="glass flex flex-col justify-between rounded-2xl p-6 transition">
+  <section id="projects" class="soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="proj_eyebrow">Selected Work</div>
+        <h2 data-i18n-html="proj_title">From idea to production.<br>Selected projects.</h2>
+        <p data-i18n="proj_desc">Real-world websites, AI lead systems, and international digital operations built and deployed for commercial partners.</p>
+      </div>
+      <div class="grid-2">
+        <article class="pcard">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-md bg-indigo-500/15 px-2.5 py-1 text-xs font-medium text-indigo-300">Web &amp; Local SEO</span>
-              <span class="text-xs text-slate-400">2026</span>
+            <div class="pcard-top">
+              <span class="pcard-tag">Web &amp; Local SEO</span>
+              <span class="pcard-year">2026</span>
             </div>
-            <h4 class="mt-4 text-xl font-bold text-white" data-i18n="p1_title">Güneş Climate Service — Alanya Showcase</h4>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="p1_desc">
-              Conversion-focused showcase website built for an HVAC &amp; AC maintenance business in Alanya, paired with local Google/Meta ad funnels and direct WhatsApp booking links.
-            </p>
+            <h3 data-i18n="p1_t">Güneş Climate Service — Alanya Showcase</h3>
+            <p data-i18n="p1_d">Conversion-focused service website built for an HVAC &amp; AC maintenance business in Alanya, integrated with Google/Meta ad funnels and one-click WhatsApp booking.</p>
           </div>
-          <div class="mt-5 flex items-center gap-4 text-xs font-semibold text-indigo-400">
-            <a href="https://github.com/emregunessoftware/gunes-klima" target="_blank" rel="noopener" class="hover:text-indigo-300">View Repository ↗</a>
+          <div class="pcard-foot">
+            <span>HTML · CSS · Lead Funnel</span>
+            <a href="https://github.com/emregunessoftware/gunes-klima" target="_blank" rel="noopener" data-i18n="p_repo">View Repository ↗</a>
           </div>
-        </div>
+        </article>
 
-        <div class="glass flex flex-col justify-between rounded-2xl p-6 transition">
+        <article class="pcard">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-md bg-cyan-500/15 px-2.5 py-1 text-xs font-medium text-cyan-300">AI Automation</span>
-              <span class="text-xs text-slate-400">2026</span>
+            <div class="pcard-top">
+              <span class="pcard-tag">AI Automation</span>
+              <span class="pcard-year">2026</span>
             </div>
-            <h4 class="mt-4 text-xl font-bold text-white" data-i18n="p2_title">WhatsApp AI Lead &amp; Support Assistants</h4>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="p2_desc">
-              Designed automated conversational workflows for service and hospitality businesses to qualify inquiries, answer multilingual FAQs, and schedule appointments automatically.
-            </p>
+            <h3 data-i18n="p2_t">WhatsApp AI Lead &amp; Support Assistants</h3>
+            <p data-i18n="p2_d">Automated conversational assistants deployed for hospitality and local service businesses to qualify leads, answer multilingual questions, and book appointments automatically.</p>
           </div>
-          <div class="mt-5 text-xs font-medium text-slate-500">Production Client Deployments</div>
-        </div>
+          <div class="pcard-foot">
+            <span>WhatsApp · AI Workflows</span>
+            <span style="color: var(--muted);">Live Client Systems</span>
+          </div>
+        </article>
 
-        <div class="glass flex flex-col justify-between rounded-2xl p-6 transition">
+        <article class="pcard">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-md bg-emerald-500/15 px-2.5 py-1 text-xs font-medium text-emerald-300">Performance Ads</span>
-              <span class="text-xs text-slate-400">2024 – 2026</span>
+            <div class="pcard-top">
+              <span class="pcard-tag">Performance Ads</span>
+              <span class="pcard-year">2024 – 2026</span>
             </div>
-            <h4 class="mt-4 text-xl font-bold text-white" data-i18n="p3_title">International Real Estate &amp; Hospitality Funnels</h4>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="p3_desc">
-              Managed multilingual Meta &amp; Google Ads campaigns targeting European and international clients for Mediterranean real estate and short-term rental operations.
-            </p>
+            <h3 data-i18n="p3_t">International Real Estate &amp; Hospitality Funnels</h3>
+            <p data-i18n="p3_d">Multilingual Meta &amp; Google Ads acquisition systems targeting European and international clientele for Mediterranean real estate and short-term rental operations.</p>
           </div>
-          <div class="mt-5 text-xs font-medium text-slate-500">Meta Business Suite · Google Ads</div>
-        </div>
+          <div class="pcard-foot">
+            <span>Meta Ads · Google Ads</span>
+            <span style="color: var(--muted);">B2B &amp; B2C Growth</span>
+          </div>
+        </article>
 
-        <div class="glass flex flex-col justify-between rounded-2xl p-6 transition">
+        <article class="pcard">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="rounded-md bg-amber-500/15 px-2.5 py-1 text-xs font-medium text-amber-300">Community</span>
-              <span class="text-xs text-slate-400">2026 – Present</span>
+            <div class="pcard-top">
+              <span class="pcard-tag">Ecosystem</span>
+              <span class="pcard-year">2026 – 2027</span>
             </div>
-            <h4 class="mt-4 text-xl font-bold text-white" data-i18n="p4_title">Turkish Student &amp; European Tech Bridge</h4>
-            <p class="mt-2 text-sm leading-relaxed text-slate-400" data-i18n="p4_desc">
-              Actively engaging with Turkish university developer communities to connect students and early-stage builders with European scientific conferences, hackathons, and startup summits.
-            </p>
+            <h3 data-i18n="p4_t">European Tech &amp; Student Community Bridge</h3>
+            <p data-i18n="p4_d">Connecting Turkish university developers and early-stage builders with European scientific conferences, hackathons, and startup summits through digital outreach and volunteering.</p>
           </div>
-          <div class="mt-5 text-xs font-medium text-slate-500">ALKÜ · European Tech Ecosystem</div>
-        </div>
-
+          <div class="pcard-foot">
+            <span>ALKÜ · EU Tech Summits</span>
+            <a href="cv.html" data-i18n="p_cv">View CV ↗</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Education -->
-  <section id="education" class="border-t border-white/10 py-20">
-    <div class="mx-auto max-w-5xl px-6">
-      <h2 class="text-xs font-semibold uppercase tracking-widest text-indigo-400" data-i18n="edu_eyebrow">Education</h2>
-      <h3 class="mt-2 text-3xl font-bold text-white" data-i18n="edu_heading">Academic Background</h3>
-      <div class="mt-8 space-y-4">
-        <div class="glass flex flex-col justify-between gap-2 rounded-2xl p-6 sm:flex-row sm:items-center">
-          <div>
-            <h4 class="text-lg font-bold text-white">Alanya Alaaddin Keykubat University (ALKÜ)</h4>
-            <p class="text-sm text-slate-300" data-i18n="edu_1_sub">ALTSO Vocational School — Associate Degree in Computer Programming</p>
-          </div>
-          <span class="text-sm font-medium text-indigo-400" data-i18n="edu_1_loc">Alanya, Türkiye (Active)</span>
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="proc_eyebrow">How I Work</div>
+        <h2 data-i18n-html="proc_title">From brief to launch.<br>Clear every step.</h2>
+      </div>
+      <div class="step-grid">
+        <div class="step">
+          <div class="step-idx">STEP 01</div>
+          <h4 data-i18n="st1_t">Audit &amp; Strategy</h4>
+          <p data-i18n="st1_d">Define target audience, technical architecture, and measurable conversion goals before writing a single line of code.</p>
         </div>
-        <div class="glass flex flex-col justify-between gap-2 rounded-2xl p-6 sm:flex-row sm:items-center">
-          <div>
-            <h4 class="text-lg font-bold text-white">Eastern Mediterranean University (EMU)</h4>
-            <p class="text-sm text-slate-300" data-i18n="edu_2_sub">Prior Coursework in Software Engineering (Transferred to ALKÜ)</p>
-          </div>
-          <span class="text-sm font-medium text-slate-400">Famagusta</span>
+        <div class="step">
+          <div class="step-idx">STEP 02</div>
+          <h4 data-i18n="st2_t">Rapid Build</h4>
+          <p data-i18n="st2_d">Ship clean, mobile-first interfaces, ad funnels, and AI automation pipelines with fast feedback loops.</p>
+        </div>
+        <div class="step">
+          <div class="step-idx">STEP 03</div>
+          <h4 data-i18n="st3_t">Launch &amp; Tracking</h4>
+          <p data-i18n="st3_d">Deploy live with proper analytics, conversion events, and SEO metadata ready for real traffic.</p>
+        </div>
+        <div class="step">
+          <div class="step-idx">STEP 04</div>
+          <h4 data-i18n="st4_t">Optimize &amp; Scale</h4>
+          <p data-i18n="st4_d">Continuously refine ad creatives, landing speed, and automated lead responses based on live data.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="border-t border-white/10 py-20">
-    <div class="mx-auto max-w-5xl px-6">
-      <div class="glass rounded-3xl p-8 sm:p-12">
-        <h2 class="text-3xl font-bold text-white" data-i18n="contact_title">Let's Collaborate</h2>
-        <p class="mt-3 max-w-xl text-slate-300" data-i18n="contact_desc">
-          Available for European tech conference student volunteer &amp; IT delegate roles, community partnerships, web development, and performance marketing collaborations.
+  <!-- About & Education -->
+  <section id="about" class="soft">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow" data-i18n="ab_eyebrow">About Me</div>
+        <h2 style="font-size: clamp(26px, 3vw, 36px); margin-bottom: 16px;" data-i18n-html="ab_title">Behind the code.<br>Focused on real outcomes.</h2>
+        <p style="margin-bottom: 14px;" data-i18n="ab_p1">
+          I am Emre Güneş, an independent Software Developer and Digital Growth Specialist based in Alanya, Antalya. Alongside my university studies, I work directly with businesses to build websites, automate customer acquisition via WhatsApp AI bots, and scale leads through Meta &amp; Google Ads.
         </p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <a href="mailto:emrecan1.xy@gmail.com" data-i18n="contact_email" class="rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-indigo-500">
-            Email Me
-          </a>
-          <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="rounded-xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
-            LinkedIn ↗
-          </a>
-          <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="rounded-xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
-            GitHub ↗
-          </a>
-          <a href="cv.html" data-i18n="contact_cv" class="rounded-xl border border-white/15 px-6 py-3 text-sm font-semibold text-slate-300 transition hover:text-white">
-            Open 1-Page CV
-          </a>
+        <p style="margin-bottom: 22px;" data-i18n="ab_p2">
+          In 2027, I am actively expanding my collaborations across Europe—contributing to international tech conferences, student-run summits, and cross-border digital projects.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="cv.html" class="btn btn-primary" data-i18n="ab_cv">Open 1-Page CV</a>
+          <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn Profile ↗</a>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow" data-i18n="edu_eyebrow">Academic Background</div>
+        <div class="edu-card">
+          <h4>Alanya Alaaddin Keykubat University (ALKÜ)</h4>
+          <p data-i18n="edu_1">Software &amp; Technology Studies · Alanya, Türkiye (Active)</p>
+        </div>
+        <div class="edu-card">
+          <h4>Eastern Mediterranean University (EMU)</h4>
+          <p data-i18n="edu_2">Software Engineering · Prior Coursework (Transferred to ALKÜ)</p>
         </div>
       </div>
     </div>
   </section>
 
-  <footer class="border-t border-white/10 py-8 text-center text-xs text-slate-500">
-    © 2026 Emre Güneş · Alanya, Antalya, Türkiye
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width: 820px;">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="faq_eyebrow">FAQ</div>
+        <h2 data-i18n="faq_title">Quick Answers</h2>
+      </div>
+      <div class="faq-item open">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span data-i18n="fq1">What kind of collaborations are you open to in 2027?</span><span>+</span>
+        </button>
+        <div class="faq-a" data-i18n="fa1">I am open to European tech conference volunteering / IT delegate roles, community partnerships, freelance web development, and performance marketing (Meta &amp; Google Ads) collaborations.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span data-i18n="fq2">Do you work remotely with international teams?</span><span>+</span>
+        </button>
+        <div class="faq-a" data-i18n="fa2">Yes. I work remotely with clients and teams across Europe and Türkiye, communicating in English and Turkish via email, Google Meet, and WhatsApp.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span data-i18n="fq3">Where can I download your resume?</span><span>+</span>
+        </button>
+        <div class="faq-a" data-i18n-html="fa3">You can view and save my 1-page printable PDF resume directly at <a href="cv.html" style="color:var(--accent); font-weight:600;">emregunessoftware.github.io/cv.html</a>.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section id="contact" style="padding-top: 20px;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 data-i18n="cta_h2">Let's build something measurable.</h2>
+          <p data-i18n="cta_p">Reach out for European conference collaborations, community partnerships, web development, or performance marketing projects.</p>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="mailto:emrecan1.xy@gmail.com" class="btn btn-primary" style="background:#fff; color:var(--navy);" data-i18n="cta_mail">Email Me →</a>
+          <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-light">LinkedIn ↗</a>
+          <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-light">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span>© 2026 Emre Güneş · Software Developer &amp; Digital Growth Specialist</span>
+      <span>Alanya, Antalya, Türkiye</span>
+    </div>
   </footer>
 
   <script>
-    const translations = {
+    const i18n = {
       en: {
-        nav_capabilities: "Capabilities",
-        nav_projects: "Projects",
-        nav_education: "Education",
-        nav_cv: "1-Page CV",
-        nav_contact: "Contact",
-        hero_badge: "Open to European Tech Conferences, Student Volunteer Roles & Digital Collaborations",
-        hero_title: 'Web Developer, AI Automation Builder &amp; <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Performance Marketer</span>',
-        hero_desc: 'I am <strong>Emre Güneş</strong>, a Computer Programming student at Alanya Alaaddin Keykubat University (ALKÜ) based in Antalya, Türkiye. I build responsive web applications, WhatsApp AI lead automation systems, and high-converting Meta &amp; Google Ads campaigns for local and international businesses.',
-        cta_contact: "Get in Touch",
-        cta_cv: "View / Download 1-Page CV",
-        stat_1: "HTML5, Tailwind CSS, JS & Modern UI",
-        stat_2: "B2B / B2C Lead-Gen Ad Funnels",
-        stat_3: "24/7 WhatsApp & Workflow Automation",
-        stat_4: "Tech Summits & Student Communities",
-        cap_eyebrow: "Core Capabilities",
-        cap_heading: "Bridging Software Engineering with Measurable Growth",
-        cap_1_title: "Frontend & Web Engineering",
-        cap_1_desc: "Designing and shipping fast, mobile-first business websites, landing pages, and web interfaces with clean HTML5, Tailwind CSS, JavaScript, and SEO structured data.",
-        cap_2_title: "Performance Marketing",
-        cap_2_desc: "Full-funnel Meta (Facebook/Instagram) and Google Ads campaign setup, audience targeting, retargeting, and conversion optimization for real estate, hospitality, and service brands.",
-        cap_3_title: "AI & WhatsApp Automation",
-        cap_3_desc: "Developing automated WhatsApp AI assistants, lead qualification flows, and booking pipelines that connect directly to paid ad campaigns for instant 24/7 customer response.",
-        proj_eyebrow: "Selected Work",
-        proj_heading: "Projects & Live Operations",
-        p1_title: "Güneş Climate Service — Alanya Showcase",
-        p1_desc: "Conversion-focused showcase website built for an HVAC & AC maintenance business in Alanya, paired with local Google/Meta ad funnels and direct WhatsApp booking links.",
-        p2_title: "WhatsApp AI Lead & Support Assistants",
-        p2_desc: "Designed automated conversational workflows for service and hospitality businesses to qualify inquiries, answer multilingual FAQs, and schedule appointments automatically.",
-        p3_title: "International Real Estate & Hospitality Funnels",
-        p3_desc: "Managed multilingual Meta & Google Ads campaigns targeting European and international clients for Mediterranean real estate and short-term rental operations.",
-        p4_title: "Turkish Student & European Tech Bridge",
-        p4_desc: "Actively engaging with Turkish university developer communities to connect students and early-stage builders with European scientific conferences, hackathons, and startup summits.",
-        edu_eyebrow: "Education",
-        edu_heading: "Academic Background",
-        edu_1_sub: "ALTSO Vocational School — Associate Degree in Computer Programming",
-        edu_1_loc: "Alanya, Türkiye (Active)",
-        edu_2_sub: "Prior Coursework in Software Engineering (Transferred to ALKÜ)",
-        contact_title: "Let's Collaborate",
-        contact_desc: "Available for European tech conference student volunteer & IT delegate roles, community partnerships, web development, and performance marketing collaborations.",
-        contact_email: "Email Me",
-        contact_cv: "Open 1-Page CV"
+        nav_services: "Services", nav_projects: "Projects", nav_process: "Process", nav_about: "About", nav_cv: "1-Page CV", nav_cta: "Contact",
+        hero_badge: "Available for European Tech Conferences, Partnerships & Software Projects",
+        hero_title: "Software &amp; growth.<br><em>Built to perform.</em>",
+        hero_lead: "I'm <strong>Emre Güneş</strong> — a Software Developer &amp; Digital Growth Specialist in Antalya, Türkiye. I build custom web applications, WhatsApp AI automation systems, and high-converting Meta &amp; Google Ads funnels.",
+        cta_start: "Start a Conversation →", cta_cv: "View / Download 1-Page CV",
+        meta_loc: "📍 Alanya / Antalya, Türkiye", meta_role: "💻 Software Developer & AI Automation", meta_eu: "🌍 EU & TR Tech Ecosystem",
+        eco_tag: "Live Capabilities", eco_m1: "Fast, SEO-Ready Architectures", eco_m2: "B2B / B2C Lead Funnels",
+        eco_r1: "WhatsApp AI Lead Assistants", eco_r2: "Custom Landing & Business Sites", eco_r3: "Multilingual EU / TR Ad Campaigns", eco_r4: "Conference & Community Tech Ops",
+        qsb_title: "Focus areas & direct collaboration tracks:", qsb_1: "Web Development", qsb_2: "Meta & Google Ads", qsb_3: "WhatsApp AI Bots", qsb_4: "Client Showcases", qsb_5: "1-Page PDF CV",
+        srv_eyebrow: "Core Capabilities", srv_title: "Clean design.<br>Reliable software.", srv_desc: "Combining hands-on software engineering with performance marketing so every website and automation system generates measurable results.",
+        s1_t: "Web & Interface Development", s1_d: "Responsive corporate websites, high-speed landing pages, and clean web applications engineered with HTML5, modern CSS, JavaScript, and structured SEO.",
+        s2_t: "Performance Marketing", s2_d: "End-to-end Meta (Facebook/Instagram) and Google Ads campaign architecture, retargeting pipelines, and B2B/B2C lead generation for local and international clients.",
+        s3_t: "AI & WhatsApp Automation", s3_d: "Custom WhatsApp AI chatbots and automated booking/qualification workflows that respond to incoming ad leads in seconds and run 24/7.",
+        proj_eyebrow: "Selected Work", proj_title: "From idea to production.<br>Selected projects.", proj_desc: "Real-world websites, AI lead systems, and international digital operations built and deployed for commercial partners.",
+        p1_t: "Güneş Climate Service — Alanya Showcase", p1_d: "Conversion-focused service website built for an HVAC & AC maintenance business in Alanya, integrated with Google/Meta ad funnels and one-click WhatsApp booking.", p_repo: "View Repository ↗",
+        p2_t: "WhatsApp AI Lead & Support Assistants", p2_d: "Automated conversational assistants deployed for hospitality and local service businesses to qualify leads, answer multilingual questions, and book appointments automatically.",
+        p3_t: "International Real Estate & Hospitality Funnels", p3_d: "Multilingual Meta & Google Ads acquisition systems targeting European and international clientele for Mediterranean real estate and short-term rental operations.",
+        p4_t: "European Tech & Student Community Bridge", p4_d: "Connecting Turkish university developers and early-stage builders with European scientific conferences, hackathons, and startup summits through digital outreach and volunteering.", p_cv: "View CV ↗",
+        proc_eyebrow: "How I Work", proc_title: "From brief to launch.<br>Clear every step.",
+        st1_t: "Audit & Strategy", st1_d: "Define target audience, technical architecture, and measurable conversion goals before writing a single line of code.",
+        st2_t: "Rapid Build", st2_d: "Ship clean, mobile-first interfaces, ad funnels, and AI automation pipelines with fast feedback loops.",
+        st3_t: "Launch & Tracking", st3_d: "Deploy live with proper analytics, conversion events, and SEO metadata ready for real traffic.",
+        st4_t: "Optimize & Scale", st4_d: "Continuously refine ad creatives, landing speed, and automated lead responses based on live data.",
+        ab_eyebrow: "About Me", ab_title: "Behind the code.<br>Focused on real outcomes.",
+        ab_p1: "I am Emre Güneş, an independent Software Developer and Digital Growth Specialist based in Alanya, Antalya. Alongside my university studies, I work directly with businesses to build websites, automate customer acquisition via WhatsApp AI bots, and scale leads through Meta & Google Ads.",
+        ab_p2: "In 2027, I am actively expanding my collaborations across Europe—contributing to international tech conferences, student-run summits, and cross-border digital projects.",
+        ab_cv: "Open 1-Page CV", edu_eyebrow: "Academic Background",
+        edu_1: "Software & Technology Studies · Alanya, Türkiye (Active)", edu_2: "Software Engineering · Prior Coursework (Transferred to ALKÜ)",
+        faq_eyebrow: "FAQ", faq_title: "Quick Answers",
+        fq1: "What kind of collaborations are you open to in 2027?", fa1: "I am open to European tech conference volunteering / IT delegate roles, community partnerships, freelance web development, and performance marketing (Meta & Google Ads) collaborations.",
+        fq2: "Do you work remotely with international teams?", fa2: "Yes. I work remotely with clients and teams across Europe and Türkiye, communicating in English and Turkish via email, Google Meet, and WhatsApp.",
+        fq3: "Where can I download your resume?", fa3: 'You can view and save my 1-page printable PDF resume directly at <a href="cv.html" style="color:var(--accent); font-weight:600;">emregunessoftware.github.io/cv.html</a>.',
+        cta_h2: "Let's build something measurable.", cta_p: "Reach out for European conference collaborations, community partnerships, web development, or performance marketing projects.", cta_mail: "Email Me →"
       },
       tr: {
-        nav_capabilities: "Yetenekler",
-        nav_projects: "Projeler",
-        nav_education: "Eğitim",
-        nav_cv: "1 Sayfalık CV",
-        nav_contact: "İletişim",
-        hero_badge: "Avrupa Teknoloji Konferansları, Gönüllü/Delege Rolleri ve Dijital İş Birliklerine Açık",
-        hero_title: 'Web Geliştirici, AI Otomasyon Uzmanı &amp; <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Performans Pazarlamacısı</span>',
-        hero_desc: 'Ben <strong>Emre Güneş</strong>, Alanya Alaaddin Keykubat Üniversitesi (ALKÜ) Bilgisayar Programcılığı öğrencisiyim. Yerel ve uluslararası işletmeler için hızlı web uygulamaları, WhatsApp AI müşteri otomasyonları ve yüksek dönüşümlü Meta &amp; Google Ads reklam hunileri kuruyorum.',
-        cta_contact: "İletişime Geç",
-        cta_cv: "1 Sayfalık CV'yi Görüntüle / İndir",
-        stat_1: "HTML5, Tailwind CSS, JS & Modern Arayüz",
-        stat_2: "B2B / B2C Müşteri Toplama Hunileri",
-        stat_3: "7/24 WhatsApp & İş Akışı Otomasyonu",
-        stat_4: "Teknoloji Zirveleri & Öğrenci Ağları",
-        cap_eyebrow: "Uzmanlık Alanları",
-        cap_heading: "Yazılım Mühendisliğini Ölçülebilir Büyüme ile Birleştiriyorum",
-        cap_1_title: "Frontend & Web Geliştirme",
-        cap_1_desc: "HTML5, Tailwind CSS, JavaScript ve SEO uyumlu yapısal veri ile hızlı, mobil öncelikli kurumsal web siteleri ve yüksek dönüşümlü açılış sayfaları.",
-        cap_2_title: "Performans Pazarlaması",
-        cap_2_desc: "Emlak, konaklama ve yerel hizmet işletmeleri için uçtan uca Meta (Facebook/Instagram) ve Google Ads kampanya kurulumu, yeniden hedefleme ve dönüşüm optimizasyonu.",
-        cap_3_title: "AI & WhatsApp Otomasyonu",
-        cap_3_desc: "Reklam kampanyalarına doğrudan bağlı çalışan, 7/24 müşteri ön elemesi ve randevu planlaması yapan akıllı WhatsApp AI asistanları.",
-        proj_eyebrow: "Seçili Çalışmalar",
-        proj_heading: "Projeler & Canlı Operasyonlar",
-        p1_title: "Güneş Klima — Alanya Vitrin Sitesi",
-        p1_desc: "Alanya'daki klima bakım ve teknik servis işletmesi için Google/Meta reklam hunileri ve doğrudan WhatsApp randevu bağlantılarıyla entegre geliştirilen vitrin sitesi.",
-        p2_title: "WhatsApp AI Müşteri & Destek Botları",
-        p2_desc: "Hizmet ve konaklama işletmeleri için çok dilli soruları yanıtlayan, talepleri sınıflandıran ve randevu oluşturan yapay zeka destekli konuşma akışları.",
-        p3_title: "Uluslararası Emlak & Konaklama Reklam Hunileri",
-        p3_desc: "Akdeniz bölgesindeki emlak ve kısa dönem konaklama operasyonları için Avrupa ve yurt dışı müşterilere yönelik çok dilli Meta & Google Ads kampanyaları.",
-        p4_title: "Türkiye Öğrenci & Avrupa Teknoloji Köprüsü",
-        p4_desc: "Üniversite geliştirici toplulukları ile Avrupa'daki bilimsel konferanslar, hackathon'lar ve girişimcilik zirveleri arasında aktif bağlantılar ve iş birlikleri.",
-        edu_eyebrow: "Eğitim",
-        edu_heading: "Akademik Geçmiş",
-        edu_1_sub: "ALTSO Meslek Yüksekokulu — Bilgisayar Programcılığı",
-        edu_1_loc: "Alanya, Türkiye (Aktif)",
-        edu_2_sub: "Yazılım Mühendisliği (ALKÜ'ye Yatay Geçiş)",
-        contact_title: "Birlikte Çalışalım",
-        contact_desc: "Avrupa teknoloji konferanslarında öğrenci gönüllülüğü / IT delegeliği, topluluk partnerlikleri, web geliştirme ve performans pazarlaması projeleri için ulaşabilirsiniz.",
-        contact_email: "E-posta Gönder",
-        contact_cv: "1 Sayfalık CV'yi Aç"
+        nav_services: "Hizmetler", nav_projects: "Projeler", nav_process: "Süreç", nav_about: "Hakkımda", nav_cv: "1 Sayfalık CV", nav_cta: "İletişim",
+        hero_badge: "Avrupa Teknoloji Konferansları, İş Birlikleri ve Yazılım Projelerine Açık",
+        hero_title: "Yazılım ve büyüme.<br><em>Sonuç odaklı.</em>",
+        hero_lead: "Ben <strong>Emre Güneş</strong> — Antalya merkezli Yazılım Geliştirici ve Dijital Büyüme Uzmanıyım. Özel web uygulamaları, WhatsApp AI otomasyon sistemleri ve yüksek dönüşümlü Meta &amp; Google Ads reklam hunileri geliştiriyorum.",
+        cta_start: "İletişime Geç →", cta_cv: "1 Sayfalık CV'yi Görüntüle / İndir",
+        meta_loc: "📍 Alanya / Antalya, Türkiye", meta_role: "💻 Yazılım Geliştirici & AI Otomasyon", meta_eu: "🌍 Avrupa & Türkiye Teknoloji Ağı",
+        eco_tag: "Aktif Yetkinlikler", eco_m1: "Hızlı, SEO Uyumlu Mimari", eco_m2: "B2B / B2C Müşteri Hunileri",
+        eco_r1: "WhatsApp AI Müşteri Asistanları", eco_r2: "Özel Kurumsal & Vitrin Siteleri", eco_r3: "Çok Dilli Avrupa / TR Reklamları", eco_r4: "Konferans & Topluluk Operasyonları",
+        qsb_title: "Çalışma alanları ve doğrudan iş birliği başlıkları:", qsb_1: "Web Geliştirme", qsb_2: "Meta & Google Ads", qsb_3: "WhatsApp AI Botları", qsb_4: "Canlı Projeler", qsb_5: "1 Sayfalık PDF CV",
+        srv_eyebrow: "Uzmanlık Alanları", srv_title: "İyi tasarım.<br>Güçlü yazılım.", srv_desc: "Yazılım geliştirme ile performans pazarlamasını birleştirerek her web sitesinin ve otomasyonun ölçülebilir ticari sonuç üretmesini sağlıyorum.",
+        s1_t: "Web & Arayüz Geliştirme", s1_d: "HTML5, modern CSS, JavaScript ve yapısal SEO ile kurumsal web siteleri, yüksek hızlı açılış sayfaları ve temiz web arayüzleri.",
+        s2_t: "Performans Pazarlaması", s2_d: "Yerel ve uluslararası işletmeler için uçtan uca Meta (Facebook/Instagram) ve Google Ads kampanya kurulumu, yeniden hedefleme ve müşteri (lead) toplama.",
+        s3_t: "AI & WhatsApp Otomasyonu", s3_d: "Reklamlardan gelen taleplere saniyeler içinde yanıt veren, 7/24 ön eleme ve randevu planlaması yapan özel WhatsApp AI asistanları.",
+        proj_eyebrow: "Seçili Çalışmalar", proj_title: "Fikirden yayına.<br>Seçili projeler.", proj_desc: "İş ortakları için geliştirilip yayına alınan gerçek web siteleri, AI otomasyon sistemleri ve uluslararası dijital operasyonlar.",
+        p1_t: "Güneş Klima — Alanya Vitrin Sitesi", p1_d: "Alanya'daki klima bakım ve teknik servis işletmesi için Google/Meta reklam hunileri ve tek tıkla WhatsApp randevu akışıyla geliştirilen vitrin sitesi.", p_repo: "Repoyu İncele ↗",
+        p2_t: "WhatsApp AI Müşteri & Destek Asistanları", p2_d: "Konaklama ve yerel hizmet işletmeleri için çok dilli soruları yanıtlayan, talepleri sınıflandıran ve otomatik randevu oluşturan yapay zeka asistanları.",
+        p3_t: "Uluslararası Emlak & Konaklama Reklam Hunileri", p3_d: "Akdeniz bölgesindeki emlak ve kısa dönem konaklama operasyonları için Avrupa ve yurt dışı müşterilere yönelik çok dilli Meta & Google Ads sistemleri.",
+        p4_t: "Avrupa Teknoloji & Öğrenci Topluluğu Köprüsü", p4_d: "Türkiye'deki üniversite geliştiricilerini Avrupa'daki bilimsel konferanslar, hackathon'lar ve girişimcilik zirveleriyle buluşturan dijital iş birlikleri.", p_cv: "CV'yi Görüntüle ↗",
+        proc_eyebrow: "Çalışma Süreci", proc_title: "Fikirden yayına.<br>Her adım net.",
+        st1_t: "Analiz & Strateji", st1_d: "Tek satır kod yazmadan önce hedef kitleyi, teknik mimariyi ve ölçülebilir dönüşüm hedeflerini netleştiriyoruz.",
+        st2_t: "Hızlı Geliştirme", st2_d: "Hızlı geri bildirim döngüleriyle mobil öncelikli arayüzler, reklam hunileri ve AI otomasyonları kuruyoruz.",
+        st3_t: "Yayın & Ölçümleme", st3_d: "Analitik, dönüşüm takibi ve SEO meta verileri eksiksiz şekilde canlıya alıyoruz.",
+        st4_t: "Optimizasyon & Ölçek", st4_d: "Canlı verilere göre reklam kreatiflerini, sayfa hızını ve otomatik müşteri dönüşlerini sürekli iyileştiriyoruz.",
+        ab_eyebrow: "Hakkımda", ab_title: "Kodun arkasında.<br>Gerçek sonuçların yanında.",
+        ab_p1: "Ben Emre Güneş, Alanya / Antalya merkezli bağımsız Yazılım Geliştirici ve Dijital Büyüme Uzmanıyım. Üniversite eğitimimin yanında işletmelerle doğrudan çalışarak web siteleri, WhatsApp AI botları ve Meta/Google Ads sistemleri geliştiriyorum.",
+        ab_p2: "2027 yılında Avrupa genelindeki uluslararası teknoloji konferansları, öğrenci zirveleri ve sınır ötesi dijital projelerde aktif iş birlikleri yürütüyorum.",
+        ab_cv: "1 Sayfalık CV'yi Aç", edu_eyebrow: "Akademik Geçmiş",
+        edu_1: "Yazılım & Teknoloji Eğitimi · Alanya, Türkiye (Aktif)", edu_2: "Yazılım Mühendisliği · Önceki Dönemler (ALKÜ'ye Geçiş)",
+        faq_eyebrow: "SSS", faq_title: "Kısa Yanıtlar",
+        fq1: "2027'de ne tür iş birliklerine açıksın?", fa1: "Avrupa teknoloji konferanslarında gönüllü / IT delegeliği, topluluk partnerlikleri, freelance web geliştirme ve Meta/Google Ads performans pazarlaması projelerine açığım.",
+        fq2: "Uluslararası ekiplerle uzaktan çalışıyor musun?", fa2: "Evet. Avrupa ve Türkiye'deki ekip ve işletmelerle İngilizce ve Türkçe olarak e-posta, Google Meet ve WhatsApp üzerinden uzaktan çalışıyorum.",
+        fq3: "Özgeçmişini nereden indirebilirim?", fa3: 'Tek sayfalık yazdırılabilir PDF özgeçmişimi doğrudan <a href="cv.html" style="color:var(--accent); font-weight:600;">emregunessoftware.github.io/cv.html</a> adresinden görüntüleyip kaydedebilirsiniz.',
+        cta_h2: "Ölçülebilir bir proje başlatalım.", cta_p: "Avrupa konferans iş birlikleri, topluluk partnerlikleri, web geliştirme veya performans pazarlaması için doğrudan ulaşabilirsiniz.", cta_mail: "E-posta Gönder →"
       }
     };
-    let currentLang = "en";
+    let lang = "en";
     function toggleLang() {
-      currentLang = currentLang === "en" ? "tr" : "en";
-      document.documentElement.lang = currentLang;
-      const dict = translations[currentLang];
+      lang = lang === "en" ? "tr" : "en";
+      document.documentElement.lang = lang;
+      const d = i18n[lang];
       document.querySelectorAll("[data-i18n]").forEach(el => {
-        const key = el.getAttribute("data-i18n");
-        if (dict[key]) el.textContent = dict[key];
+        const k = el.getAttribute("data-i18n");
+        if (d[k]) el.textContent = d[k];
       });
       document.querySelectorAll("[data-i18n-html]").forEach(el => {
-        const key = el.getAttribute("data-i18n-html");
-        if (dict[key]) el.innerHTML = dict[key];
+        const k = el.getAttribute("data-i18n-html");
+        if (d[k]) el.innerHTML = d[k];
       });
     }
   </script>
