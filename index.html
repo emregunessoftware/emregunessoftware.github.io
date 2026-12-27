@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emre Güneş — Software Developer & Digital Growth Systems</title>
-  <meta name="description" content="Emre Güneş — Software Developer & Digital Growth Specialist in Alanya, Türkiye. Custom websites, Meta & Google Ads acquisition engines, and 24/7 WhatsApp AI automation." />
+  <title>Emre Güneş — Digital Advertiser & Software Developer</title>
+  <meta name="description" content="Emre Güneş — Performance Advertiser & Software Developer in Alanya, Türkiye. Instagram (Meta) & Google Ads, conversion websites, and 24/7 WhatsApp AI assistants." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://emregunessoftware.github.io/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Emre Güneş — Software Developer & Digital Growth Systems" />
-  <meta property="og:description" content="Custom web engineering, Meta & Google Ads acquisition systems, and 24/7 WhatsApp AI automation." />
+  <meta property="og:title" content="Emre Güneş — Digital Advertiser & Software Developer" />
+  <meta property="og:description" content="Instagram (Meta) & Google Ads, conversion websites, and 24/7 WhatsApp AI assistants that make your phone ring." />
   <meta property="og:url" content="https://emregunessoftware.github.io/" />
   <script type="application/ld+json">
   {
@@ -18,7 +18,7 @@
     "name": "Emre Güneş",
     "url": "https://emregunessoftware.github.io/",
     "email": "mailto:emrecan1.xy@gmail.com",
-    "jobTitle": "Software Developer & Digital Growth Specialist",
+    "jobTitle": "Performance Advertiser & Software Developer",
     "affiliation": {
       "@type": "CollegeOrUniversity",
       "name": "Alanya Alaaddin Keykubat University (ALKÜ)"
@@ -40,8 +40,7 @@
   <style>
     :root {
       --bg: #050811;
-      --bg-elev: #0b1120;
-      --card: rgba(15, 23, 42, 0.72);
+      --card: rgba(15, 23, 42, 0.74);
       --card-border: rgba(148, 163, 184, 0.14);
       --text: #f8fafc;
       --muted: #94a3b8;
@@ -66,16 +65,13 @@
       line-height: 1.12;
     }
     a { color: inherit; text-decoration: none; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
 
-    /* Scroll Progress Bar */
     #scrollBar {
       position: fixed; top: 0; left: 0; height: 3px; width: 0%;
       background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--emerald));
       z-index: 100; transition: width 0.1s linear;
     }
-
-    /* Ambient Mesh Background */
     .ambient {
       position: fixed; inset: 0; z-index: -1; pointer-events: none;
       background:
@@ -84,36 +80,50 @@
         radial-gradient(700px circle at 50% 95%, rgba(52, 211, 153, 0.08), transparent 60%);
     }
 
-    /* Header */
+    /* Header + Mobile Menu */
     header {
-      position: sticky; top: 0; z-index: 60;
-      background: rgba(5, 8, 17, 0.78);
+      position: sticky; top: 0; z-index: 70;
+      background: rgba(5, 8, 17, 0.84);
       backdrop-filter: blur(18px);
       border-bottom: 1px solid rgba(148, 163, 184, 0.1);
     }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; }
     .brand-mark {
       width: 34px; height: 34px; border-radius: 10px;
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
       color: #030712; display: flex; align-items: center; justify-content: center;
       font-size: 13px; font-weight: 800;
-      box-shadow: 0 0 24px rgba(56, 189, 248, 0.35);
+      box-shadow: 0 0 22px rgba(56, 189, 248, 0.32);
     }
-    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14px; font-weight: 500; color: var(--muted); }
-    .nav-links a { transition: color .2s; }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 14px; font-weight: 500; color: var(--muted); }
     .nav-links a:hover { color: #fff; }
-    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .nav-right { display: flex; align-items: center; gap: 8px; }
     .lang-pill {
       display: inline-flex; background: rgba(255,255,255,0.05);
       border: 1px solid var(--card-border); border-radius: 999px; padding: 3px;
     }
     .lang-pill button {
       border: none; background: transparent; color: var(--muted);
-      font-size: 12px; font-weight: 700; padding: 5px 11px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 700; padding: 5px 10px; border-radius: 999px;
       cursor: pointer; transition: .2s;
     }
     .lang-pill button.active { background: #fff; color: #050811; }
+    .menu-toggle {
+      display: none; width: 38px; height: 38px; border-radius: 10px;
+      border: 1px solid var(--card-border); background: rgba(255,255,255,0.05);
+      color: #fff; font-size: 18px; cursor: pointer; align-items: center; justify-content: center;
+    }
+    .mobile-drawer {
+      display: none; flex-direction: column; gap: 6px;
+      padding: 14px 22px 20px; border-top: 1px solid rgba(148,163,184,0.12);
+      background: rgba(5, 8, 17, 0.96);
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      padding: 10px 12px; border-radius: 10px; font-size: 15px; font-weight: 600; color: #e2e8f0;
+    }
+    .mobile-drawer a:hover { background: rgba(255,255,255,0.06); }
 
     /* Buttons */
     .btn {
@@ -124,123 +134,105 @@
     .btn-primary {
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
       color: #030712; font-weight: 700;
-      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.25);
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.24);
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(56, 189, 248, 0.38); }
-    .btn-ghost {
-      background: rgba(255,255,255,0.04); color: #fff;
-      border-color: rgba(148,163,184,0.22);
-    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(56, 189, 248, 0.36); }
+    .btn-ghost { background: rgba(255,255,255,0.04); color: #fff; border-color: rgba(148,163,184,0.22); }
     .btn-ghost:hover { background: rgba(255,255,255,0.09); border-color: rgba(255,255,255,0.38); transform: translateY(-2px); }
 
     /* Hero */
-    .hero { padding: 76px 0 64px; }
-    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 44px; align-items: center; }
+    .hero { padding: 72px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 42px; align-items: center; }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 999px;
-      background: rgba(56, 189, 248, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      font-size: 12.5px; font-weight: 600; color: #bae6fd;
-      margin-bottom: 22px;
+      background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.28);
+      font-size: 12px; font-weight: 600; color: #bae6fd; margin-bottom: 20px;
     }
     .pulse {
       width: 8px; height: 8px; border-radius: 50%; background: var(--emerald);
-      box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
-      animation: pulse 2s infinite;
+      animation: pulse 2s infinite; flex-shrink: 0;
     }
     @keyframes pulse {
       0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
       70% { box-shadow: 0 0 0 9px rgba(52, 211, 153, 0); }
       100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
     }
-    .hero h1 { font-size: clamp(36px, 4.8vw, 58px); font-weight: 800; margin-bottom: 20px; }
+    .hero h1 { font-size: clamp(32px, 4.6vw, 56px); font-weight: 800; margin-bottom: 18px; }
     .grad-text {
       background: linear-gradient(95deg, #38bdf8 0%, #818cf8 55%, #34d399 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero-lead { font-size: 17px; color: #cbd5e1; max-width: 550px; margin-bottom: 28px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
-    .hero-tags { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+    .hero-lead { font-size: 16.5px; color: #cbd5e1; max-width: 550px; margin-bottom: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); }
 
-    /* Interactive Live Console (Not a static box!) */
+    /* Interactive Console */
     .console {
-      background: rgba(11, 17, 32, 0.88);
+      background: rgba(11, 17, 32, 0.9);
       border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(56, 189, 248, 0.08) inset;
+      border-radius: 22px; overflow: hidden;
+      box-shadow: 0 28px 75px rgba(0, 0, 0, 0.55);
     }
     .console-bar {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 14px 18px;
-      background: rgba(255,255,255,0.03);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      padding: 13px 16px; background: rgba(255,255,255,0.03);
       border-bottom: 1px solid rgba(148,163,184,0.12);
     }
-    .dots { display: flex; gap: 7px; }
+    .dots { display: flex; gap: 6px; }
     .dots span { width: 10px; height: 10px; border-radius: 50%; }
     .dots span:nth-child(1) { background: #ef4444; }
     .dots span:nth-child(2) { background: #f59e0b; }
     .dots span:nth-child(3) { background: #10b981; }
-    .console-tabs { display: flex; gap: 6px; }
+    .console-tabs { display: flex; gap: 5px; flex-wrap: wrap; }
     .ctab {
       border: 1px solid transparent; background: transparent; color: var(--muted);
-      font-size: 12px; font-weight: 600; padding: 6px 11px; border-radius: 8px;
+      font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 8px;
       cursor: pointer; transition: .2s;
     }
-    .ctab.active {
-      background: rgba(56, 189, 248, 0.14);
-      border-color: rgba(56, 189, 248, 0.35);
-      color: #e0f2fe;
-    }
-    .console-body { padding: 22px; min-height: 295px; }
+    .ctab.active { background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.35); color: #e0f2fe; }
+    .console-body { padding: 20px; min-height: 295px; }
     .cpanel { display: none; animation: fadeIn .25s ease; }
     .cpanel.active { display: block; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 
     .kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
-    .kpi {
-      background: rgba(255,255,255,0.03); border: 1px solid rgba(148,163,184,0.12);
-      border-radius: 12px; padding: 12px;
-    }
-    .kpi-v { font-size: 19px; font-weight: 800; color: #fff; }
+    .kpi { background: rgba(255,255,255,0.035); border: 1px solid rgba(148,163,184,0.12); border-radius: 12px; padding: 12px; }
+    .kpi-v { font-size: 18px; font-weight: 800; color: #fff; }
+    .kpi-v.good { color: var(--emerald); }
     .kpi-l { font-size: 11px; color: var(--muted); margin-top: 2px; }
-    .bar-list { display: flex; flex-direction: column; gap: 10px; }
-    .bar-item { font-size: 12.5px; }
-    .bar-head { display: flex; justify-content: space-between; margin-bottom: 4px; color: #cbd5e1; }
-    .bar-track { height: 7px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden; }
-    .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--emerald)); }
+    .proof-box {
+      background: rgba(52, 211, 153, 0.06); border: 1px solid rgba(52, 211, 153, 0.22);
+      border-radius: 12px; padding: 13px 14px; font-size: 12.5px; color: #d1fae5; line-height: 1.5;
+    }
+    .proof-box strong { color: #fff; }
 
     /* Interactive WhatsApp AI Demo */
-    .chat-box { display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; min-height: 170px; }
-    .msg { max-width: 86%; padding: 9px 13px; border-radius: 12px; font-size: 12.5px; line-height: 1.45; }
+    .chat-box { display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; min-height: 168px; }
+    .msg { max-width: 88%; padding: 9px 13px; border-radius: 12px; font-size: 12.5px; line-height: 1.45; }
     .msg.in { align-self: flex-start; background: rgba(255,255,255,0.07); color: #e2e8f0; border-bottom-left-radius: 4px; }
     .msg.out { align-self: flex-end; background: rgba(52, 211, 153, 0.18); border: 1px solid rgba(52, 211, 153, 0.35); color: #ecfdf5; border-bottom-right-radius: 4px; }
     .chat-btns { display: flex; flex-wrap: wrap; gap: 7px; }
     .chat-btn {
-      font-size: 11.5px; font-weight: 600; padding: 6px 11px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 600; padding: 7px 11px; border-radius: 999px;
       background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.3);
       color: #bae6fd; cursor: pointer; transition: .2s;
     }
     .chat-btn:hover { background: rgba(56, 189, 248, 0.25); }
 
     /* Sections */
-    section { padding: 84px 0; }
-    .sec-head { max-width: 660px; margin-bottom: 44px; }
-    .eyebrow {
-      font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
-      color: var(--accent); margin-bottom: 10px;
-    }
-    .sec-head h2 { font-size: clamp(28px, 3.4vw, 40px); margin-bottom: 12px; }
-    .sec-head p { font-size: 16px; color: var(--muted); }
+    section { padding: 80px 0; }
+    .sec-head { max-width: 660px; margin-bottom: 40px; }
+    .eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 10px; }
+    .sec-head h2 { font-size: clamp(26px, 3.4vw, 40px); margin-bottom: 12px; }
+    .sec-head p { font-size: 15.5px; color: var(--muted); }
 
-    /* Bento Grid with Mouse Spotlight */
+    /* Bento Grid */
     .bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
     .bcard {
       position: relative; overflow: hidden;
       background: var(--card); border: 1px solid var(--card-border);
-      border-radius: 20px; padding: 28px;
-      transition: transform .25s ease, border-color .25s ease;
+      border-radius: 20px; padding: 26px; transition: transform .25s ease, border-color .25s ease;
     }
     .bcard::before {
       content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
@@ -251,79 +243,90 @@
     .bcard:hover { transform: translateY(-4px); border-color: rgba(56, 189, 248, 0.38); }
     .span-7 { grid-column: span 7; }
     .span-5 { grid-column: span 5; }
-    .span-6 { grid-column: span 6; }
-    .span-4 { grid-column: span 4; }
     .bicon {
-      width: 42px; height: 42px; border-radius: 12px;
+      width: 40px; height: 40px; border-radius: 12px;
       background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.25);
       display: inline-flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 14px; color: var(--accent); margin-bottom: 16px;
+      font-weight: 800; font-size: 13.5px; color: var(--accent); margin-bottom: 14px;
     }
-    .bcard h3 { font-size: 20px; margin-bottom: 10px; }
+    .bcard h3 { font-size: 19.5px; margin-bottom: 10px; }
     .bcard p { font-size: 14.5px; color: var(--muted); }
-    .chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
-    .chip {
-      font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
-      background: rgba(255,255,255,0.05); border: 1px solid rgba(148,163,184,0.16); color: #cbd5e1;
-    }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 15px; }
+    .chip { font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,0.05); border: 1px solid rgba(148,163,184,0.16); color: #cbd5e1; }
 
-    /* Filterable Portfolio */
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    /* Portfolio */
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
     .fbtn {
-      padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      padding: 8px 15px; border-radius: 999px; font-size: 13px; font-weight: 600;
       background: rgba(255,255,255,0.04); border: 1px solid var(--card-border);
       color: var(--muted); cursor: pointer; transition: .2s;
     }
     .fbtn.active, .fbtn:hover { background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.45); color: #fff; }
-    .pgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .pgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .pcard {
       background: var(--card); border: 1px solid var(--card-border); border-radius: 18px;
-      padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
-      transition: all .25s ease;
+      padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: all .25s ease;
     }
-    .pcard:hover { transform: translateY(-5px); border-color: rgba(56, 189, 248, 0.42); box-shadow: 0 20px 45px rgba(0,0,0,0.4); }
+    .pcard:hover { transform: translateY(-4px); border-color: rgba(56, 189, 248, 0.42); box-shadow: 0 18px 42px rgba(0,0,0,0.4); }
     .pcard.hidden { display: none; }
-    .ptop { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .ptop { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
     .ptag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); background: rgba(56,189,248,0.12); padding: 4px 10px; border-radius: 999px; }
     .plive { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 600; color: var(--emerald); }
-    .pcard h3 { font-size: 19px; margin-bottom: 8px; }
-    .pcard p { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
-    .pfoot { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid rgba(148,163,184,0.12); font-size: 12.5px; }
+    .pcard h3 { font-size: 18.5px; margin-bottom: 8px; }
+    .pcard p { font-size: 13.8px; color: var(--muted); margin-bottom: 16px; }
+    .pfoot { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid rgba(148,163,184,0.12); font-size: 12.5px; }
     .pfoot span { color: var(--muted); font-family: ui-monospace, SFMono-Regular, monospace; }
     .pfoot a { color: var(--accent); font-weight: 700; }
-    .pfoot a:hover { text-decoration: underline; }
 
     /* About & Education */
     .split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: start; }
-    .edu-box {
-      background: var(--card); border: 1px solid var(--card-border);
-      border-radius: 16px; padding: 20px 22px; margin-bottom: 14px;
-    }
+    .edu-box { background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; }
     .edu-box h4 { font-size: 16.5px; margin-bottom: 4px; }
     .edu-box p { font-size: 13.5px; color: var(--muted); }
 
-    /* CTA */
-    .cta {
-      background: linear-gradient(135deg, rgba(56,189,248,0.14), rgba(129,140,248,0.14));
-      border: 1px solid rgba(56,189,248,0.28);
-      border-radius: 26px; padding: 52px 44px;
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;
+    /* Interactive Contact / Inquiry Builder */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(11, 17, 32, 0.96));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 24px; padding: 40px;
+      display: grid; grid-template-columns: 1fr 1.05fr; gap: 36px; align-items: center;
     }
-    .cta h2 { font-size: clamp(26px, 3vw, 36px); margin-bottom: 10px; }
-    .cta p { color: #cbd5e1; max-width: 560px; }
+    .topic-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tpill {
+      padding: 7px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--card-border);
+      color: #cbd5e1; cursor: pointer; transition: .2s;
+    }
+    .tpill.active { background: rgba(56, 189, 248, 0.18); border-color: var(--accent); color: #fff; }
+    .qinput {
+      width: 100%; background: rgba(2, 6, 23, 0.7); border: 1px solid rgba(148,163,184,0.22);
+      border-radius: 12px; padding: 12px 14px; color: #fff; font-size: 14px; font-family: inherit;
+      margin-bottom: 12px; outline: none;
+    }
+    .qinput:focus { border-color: var(--accent); }
+    .safety-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
 
-    footer { border-top: 1px solid rgba(148,163,184,0.12); padding: 28px 0; font-size: 13px; color: var(--muted); }
+    footer { border-top: 1px solid rgba(148,163,184,0.12); padding: 26px 0; font-size: 13px; color: var(--muted); }
     .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 
-    /* Reveal animation */
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s ease, transform .55s ease; }
     .reveal.show { opacity: 1; transform: translateY(0); }
 
     @media (max-width: 960px) {
-      .hero-grid, .split, .pgrid { grid-template-columns: 1fr; }
-      .span-7, .span-5, .span-6, .span-4 { grid-column: span 12; }
-      .nav-links { display: none; }
-      .cta { padding: 34px 24px; }
+      .hero-grid, .split, .pgrid, .contact-card { grid-template-columns: 1fr; }
+      .span-7, .span-5 { grid-column: span 12; }
+      .nav-links, .desktop-cta { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .contact-card { padding: 28px 22px; }
+    }
+    @media (max-width: 520px) {
+      .hero { padding: 48px 0 40px; }
+      section { padding: 58px 0; }
+      .kpi-row { grid-template-columns: 1fr 1fr; }
+      .kpi:last-child { grid-column: span 2; }
+      .console-bar { justify-content: center; }
+      .dots { display: none; }
+      .hero-actions .btn { width: 100%; }
     }
   </style>
 </head>
@@ -339,7 +342,7 @@
         <span>Emre Güneş<span style="color:var(--accent)">.</span></span>
       </a>
       <nav class="nav-links">
-        <a href="#systems" data-i18n="nav_systems">Systems</a>
+        <a href="#systems" data-i18n="nav_systems">Services</a>
         <a href="#projects" data-i18n="nav_projects">Live Work</a>
         <a href="#about" data-i18n="nav_about">About</a>
         <a href="cv.html" data-i18n="nav_cv">1-Page CV</a>
@@ -349,9 +352,17 @@
           <button id="btnEn" class="active" onclick="setLang('en')">EN</button>
           <button id="btnTr" onclick="setLang('tr')">TR</button>
         </div>
-        <a href="#contact" class="btn btn-primary" style="padding: 9px 16px; font-size: 13px;" data-i18n="nav_cta">Contact</a>
+        <a href="#contact" class="btn btn-primary desktop-cta" style="padding: 9px 16px; font-size: 13px;" data-i18n="nav_cta">Contact</a>
+        <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('mobileDrawer').classList.toggle('open')">☰</button>
       </div>
     </div>
+    <nav id="mobileDrawer" class="mobile-drawer">
+      <a href="#systems" onclick="closeMenu()" data-i18n="nav_systems">Services</a>
+      <a href="#projects" onclick="closeMenu()" data-i18n="nav_projects">Live Work</a>
+      <a href="#about" onclick="closeMenu()" data-i18n="nav_about">About</a>
+      <a href="cv.html" onclick="closeMenu()" data-i18n="nav_cv">1-Page CV</a>
+      <a href="#contact" onclick="closeMenu()" style="color:var(--accent)" data-i18n="nav_cta">Contact →</a>
+    </nav>
   </header>
 
   <!-- Hero -->
@@ -360,7 +371,7 @@
       <div>
         <div class="badge">
           <span class="pulse"></span>
-          <span data-i18n="hero_badge">Available for EU Tech Conferences, Digital Partnerships &amp; Growth Projects</span>
+          <span data-i18n="hero_badge">Performance Advertiser &amp; Software Developer · Alanya, Türkiye</span>
         </div>
         <h1 data-i18n-html="hero_title">Digital Advertising &amp; Software that <span class="grad-text">makes your phone ring.</span></h1>
         <p class="hero-lead" data-i18n-html="hero_lead">
@@ -373,8 +384,8 @@
         </div>
         <div class="hero-tags">
           <span data-i18n="tag_loc">📍 Alanya, Türkiye</span>
-          <span data-i18n="tag_live">⚡ 6+ Live Commercial Websites</span>
-          <span data-i18n="tag_eu">🌍 EU &amp; TR Tech Ecosystem</span>
+          <span data-i18n="tag_live">⚡ 6 Live Client Websites</span>
+          <span data-i18n="tag_eu">🌍 EU &amp; TR Ecosystem</span>
         </div>
       </div>
 
@@ -383,48 +394,37 @@
         <div class="console-bar">
           <div class="dots"><span></span><span></span><span></span></div>
           <div class="console-tabs">
-            <button class="ctab active" onclick="openTab('ads', this)" data-i18n="tab_ads">Ad Engine</button>
+            <button class="ctab active" onclick="openTab('ads', this)" data-i18n="tab_ads">Ad Proof</button>
             <button class="ctab" onclick="openTab('ai', this)" data-i18n="tab_ai">AI Bot Demo</button>
             <button class="ctab" onclick="openTab('ops', this)" data-i18n="tab_ops">Booking Ops</button>
           </div>
         </div>
         <div class="console-body">
-          <!-- Tab 1: Performance Ads -->
+          <!-- Tab 1: Real Verified Campaign Proof -->
           <div id="tab-ads" class="cpanel active">
             <div class="kpi-row">
-              <div class="kpi"><div class="kpi-v">6+</div><div class="kpi-l" data-i18n="kpi_1">Live Client Sites</div></div>
-              <div class="kpi"><div class="kpi-v">24/7</div><div class="kpi-l" data-i18n="kpi_2">Lead Capture</div></div>
-              <div class="kpi"><div class="kpi-v">Meta+G</div><div class="kpi-l" data-i18n="kpi_3">Multi-Channel Ads</div></div>
+              <div class="kpi"><div class="kpi-v">367+</div><div class="kpi-l" data-i18n="kpi_1">DM Leads / 14 Days</div></div>
+              <div class="kpi"><div class="kpi-v good">-18%</div><div class="kpi-l" data-i18n="kpi_2">Cost / Lead Drop</div></div>
+              <div class="kpi"><div class="kpi-v">365d</div><div class="kpi-l" data-i18n="kpi_3">Exclusion Shield</div></div>
             </div>
-            <div class="bar-list">
-              <div class="bar-item">
-                <div class="bar-head"><span data-i18n="b1">Direct Call &amp; WhatsApp Conversion</span><span>94%</span></div>
-                <div class="bar-track"><div class="bar-fill" style="width:94%"></div></div>
-              </div>
-              <div class="bar-item">
-                <div class="bar-head"><span data-i18n="b2">Audience Segmentation &amp; Exclusion</span><span>89%</span></div>
-                <div class="bar-track"><div class="bar-fill" style="width:89%"></div></div>
-              </div>
-              <div class="bar-item">
-                <div class="bar-head"><span data-i18n="b3">AI Short-Form Video Ad Creatives</span><span>92%</span></div>
-                <div class="bar-track"><div class="bar-fill" style="width:92%"></div></div>
-              </div>
+            <div class="proof-box" data-i18n-html="proof_text">
+              <strong>Real Campaign Optimization (Dec 2026):</strong> Reduced cost per qualified Instagram DM from <strong>15.66 TRY → 12.89 TRY</strong> in week 2 using 365-day audience exclusions, age/radius targeting, day-parting schedules, and 3-way A/B video creative tests.
             </div>
           </div>
 
           <!-- Tab 2: Interactive WhatsApp AI Bot Demo -->
           <div id="tab-ai" class="cpanel">
             <div class="chat-box" id="chatBox">
-              <div class="msg in" data-i18n="chat_welcome">👋 Hi! I'm Emre's automated WhatsApp AI assistant. Click a prompt below to see how I qualify incoming ad leads in 2 seconds:</div>
+              <div class="msg in" data-i18n="chat_welcome">👋 Hi! I'm Emre's automated WhatsApp AI assistant. Tap a button below to see how incoming ad leads are handled in 2 seconds:</div>
             </div>
             <div class="chat-btns">
-              <button class="chat-btn" onclick="simChat('price')" data-i18n="cb_1">Ask Pricing &amp; Availability</button>
-              <button class="chat-btn" onclick="simChat('book')" data-i18n="cb_2">Book Appointment</button>
-              <button class="chat-btn" onclick="simChat('collab')" data-i18n="cb_3">EU Conference Collab</button>
+              <button class="chat-btn" onclick="simChat('price')" data-i18n="cb_1">Ask Pricing</button>
+              <button class="chat-btn" onclick="simChat('book')" data-i18n="cb_2">Book Slot</button>
+              <button class="chat-btn" onclick="simChat('collab')" data-i18n="cb_3">EU Collab</button>
             </div>
           </div>
 
-          <!-- Tab 3: Multi-Channel Property & Booking Ops -->
+          <!-- Tab 3: Booking Ops -->
           <div id="tab-ops" class="cpanel">
             <div class="kpi-row">
               <div class="kpi"><div class="kpi-v">Airbnb</div><div class="kpi-l" data-i18n="op_1">Short-Term Rental</div></div>
@@ -444,7 +444,7 @@
   <section id="systems" class="reveal">
     <div class="wrap">
       <div class="sec-head">
-        <div class="eyebrow" data-i18n="sys_eye">Core Systems</div>
+        <div class="eyebrow" data-i18n="sys_eye">What I Do</div>
         <h2 data-i18n="sys_h2">Four engines built for measurable impact.</h2>
         <p data-i18n="sys_p">Every project combines clean code with real commercial distribution so businesses get actual calls, messages, and bookings.</p>
       </div>
@@ -459,16 +459,16 @@
         </div>
         <div class="bcard span-5">
           <div class="bicon">02</div>
-          <h3 data-i18n="s2_t">AI Creatives &amp; WhatsApp Bots</h3>
-          <p data-i18n="s2_d">AI-powered short-form video ad creatives and automated 24/7 WhatsApp assistants that qualify incoming inquiries and route hot leads straight to booking.</p>
+          <h3 data-i18n="s2_t">Video Ad Creatives &amp; WhatsApp AI</h3>
+          <p data-i18n="s2_d">AI-assisted short-form video ad creatives and automated 24/7 WhatsApp assistants that qualify incoming inquiries and route hot leads straight to booking.</p>
           <div class="chip-row">
             <span class="chip">Python</span><span class="chip" data-i18n="c_video">AI Video Ads</span><span class="chip">WhatsApp AI</span>
           </div>
         </div>
         <div class="bcard span-5">
           <div class="bicon">03</div>
-          <h3 data-i18n="s3_t">Production Web Engineering</h3>
-          <p data-i18n="s3_d">Fast, mobile-first commercial websites, service showcases, and custom tracking dashboards built with clean HTML5, CSS3, JavaScript, and SEO structured data.</p>
+          <h3 data-i18n="s3_t">Conversion Business Websites</h3>
+          <p data-i18n="s3_d">Fast, mobile-first commercial websites that rank on Google, load in under a second on phones, and turn visitors into direct calls and WhatsApp messages.</p>
           <div class="chip-row">
             <span class="chip">HTML5 / CSS3</span><span class="chip">JavaScript</span><span class="chip">SEO</span>
           </div>
@@ -562,14 +562,14 @@
     <div class="wrap split">
       <div>
         <div class="eyebrow" data-i18n="ab_eye">About</div>
-        <h2 style="font-size: clamp(28px, 3vw, 38px); margin-bottom: 16px;" data-i18n="ab_h2">Practical builder. Zero fluff.</h2>
+        <h2 style="font-size: clamp(26px, 3vw, 38px); margin-bottom: 16px;" data-i18n="ab_h2">Practical builder. Zero fluff.</h2>
         <p style="color:#cbd5e1; margin-bottom: 14px;" data-i18n="ab_p1">
-          I am Emre Güneş, an independent Software Developer and Digital Growth Specialist based in Alanya, Türkiye. Alongside my university studies, I build production websites, manage Meta &amp; Google Ads budgets, and develop AI automation workflows for businesses across Türkiye and Europe.
+          I am Emre Güneş, a Performance Advertiser and Software Developer based in Alanya, Türkiye. Alongside my university studies, I manage Meta &amp; Google Ads campaigns, build conversion websites, and develop 24/7 WhatsApp AI automation for businesses across Türkiye and Europe.
         </p>
         <p style="color:var(--muted); margin-bottom: 24px;" data-i18n="ab_p2">
           In 2027, I am actively expanding my international footprint—participating in European scientific conferences, student-run tech summits, and cross-border digital partnerships.
         </p>
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
           <a href="cv.html" class="btn btn-primary" data-i18n="ab_cv">Open 1-Page CV</a>
           <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
         </div>
@@ -588,18 +588,32 @@
     </div>
   </section>
 
-  <!-- Contact -->
+  <!-- Interactive Contact Builder -->
   <section id="contact" class="reveal" style="padding-top: 20px;">
     <div class="wrap">
-      <div class="cta">
+      <div class="contact-card">
         <div>
-          <h2 data-i18n="cta_h2">Ready to build or collaborate?</h2>
-          <p data-i18n="cta_p">Reach out for European conference collaborations, community partnerships, web engineering, or performance ad systems.</p>
+          <div class="eyebrow" data-i18n="cta_eye">Direct Contact</div>
+          <h2 style="font-size: clamp(26px, 3vw, 36px); margin-bottom: 12px;" data-i18n="cta_h2">Tell me what you want to grow.</h2>
+          <p style="color:#cbd5e1; margin-bottom: 22px;" data-i18n="cta_p">Pick a topic on the right to generate a direct message—whether you need Meta/Google Ads, a business website, WhatsApp AI automation, or a European conference collaboration.</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
+            <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+          </div>
         </div>
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <a href="mailto:emrecan1.xy@gmail.com" class="btn btn-primary" data-i18n="cta_mail">Email Me →</a>
-          <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
-          <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        <div>
+          <div class="topic-pills" id="topicPills">
+            <button class="tpill active" onclick="pickTopic(this, 'Instagram & Google Ads')" data-i18n="tp_1">Instagram &amp; Google Ads</button>
+            <button class="tpill" onclick="pickTopic(this, 'Business Website')" data-i18n="tp_2">Business Website</button>
+            <button class="tpill" onclick="pickTopic(this, 'WhatsApp AI Bot')" data-i18n="tp_3">WhatsApp AI Bot</button>
+            <button class="tpill" onclick="pickTopic(this, 'EU Conference / Partnership')" data-i18n="tp_4">EU Conference</button>
+          </div>
+          <input id="bizInput" class="qinput" type="text" placeholder="Your business name or project idea (optional)" />
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="btn btn-primary" onclick="sendDirectMail()" data-i18n="cta_send">Send Direct Email →</button>
+            <a href="cv.html" class="btn btn-ghost" data-i18n="cta_cv2">View 1-Page CV</a>
+          </div>
+          <div class="safety-note" data-i18n="cta_safe">No spam. Direct personal reply within 24 hours.</div>
         </div>
       </div>
     </div>
@@ -607,20 +621,18 @@
 
   <footer>
     <div class="wrap foot-inner">
-      <span data-i18n="foot_left">© 2026 Emre Güneş · Software Developer &amp; Digital Growth Specialist</span>
+      <span data-i18n="foot_left">© 2026 Emre Güneş · Performance Advertiser &amp; Software Developer</span>
       <span data-i18n="foot_right">Alanya, Türkiye</span>
     </div>
   </footer>
 
   <script>
-    // Scroll Progress Bar
     window.addEventListener('scroll', () => {
       const h = document.documentElement;
       const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
       document.getElementById('scrollBar').style.width = pct + '%';
     });
 
-    // Mouse Spotlight on Bento Cards
     document.querySelectorAll('.bcard').forEach(card => {
       card.addEventListener('mousemove', e => {
         const r = card.getBoundingClientRect();
@@ -629,13 +641,13 @@
       });
     });
 
-    // Scroll Reveal
     const io = new IntersectionObserver(entries => {
       entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('show'); });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // Console Tabs
+    function closeMenu() { document.getElementById('mobileDrawer').classList.remove('open'); }
+
     function openTab(id, btn) {
       document.querySelectorAll('.cpanel').forEach(p => p.classList.remove('active'));
       document.querySelectorAll('.ctab').forEach(b => b.classList.remove('active'));
@@ -643,7 +655,6 @@
       btn.classList.add('active');
     }
 
-    // Portfolio Filter
     function filterProj(cat, btn) {
       document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -652,13 +663,29 @@
       });
     }
 
-    // Interactive WhatsApp AI Bot Demo
+    let selectedTopic = 'Instagram & Google Ads';
+    function pickTopic(btn, topic) {
+      selectedTopic = topic;
+      document.querySelectorAll('.tpill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+    }
+    function sendDirectMail() {
+      const note = document.getElementById('bizInput').value.trim();
+      const subj = encodeURIComponent('Inquiry: ' + selectedTopic);
+      const body = encodeURIComponent(
+        (currentLang === 'tr'
+          ? 'Merhaba Emre,\n\nKonu: ' + selectedTopic + (note ? '\nDetay: ' + note : '') + '\n\nMüsait olduğunda görüşebilir miyiz?'
+          : 'Hi Emre,\n\nTopic: ' + selectedTopic + (note ? '\nDetails: ' + note : '') + '\n\nWould love to connect for a quick chat.')
+      );
+      window.location.href = 'mailto:emrecan1.xy@gmail.com?subject=' + subj + '&body=' + body;
+    }
+
     let currentLang = 'en';
     const botReplies = {
       en: {
-        price: ["Can I get pricing and today's availability?", "✅ Sent! Our packages start from 1,500 TL with instant booking slots open between 14:00–22:00. Shall I reserve a slot for you now?"],
-        book: ["I'd like to book an appointment today.", "📅 Confirmed! Drop your preferred time and phone number—our team will lock in your appointment within 2 minutes."],
-        collab: ["Are you open to EU tech conference collaborations?", "🌍 Yes! I'm available for 2027 European conference volunteering, IT delegate roles, and pro-bono ad/web growth support. Let's connect via email!"]
+        price: ["Can I get pricing and today's availability?", "✅ Sent! Our packages and open slots between 14:00–22:00 are ready. Shall I reserve a time for you now?"],
+        book: ["I'd like to book an appointment today.", "📅 Confirmed! Drop your preferred time and phone number—our team will lock it in within 2 minutes."],
+        collab: ["Are you open to EU tech conference collaborations?", "🌍 Yes! I'm available for 2027 European conference volunteering, IT delegate roles, and pro-bono ad/web growth support."]
       },
       tr: {
         price: ["Fiyat ve bugün için müsaitlik öğrenebilir miyim?", "✅ İletildi! Paketlerimiz ve 14:00–22:00 arası müsait saatlerimiz hazır. Hemen sizin için bir saat ayırayım mı?"],
@@ -669,13 +696,9 @@
     function simChat(type) {
       const box = document.getElementById('chatBox');
       const pair = botReplies[currentLang][type];
-      box.innerHTML = `
-        <div class="msg out">${pair[0]}</div>
-        <div class="msg in">${pair[1]}</div>
-      `;
+      box.innerHTML = `<div class="msg out">${pair[0]}</div><div class="msg in">${pair[1]}</div>`;
     }
 
-    // Complete 100% EN/TR Dictionary (zero leftover strings!)
     const dict = {
       en: {
         page_title: "Emre Güneş — Digital Advertiser & Software Developer",
@@ -684,18 +707,18 @@
         hero_title: 'Digital Advertising &amp; Software that <span class="grad-text">makes your phone ring.</span>',
         hero_lead: "I'm <strong>Emre Güneş</strong> — a Performance Advertiser &amp; Software Developer in Alanya, Türkiye. I help businesses win real customers through Instagram (Meta) &amp; Google Ads, backed by conversion-focused websites and 24/7 WhatsApp AI assistants.",
         cta_contact: "Work With Me →", cta_cv: "1-Page PDF CV",
-        tag_loc: "📍 Alanya, Türkiye", tag_live: "⚡ 6+ Live Commercial Websites", tag_eu: "🌍 EU & TR Tech Ecosystem",
-        tab_ads: "Ad Engine", tab_ai: "AI Bot Demo", tab_ops: "Booking Ops",
-        kpi_1: "Live Client Sites", kpi_2: "Lead Capture", kpi_3: "Multi-Channel Ads",
-        b1: "Direct Call & WhatsApp Conversion", b2: "Audience Segmentation & Exclusion", b3: "AI Short-Form Video Ad Creatives",
-        chat_welcome: "👋 Hi! I'm Emre's automated WhatsApp AI assistant. Click a prompt below to see how I qualify incoming ad leads in 2 seconds:",
-        cb_1: "Ask Pricing & Availability", cb_2: "Book Appointment", cb_3: "EU Conference Collab",
+        tag_loc: "📍 Alanya, Türkiye", tag_live: "⚡ 6 Live Client Websites", tag_eu: "🌍 EU & TR Ecosystem",
+        tab_ads: "Ad Proof", tab_ai: "AI Bot Demo", tab_ops: "Booking Ops",
+        kpi_1: "DM Leads / 14 Days", kpi_2: "Cost / Lead Drop", kpi_3: "Exclusion Shield",
+        proof_text: "<strong>Real Campaign Optimization (Dec 2026):</strong> Reduced cost per qualified Instagram DM from <strong>15.66 TRY → 12.89 TRY</strong> in week 2 using 365-day audience exclusions, age/radius targeting, day-parting schedules, and 3-way A/B video creative tests.",
+        chat_welcome: "👋 Hi! I'm Emre's automated WhatsApp AI assistant. Tap a button below to see how incoming ad leads are handled in 2 seconds:",
+        cb_1: "Ask Pricing", cb_2: "Book Slot", cb_3: "EU Collab",
         op_1: "Short-Term Rental", op_2: "Global Guests", op_3: "Direct Demand",
         op_desc: "Hands-on commercial experience managing multi-platform property occupancy (Airbnb, Booking.com, local portals) and pairing listings with direct performance ads to maximize monthly revenue for property owners in Alanya.",
-        sys_eye: "Core Systems", sys_h2: "Four engines built for measurable impact.", sys_p: "Every project combines clean code with real commercial distribution so businesses get actual calls, messages, and bookings.",
+        sys_eye: "What I Do", sys_h2: "Four engines built for measurable impact.", sys_p: "Every project combines clean code with real commercial distribution so businesses get actual calls, messages, and bookings.",
         s1_t: "Instagram (Meta) & Google Ads", s1_d: "No wasted ad spend. I put your business in front of ready-to-buy customers on Instagram, Facebook, and Google Search using smart location & age targeting, scroll-stopping video ads, and direct call/WhatsApp campaigns.",
-        s2_t: "AI Creatives & WhatsApp Bots", s2_d: "AI-powered short-form video ad creatives and automated 24/7 WhatsApp assistants that qualify incoming inquiries and route hot leads straight to booking.",
-        s3_t: "Production Web Engineering", s3_d: "Fast, mobile-first commercial websites, service showcases, and custom tracking dashboards built with clean HTML5, CSS3, JavaScript, and SEO structured data.",
+        s2_t: "Video Ad Creatives & WhatsApp AI", s2_d: "AI-assisted short-form video ad creatives and automated 24/7 WhatsApp assistants that qualify incoming inquiries and route hot leads straight to booking.",
+        s3_t: "Conversion Business Websites", s3_d: "Fast, mobile-first commercial websites that rank on Google, load in under a second on phones, and turn visitors into direct calls and WhatsApp messages.",
         s4_t: "Hospitality & Property Acquisition", s4_d: "Multi-channel occupancy management across Airbnb, Booking.com, and local real estate portals—connecting property owners in Alanya with vetted domestic and international guests.",
         c_lead: "Direct Lead-Gen", c_ab: "A/B Testing", c_video: "AI Video Ads", c_hosp: "Hospitality Ops", c_intl: "International Guests",
         proj_eye: "Live Portfolio", proj_h2: "6 production websites running in the wild.", proj_p: "Filter by track and open any live commercial deployment directly.",
@@ -709,12 +732,15 @@
         p_cekici: "Mobile-first emergency roadside & locksmith landing site optimized for high-intent calls.",
         p_ladyluks: "Hospitality showcase paired with data-optimized Instagram ad campaigns and automated lead routing.",
         ab_eye: "About", ab_h2: "Practical builder. Zero fluff.",
-        ab_p1: "I am Emre Güneş, an independent Software Developer and Digital Growth Specialist based in Alanya, Türkiye. Alongside my university studies, I build production websites, manage Meta & Google Ads budgets, and develop AI automation workflows for businesses across Türkiye and Europe.",
+        ab_p1: "I am Emre Güneş, a Performance Advertiser and Software Developer based in Alanya, Türkiye. Alongside my university studies, I manage Meta & Google Ads campaigns, build conversion websites, and develop 24/7 WhatsApp AI automation for businesses across Türkiye and Europe.",
         ab_p2: "In 2027, I am actively expanding my international footprint—participating in European scientific conferences, student-run tech summits, and cross-border digital partnerships.",
         ab_cv: "Open 1-Page CV", edu_eye: "Education",
         edu_1: "Software & Technology Studies · Alanya, Türkiye (Active)", edu_2: "Software Engineering · Prior Coursework",
-        cta_h2: "Ready to build or collaborate?", cta_p: "Reach out for European conference collaborations, community partnerships, web engineering, or performance ad systems.", cta_mail: "Email Me →",
-        foot_left: "© 2026 Emre Güneş · Software Developer & Digital Growth Specialist", foot_right: "Alanya, Türkiye"
+        cta_eye: "Direct Contact", cta_h2: "Tell me what you want to grow.", cta_p: "Pick a topic on the right to generate a direct message—whether you need Meta/Google Ads, a business website, WhatsApp AI automation, or a European conference collaboration.",
+        tp_1: "Instagram & Google Ads", tp_2: "Business Website", tp_3: "WhatsApp AI Bot", tp_4: "EU Conference",
+        ph_biz: "Your business name or project idea (optional)",
+        cta_send: "Send Direct Email →", cta_cv2: "View 1-Page CV", cta_safe: "No spam. Direct personal reply within 24 hours.",
+        foot_left: "© 2026 Emre Güneş · Performance Advertiser & Software Developer", foot_right: "Alanya, Türkiye"
       },
       tr: {
         page_title: "Emre Güneş — Dijital Reklamcı & Yazılım Geliştirici",
@@ -723,15 +749,15 @@
         hero_title: 'İşletmenizin telefonunu çaldıran <span class="grad-text">reklam ve yazılım sistemleri.</span>',
         hero_lead: "Ben <strong>Emre Güneş</strong> — Alanya merkezli <strong>Dijital Reklamcı</strong> ve <strong>Yazılım Geliştiriciyim</strong>. Instagram (Meta), Google ve WhatsApp reklamlarıyla işletmelere doğrudan müşteri getiriyor; reklamdan gelen kişiyi anında aramaya ve randevuya çeviren web siteleri ile 7/24 çalışan yapay zeka asistanları kuruyorum.",
         cta_contact: "Birlikte Çalışalım →", cta_cv: "1 Sayfalık PDF CV",
-        tag_loc: "📍 Alanya, Türkiye", tag_live: "⚡ 6+ Canlı Ticari Web Sitesi", tag_eu: "🌍 Avrupa & Türkiye Teknoloji Ağı",
-        tab_ads: "Reklam Motoru", tab_ai: "AI Bot Demosu", tab_ops: "Kiralama & Rezervasyon",
-        kpi_1: "Canlı Müşteri Sitesi", kpi_2: "Müşteri Karşılama", kpi_3: "Çok Kanallı Reklam",
-        b1: "Doğrudan Arama & WhatsApp Dönüşümü", b2: "Hedef Kitle Segmentasyonu & Hariç Tutma", b3: "Yapay Zeka Kısa Video Reklam Kreatifleri",
+        tag_loc: "📍 Alanya, Türkiye", tag_live: "⚡ 6 Canlı Müşteri Sitesi", tag_eu: "🌍 Avrupa & Türkiye Ağı",
+        tab_ads: "Reklam Kanıtı", tab_ai: "AI Bot Demosu", tab_ops: "Kiralama & Rezervasyon",
+        kpi_1: "14 Günde DM Talebi", kpi_2: "Maliyet Düşüşü", kpi_3: "Hariç Tutma Kalkanı",
+        proof_text: "<strong>Gerçek Kampanya Optimizasyonu (Aralık 2026):</strong> 365 günlük hedef kitle hariç tutma kalkanı, yaş/konum daraltma, gün-saat planlaması ve 3'lü video A/B testiyle Instagram DM maliyetini 2. haftada <strong>15,66 ₺ → 12,89 ₺</strong> seviyesine düşürdüm.",
         chat_welcome: "👋 Merhaba! Ben Emre'nin otomatik WhatsApp AI asistanıyım. Reklamlardan gelen müşterileri 2 saniyede nasıl yönlendirdiğimi görmek için aşağıdan bir buton seçin:",
-        cb_1: "Fiyat & Müsaitlik Sor", cb_2: "Randevu Oluştur", cb_3: "Avrupa Konferans İş Birliği",
-        op_1: "Kısa Dönem Kiralama", op_2: "Uluslararası Misafir", op_3: "Doğrudan Talep",
+        cb_1: "Fiyat Sor", cb_2: "Randevu Al", cb_3: "Avrupa İş Birliği",
+        op_1: "Kısa Dönem Kiralama", op_2: "Yabancı Misafir", op_3: "Doğrudan Talep",
         op_desc: "Alanya'da ev sahipleri için Airbnb, Booking.com ve yerel emlak platformlarında çok kanallı doluluk yönetimi; doğrudan performans reklamlarıyla aylık geliri maksimuma çıkaran müşteri kazanım operasyonları.",
-        sys_eye: "Ana Sistemler", sys_h2: "Ölçülebilir sonuç üreten 4 dijital motor.", sys_p: "Her projede temiz yazılımı gerçek ticari dağıtımla birleştiriyorum; böylece işletmeler doğrudan telefon, mesaj ve rezervasyon alıyor.",
+        sys_eye: "Ne Yapıyorum", sys_h2: "Ölçülebilir sonuç üreten 4 dijital motor.", sys_p: "Her projede temiz yazılımı gerçek ticari dağıtımla birleştiriyorum; böylece işletmeler doğrudan telefon, mesaj ve rezervasyon alıyor.",
         s1_t: "Instagram (Meta) & Google Reklamları", s1_d: "Paranızı boşa harcamadan, sadece gerçekten hizmetinizi arayan müşterilerin karşısına çıkmanızı sağlıyorum. Doğru konum, doğru yaş grubu, dikkat çeken video reklamlar ve akıllı bütçe yönetimiyle işletmenize doğrudan telefon araması ve WhatsApp mesajı getiriyorum.",
         s2_t: "Dikkat Çeken Video Reklamlar & WhatsApp Botları", s2_d: "Instagram'da izleten, tıklatan reklam videoları üretiyor; reklama basan müşteriyi 2 saniyede karşılayıp randevuya yönlendiren 7/24 WhatsApp asistanları kuruyorum.",
         s3_t: "Müşteri Getiren Web Siteleri", s3_d: "Sadece güzel duran değil; Google'da arandığında çıkan, telefonda 1 saniyede açılan ve ziyaretçiyi tek tıkla sizi aramaya yönlendiren profesyonel işletme siteleri yapıyorum.",
@@ -752,7 +778,10 @@
         ab_p2: "2027 yılında Avrupa'daki bilimsel konferanslar, öğrenci teknoloji zirveleri ve sınır ötesi dijital iş birlikleriyle uluslararası ağımı aktif olarak büyütüyorum.",
         ab_cv: "1 Sayfalık CV'yi Aç", edu_eye: "Eğitim",
         edu_1: "Yazılım & Teknoloji Eğitimi · Alanya, Türkiye (Aktif)", edu_2: "Yazılım Mühendisliği · Önceki Dönemler",
-        cta_h2: "Birlikte üretmeye hazır mısın?", cta_p: "Avrupa konferans iş birlikleri, topluluk partnerlikleri, web geliştirme veya performans reklam sistemleri için doğrudan ulaşın.", cta_mail: "E-posta Gönder →",
+        cta_eye: "Doğrudan İletişim", cta_h2: "Neyi büyütmek istediğinizi seçin.", cta_p: "Sağdan ihtiyacınızı seçin, hazır mesajla tek tıkla ulaşın — ister Instagram/Google reklamı, ister işletme sitesi, ister WhatsApp AI botu veya Avrupa iş birliği.",
+        tp_1: "Instagram & Google Reklamı", tp_2: "İşletme Web Sitesi", tp_3: "WhatsApp AI Botu", tp_4: "Avrupa Konferansı",
+        ph_biz: "İşletme adınız veya proje fikriniz (isteğe bağlı)",
+        cta_send: "Doğrudan E-posta Gönder →", cta_cv2: "1 Sayfalık CV'yi Gör", cta_safe: "Spam yok. 24 saat içinde bizzat dönüş.",
         foot_left: "© 2026 Emre Güneş · Dijital Reklamcı & Yazılım Geliştirici", foot_right: "Alanya, Türkiye"
       }
     };
@@ -763,6 +792,7 @@
       document.title = dict[l].page_title;
       document.getElementById('btnEn').classList.toggle('active', l === 'en');
       document.getElementById('btnTr').classList.toggle('active', l === 'tr');
+      document.getElementById('bizInput').placeholder = dict[l].ph_biz;
       const d = dict[l];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const k = el.getAttribute('data-i18n');
