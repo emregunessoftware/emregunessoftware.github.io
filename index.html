@@ -226,6 +226,15 @@
     }
     .pillar-card h3 { font-size: 19px; margin-bottom: 10px; line-height: 1.25; }
     .pillar-card p { font-size: 14.2px; color: var(--muted); line-height: 1.62; }
+    .impact-strip {
+      display: flex; align-items: center; gap: 7px; flex-wrap: wrap;
+      margin-top: 14px; padding: 9px 11px; border-radius: 10px;
+      background: rgba(52, 211, 153, 0.06); border: 1px solid rgba(52, 211, 153, 0.22);
+      font-size: 12px; font-weight: 600;
+    }
+    .imp-before { color: #94a3b8; text-decoration: line-through; opacity: 0.85; }
+    .imp-arrow { color: var(--accent); font-weight: 800; }
+    .imp-after { color: #6ee7b7; font-weight: 700; }
     .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
     .chip {
       font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
@@ -452,7 +461,12 @@
           <div>
             <div class="pnum">01</div>
             <h3 data-i18n="p1_t">Websites + Google Ads &amp; Google Maps</h3>
-            <p data-i18n="p1_d">I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—driving steady daily phone calls and multiplying both customer volume and shop revenue.</p>
+            <p data-i18n="p1_d">I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—taking shops from a few random inquiries to steady daily buyer calls.</p>
+            <div class="impact-strip">
+              <span class="imp-before" data-i18n="i1_b">2–3 calls/day</span>
+              <span class="imp-arrow">→</span>
+              <span class="imp-after" data-i18n="i1_a">20–30 calls/day · 5x–10x revenue</span>
+            </div>
           </div>
           <div class="chip-row">
             <span class="chip">Google Ads</span><span class="chip" data-i18n="c_maps">Google Maps</span><span class="chip" data-i18n="c_calls">Direct Calls</span>
@@ -463,7 +477,12 @@
           <div>
             <div class="pnum">02</div>
             <h3 data-i18n="p2_t">Instagram (Meta) Ads &amp; Automated AI Chat</h3>
-            <p data-i18n="p2_d">I run high-reach Instagram (Meta) campaigns with AI promotional videos to generate massive local demand, backed by automated Instagram DM &amp; WhatsApp chat assistants that reply instantly and convert messages into booked sales.</p>
+            <p data-i18n="p2_d">I turn quiet business Instagram pages into high-volume customer machines—combining high-reach Meta campaigns, AI promotional videos, and instant DM/WhatsApp chat assistants that lock in daily bookings.</p>
+            <div class="impact-strip">
+              <span class="imp-before" data-i18n="i2_b">Low organic reach</span>
+              <span class="imp-arrow">→</span>
+              <span class="imp-after" data-i18n="i2_a">Dozens of daily leads &amp; bookings</span>
+            </div>
           </div>
           <div class="chip-row">
             <span class="chip">Meta Ads</span><span class="chip" data-i18n="c_aivid">AI Video Ads</span><span class="chip" data-i18n="c_aichat">DM &amp; WhatsApp AI</span>
@@ -474,7 +493,12 @@
           <div>
             <div class="pnum">03</div>
             <h3 data-i18n="p3_t">Real Estate &amp; Rental Systems</h3>
-            <p data-i18n="p3_d">I build custom rental websites paired with Google Ads, Airbnb, and Booking.com to attract domestic and international guests—significantly growing occupancy and seasonal revenue for property owners on a commission model.</p>
+            <p data-i18n="p3_d">I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic &amp; international guest demand and scaling seasonal occupancy and revenue.</p>
+            <div class="impact-strip">
+              <span class="imp-before" data-i18n="i3_b">Empty calendar</span>
+              <span class="imp-arrow">→</span>
+              <span class="imp-after" data-i18n="i3_a">Multi-channel bookings &amp; scaled revenue</span>
+            </div>
           </div>
           <div class="chip-row">
             <span class="chip">Airbnb</span><span class="chip">Booking.com</span><span class="chip" data-i18n="c_rent">Rental Funnels</span>
@@ -799,9 +823,12 @@
         st1: "Live Commercial Business Websites", st2_n: "Google & Maps", st2: "Top-Ranking Search & Call Systems",
         st3_n: "Meta & AI Chat", st3: "High-Volume Instagram & WhatsApp Funnels", st4_n: "Apps & AI", st4: "Mobile Games, Flutter & Python Prototypes",
         s1_h2: "Digital Advertising Agency & Customer Systems", s1_aside: "Three proven engines designed to multiply customer volume and business revenue.",
-        p1_t: "Websites + Google Ads & Google Maps", p1_d: "I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—driving steady daily phone calls and multiplying both customer volume and shop revenue.",
-        p2_t: "Instagram (Meta) Ads & Automated AI Chat", p2_d: "I run high-reach Instagram (Meta) campaigns with AI promotional videos to generate massive local demand, backed by automated Instagram DM & WhatsApp chat assistants that reply instantly and convert messages into booked sales.",
-        p3_t: "Real Estate & Rental Systems", p3_d: "I build custom rental websites paired with Google Ads, Airbnb, and Booking.com to attract domestic and international guests—significantly growing occupancy and seasonal revenue for property owners on a commission model.",
+        p1_t: "Websites + Google Ads & Google Maps", p1_d: "I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—taking shops from a few random inquiries to steady daily buyer calls.",
+        i1_b: "2–3 calls/day", i1_a: "20–30 calls/day · 5x–10x revenue",
+        p2_t: "Instagram (Meta) Ads & Automated AI Chat", p2_d: "I turn quiet business Instagram pages into high-volume customer machines—combining high-reach Meta campaigns, AI promotional videos, and instant DM/WhatsApp chat assistants that lock in daily bookings.",
+        i2_b: "Low organic reach", i2_a: "Dozens of daily leads & bookings",
+        p3_t: "Real Estate & Rental Systems", p3_d: "I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic & international guest demand and scaling seasonal occupancy and revenue.",
+        i3_b: "Empty calendar", i3_a: "Multi-channel bookings & scaled revenue",
         c_maps: "Google Maps", c_calls: "Direct Calls", c_aivid: "AI Video Ads", c_aichat: "DM & WhatsApp AI", c_rent: "Rental Funnels",
         demo_tag: "INTERACTIVE DEMO", demo_h3: "See how automated DM & WhatsApp chat converts ad traffic.",
         demo_p: "When a customer clicks an Instagram or Google ad, the AI assistant responds in seconds, shares pricing and location, and locks in the appointment automatically.",
@@ -843,9 +870,12 @@
         st1: "Yayındaki Ticari İşletme Web Sitesi", st2_n: "Google & Haritalar", st2: "Üst Sıra Arama ve Telefon Sistemleri",
         st3_n: "Meta & AI Sohbet", st3: "Yüksek Hacimli Instagram & WhatsApp Akışı", st4_n: "Mobil & Yapay Zeka", st4: "Oyunlar, Flutter & Python Prototipleri",
         s1_h2: "Dijital Reklam Ajansı & Müşteri Sistemleri", s1_aside: "İşletmelerin müşteri sayısını ve cirosunu katlamak için kurduğum 3 ana sistem.",
-        p1_t: "1. Web Sitesi + Google Ads & Google Haritalar", p1_d: "Hizmet işletmeleri için hızlı ve yüksek dönüşümlü web siteleri kurup Google Ads ve Google Haritalar üst sıra reklamlarına bağlıyorum; telefonları sürekli çaldırarak işletmelerin müşteri sayısını ve cirosunu katlıyorum.",
-        p2_t: "2. Instagram (Meta) Reklamları & Otomatik Sohbet", p2_d: "Instagram (Meta) reklamları ve yapay zeka tanıtım videolarıyla işletmelere geniş kitlelerden yüksek hacimli müşteri akışı sağlıyorum; gelen talepleri anında karşılayan DM & WhatsApp otomatik sohbet sistemleriyle mesajları doğrudan satışa ve randevuya çeviriyorum.",
-        p3_t: "3. Emlak & Kiralama Sistemleri", p3_d: "Kiralık ev ve konaklama alanları için özel web sitelerini Google Ads, Airbnb ve Booking.com ile birleştirerek yerli ve yabancı müşteri akışını büyütüyor; mülk sahiplerinin doluluk oranını ve cirosunu doğrudan artırıyorum.",
+        p1_t: "1. Web Sitesi + Google Ads & Google Haritalar", p1_d: "Günde yalnızca 2–3 tesadüfi arama alan hizmet işletmelerini hızlı web siteleri, Google Ads ve Google Haritalar üst sıra reklamlarıyla günde 20–30 doğrudan müşteri aramasına taşıyor; dükkan cirosunu 5–10 katına kadar büyütüyorum.",
+        i1_b: "Günde 2–3 arama", i1_a: "Günde 20–30 müşteri · 5–10x ciro",
+        p2_t: "2. Instagram (Meta) Reklamları & Otomatik Sohbet", p2_d: "Sadece takipçilerine sıkışıp kalan işletme hesaplarını hedefli Meta reklamları ve yapay zeka tanıtım videolarıyla her gün onlarca yeni müşterinin yazdığı, otomatik DM & WhatsApp sohbetiyle anında satışa dönen yüksek hacimli kanallara çeviriyorum.",
+        i2_b: "Durgun Instagram", i2_a: "Her gün onlarca yeni müşteri & randevu",
+        p3_t: "3. Emlak & Kiralama Sistemleri", p3_d: "Boş kalan veya tek kanala bağlı mülkleri özel kiralama web sitesi, Google Ads, Airbnb ve Booking.com ağına bağlayarak yerli ve yabancı müşteri talebini katlıyor; mülk sahiplerinin doluluk oranını ve sezonluk cirosunu üst seviyeye taşıyorum.",
+        i3_b: "Boş takvim", i3_a: "Çok kanallı rezervasyon & yüksek ciro",
         c_maps: "Google Haritalar", c_calls: "Doğrudan Arama", c_aivid: "AI Reklam Videoları", c_aichat: "DM & WhatsApp AI", c_rent: "Kiralama Ağları",
         demo_tag: "CANLI DEMO", demo_h3: "Otomatik DM & WhatsApp sohbeti müşteriyi nasıl randevuya bağlar?",
         demo_p: "Müşteri Instagram veya Google reklamına tıkladığında yapay zeka asistanı saniyeler içinde yanıt verir, fiyat ve konum paylaşır ve randevuyu anında oluşturur.",
