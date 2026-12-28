@@ -1,746 +1,692 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emre Güneş — Software Developer & Digital Advertising Agency Founder</title>
-  <meta name="description" content="Emre Güneş — Software Developer & Digital Advertising Agency Founder. Google Ads & Maps, Instagram (Meta) campaigns with AI chat, rental systems, Google Play games, and live websites." />
+  <title>Emre Güneş — Software Developer &amp; Digital Advertising Agency Founder</title>
+  <meta name="description" content="Emre Güneş — Software Developer & Digital Advertising Agency Founder in Alanya, Türkiye. Google Ads & Maps, Instagram (Meta) Ads with automated AI chat, rental funnels, Google Play games, and live commercial websites." />
   <link rel="canonical" href="https://emregunessoftware.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #000000;
-      --bg-subtle: #0d0d0e;
-      --card-bg: rgba(28, 28, 30, 0.65);
-      --card-hover: rgba(44, 44, 46, 0.78);
-      --card-border: rgba(255, 255, 255, 0.12);
-      --card-border-hover: rgba(255, 255, 255, 0.25);
-
-      --text-main: #f5f5f7;
-      --text-muted: #86868b;
-      --text-dim: #6e6e73;
-
-      --apple-blue: #2997ff;
-      --apple-blue-hover: #0071e3;
-      --apple-green: #30d158;
-      --apple-orange: #ff9f0a;
-
-      --font-apple: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
-      --font-mono: "SF Mono", "JetBrains Mono", Menlo, monospace;
-
-      --maxw: 1140px;
-      --radius-lg: 20px;
-      --radius: 16px;
-      --radius-sm: 10px;
-      --radius-pill: 980px;
-      --gap: clamp(1.1rem, 3.5vw, 2.5rem);
+      --navy: #0b1826;
+      --navy2: #173d46;
+      --accent: #256e63;
+      --accent-d: #19574e;
+      --mint: #a4f4d4;
+      --ink: #0f2033;
+      --body: #3f4d63;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --bg: #ffffff;
+      --soft: #f0f4f6;
+      --card: #ffffff;
+      --header-bg: rgba(255, 255, 255, 0.92);
+      --pill-bg: #f1f5f9;
+      --impact-bg: #ecfdf5;
+      --impact-border: #a7f3d0;
+      --impact-text: #065f46;
+      --shadow: 0 12px 28px rgba(11, 24, 38, 0.06);
+      --radius: 18px;
+      --max: 1160px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; color-scheme: dark; background-color: var(--bg); overflow-x: clip; }
+    [data-theme="dark"] {
+      --ink: #f1f5f9;
+      --body: #cbd5e1;
+      --muted: #94a3b8;
+      --line: #1e2e3d;
+      --bg: #071019;
+      --soft: #0c1824;
+      --card: #10202e;
+      --header-bg: rgba(7, 16, 25, 0.9);
+      --pill-bg: rgba(255, 255, 255, 0.06);
+      --impact-bg: rgba(164, 244, 212, 0.08);
+      --impact-border: rgba(164, 244, 212, 0.28);
+      --impact-text: #a4f4d4;
+      --shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     body {
-      background-color: var(--bg);
-      color: var(--text-main);
-      font-family: var(--font-apple);
-      font-size: 16px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      overflow-x: clip;
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--body); background: var(--bg); line-height: 1.6;
+      -webkit-font-smoothing: antialiased; overflow-x: clip;
+      transition: background .25s ease, color .25s ease;
     }
-    a { color: inherit; text-decoration: none; transition: all .2s ease; }
-    ::selection { background: rgba(41, 151, 255, 0.35); color: #fff; }
-    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gap); }
+    a { text-decoration: none; color: inherit; }
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      color: var(--ink); line-height: 1.18; font-weight: 800;
+    }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 
-    /* Apple Glass Nav Bar */
-    .topbar {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(0, 0, 0, 0.76);
-      backdrop-filter: blur(20px) saturate(180%);
-      -webkit-backdrop-filter: blur(20px) saturate(180%);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-weight: 600; font-size: 14.5px; padding: 12px 22px; border-radius: 12px;
+      cursor: pointer; transition: .2s; border: 1.5px solid transparent;
     }
-    .topbar .wrap {
-      display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 1rem;
-    }
-    .brand {
-      font-weight: 600; font-size: 1.12rem; letter-spacing: -0.01em;
-      display: flex; align-items: center; gap: .6rem; color: var(--text-main); white-space: nowrap;
-    }
-    .brand-avatar {
-      width: 28px; height: 28px; border-radius: 50%;
-      background: #1c1c1e; border: 1px solid rgba(255, 255, 255, 0.22);
-      display: grid; place-items: center; font-size: .76rem; font-weight: 600; color: var(--text-main);
-    }
-    .brand .dot { color: var(--apple-blue); }
-    .nav { display: flex; gap: 1.5rem; align-items: center; }
-    .nav a {
-      font-size: .84rem; font-weight: 400; color: var(--text-muted);
-      position: relative; padding: .3rem 0; transition: color .2s ease;
-    }
-    .nav a:hover, .nav a.active { color: #fff; }
-    .nav a.active::after {
-      content: ''; position: absolute; left: 0; bottom: -2px;
-      width: 100%; height: 2px; background: var(--text-main); border-radius: 2px;
-    }
-    .nav-right { display: flex; align-items: center; gap: .6rem; }
-    .lang-pill {
-      display: inline-flex; background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-pill); padding: 2px;
-    }
-    .lang-pill button {
-      border: none; background: transparent; color: var(--text-muted);
-      font-size: .74rem; font-weight: 600; padding: .28rem .62rem; border-radius: var(--radius-pill);
-      cursor: pointer; transition: .2s;
-    }
-    .lang-pill button.active { background: #f5f5f7; color: #000; }
-    .menu-btn {
-      display: none; background: none; border: 0; cursor: pointer;
-      font-size: 1.4rem; color: var(--text-main);
-    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-d); transform: translateY(-1px); }
+    .btn-ghost { background: var(--card); color: var(--ink); border-color: var(--line); }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
 
-    /* Hero (Apple Pro Minimalism) */
+    /* Sticky Header */
+    header {
+      position: sticky; top: 0; z-index: 70;
+      background: var(--header-bg); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 14px; }
+    .logo { display: flex; align-items: center; gap: 11px; color: var(--ink); }
+    .logo-mark {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(135deg, #0b1826, #256e63);
+      color: #a4f4d4; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 14px; letter-spacing: -0.5px;
+    }
+    .brand-name { display: flex; flex-direction: column; font-weight: 800; font-size: 18px; line-height: 1.05; letter-spacing: -0.5px; }
+    .brand-name span { font-size: 9px; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase; color: var(--accent); margin-top: 3px; }
+    [data-theme="dark"] .brand-name span { color: var(--mint); }
+
+    .menu { display: flex; gap: 24px; list-style: none; }
+    .menu a { font-size: 14.5px; font-weight: 500; color: var(--body); transition: .2s; }
+    .menu a:hover { color: var(--accent); }
+    [data-theme="dark"] .menu a:hover { color: var(--mint); }
+
+    .nav-cta { display: flex; align-items: center; gap: 8px; }
+    .theme-btn, .lang-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 12.5px; font-weight: 700; color: var(--ink);
+      background: var(--pill-bg); border: 1px solid var(--line);
+      border-radius: 10px; padding: 7px 11px; cursor: pointer; transition: .2s;
+    }
+    .theme-btn:hover, .lang-btn:hover { border-color: var(--accent); }
+    .burger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer;
+      background: none; border: none; padding: 6px;
+    }
+    .burger span { width: 22px; height: 2px; background: var(--ink); border-radius: 2px; }
+    .mobile-nav {
+      display: none; flex-direction: column; gap: 6px; padding: 14px 24px 20px;
+      background: var(--bg); border-top: 1px solid var(--line);
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { padding: 10px 0; font-size: 15px; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--line); }
+
+    /* HERO (Exact Temel Technology Deep Teal/Navy + Mint + 3D Layered iPhones) */
     .hero {
-      position: relative; min-height: 78vh;
-      display: flex; align-items: flex-end;
-      padding: clamp(4.5rem, 10vw, 7.5rem) 0 clamp(3rem, 6vw, 4.5rem);
-      overflow: hidden; background: #000;
+      position: relative; overflow: hidden;
+      background: radial-gradient(ellipse at 85% 25%, #173d46 0, transparent 58%), #0b1826;
+      border-bottom: 1px solid #253b4b; color: #b4c7d5;
+      padding: 66px 0 58px;
     }
     .hero::before {
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background: radial-gradient(760px circle at 80% 10%, rgba(41, 151, 255, 0.09), transparent 65%);
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image: linear-gradient(#ffffff07 1px, transparent 1px), linear-gradient(90deg, #ffffff07 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(circle at 72% 42%, #000, transparent 78%);
+      mask-image: radial-gradient(circle at 72% 42%, #000, transparent 78%);
     }
-    .hero .wrap { position: relative; z-index: 2; width: 100%; }
-    .badge-status {
-      display: inline-flex; align-items: center; gap: .5rem;
-      padding: .35rem .88rem; border-radius: var(--radius-pill);
-      background: rgba(48, 209, 88, 0.1); border: 1px solid rgba(48, 209, 88, 0.26);
-      font-size: .78rem; font-weight: 500; color: var(--apple-green); margin-bottom: 1.35rem;
+    .hero .wrap { position: relative; z-index: 2; }
+    .hero-grid { display: grid; grid-template-columns: 1.02fr 1.04fr; gap: 40px; align-items: center; }
+    .proof {
+      display: inline-flex; align-items: center; gap: 9px;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 99px; padding: 7px 14px; font-size: 12.5px; font-weight: 600; color: #cedde8;
+      margin-bottom: 20px;
     }
-    .pulse-dot {
-      width: 7px; height: 7px; border-radius: 50%;
-      background: var(--apple-green); box-shadow: 0 0 8px var(--apple-green); flex-shrink: 0;
-    }
+    .proof .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(164, 244, 212, 0.16); }
     .hero h1 {
-      font-size: clamp(2.4rem, 5.8vw, 4.3rem);
-      font-weight: 700; line-height: 1.07; letter-spacing: -0.028em;
-      max-width: 19ch; color: #fff;
+      color: #f5f8fb; font-size: clamp(36px, 4.3vw, 56px);
+      line-height: 1.1; letter-spacing: -2px; margin-bottom: 18px;
     }
-    .hero h1 .gradient-text {
-      background: linear-gradient(180deg, #ffffff 35%, #86868b 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    .hero h1 em { color: var(--mint); font-style: normal; }
+    .hero p.lead { color: #aebfce; font-size: 16px; line-height: 1.75; max-width: 520px; margin-bottom: 26px; }
+    .hero-actions { display: flex; gap: 11px; flex-wrap: wrap; }
+    .hero .btn-primary { background: var(--mint); color: #0e2a29; font-weight: 700; }
+    .hero .btn-primary:hover { background: #c5ffe8; }
+    .hero .btn-ghost { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.22); color: #eef8ff; }
+    .hero .btn-ghost:hover { background: rgba(255, 255, 255, 0.13); border-color: var(--mint); color: #fff; }
+    .hero .stats {
+      display: flex; gap: 28px; margin-top: 32px; padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12); flex-wrap: wrap;
     }
-    .hero .lede {
-      margin-top: 1.35rem; max-width: 60ch;
-      font-size: clamp(1rem, 1.65vw, 1.18rem);
-      color: var(--text-muted); line-height: 1.62;
-    }
-    .hero .lede strong { color: #fff; font-weight: 600; }
-    .hero-actions {
-      margin-top: 2rem; display: flex; gap: .75rem; flex-wrap: wrap; align-items: center;
-    }
+    .hero .stat .n { font-size: 26px; font-weight: 800; color: #edf7ff; letter-spacing: -0.8px; line-height: 1.1; }
+    .hero .stat .l { font-size: 12px; color: #8ea6b9; margin-top: 3px; }
 
-    /* Apple Pill Buttons */
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
-      padding: .72rem 1.4rem; border-radius: var(--radius-pill);
-      font-size: .88rem; font-weight: 500; letter-spacing: -0.01em;
-      cursor: pointer; transition: all .2s cubic-bezier(0.16, 1, 0.3, 1);
-      border: 1px solid transparent;
+    /* 3D Layered iPhone Hardware Stage (Exact T-main Visual) */
+    .hero-visual { position: relative; isolation: isolate; min-width: 0; }
+    .ecosystem-heading {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 10px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase;
+      color: #a5bfc9; margin: 0 8px 10px;
     }
-    .btn-primary { background: #f5f5f7; color: #000; font-weight: 600; }
-    .btn-primary:hover { background: #ffffff; transform: scale(1.02); }
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.12);
-      color: var(--text-main); backdrop-filter: blur(10px);
+    .ecosystem-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+    .ecosystem-number { margin-left: auto; color: #718a98; }
+    .device-stage { position: relative; height: 470px; max-width: 560px; margin: 0 auto; user-select: none; }
+    .device {
+      position: absolute; left: 50%; top: 18px; width: 230px; height: 440px; margin-left: -115px;
+      z-index: 2; opacity: 0; pointer-events: none;
+      transform: translate3d(0, 20px, 0) scale(.82);
+      transition: transform .48s cubic-bezier(.22, .8, .25, 1), opacity .3s ease;
+      transform-origin: 50% 70%;
     }
-    .btn-ghost:hover { background: rgba(255, 255, 255, 0.14); border-color: rgba(255, 255, 255, 0.25); transform: scale(1.02); }
-    .btn-play {
-      background: rgba(48, 209, 88, 0.12); border-color: rgba(48, 209, 88, 0.3); color: var(--apple-green);
+    .device.is-left { opacity: .92; transform: translate3d(-140px, 14px, 0) rotate(-9deg) scale(.8); z-index: 2; }
+    .device.is-right { opacity: .92; transform: translate3d(140px, 14px, 0) rotate(9deg) scale(.8); z-index: 2; }
+    .device.is-active { opacity: 1; transform: translate3d(0, 0, 0) scale(1); z-index: 4; pointer-events: auto; }
+    .phone-hardware {
+      position: relative; height: 100%; padding: 6px;
+      background: linear-gradient(130deg, #a6b2bc, #10151d 14%, #596877 49%, #131c24 78%, #8b99a6);
+      border-radius: 36px; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(193, 214, 220, 0.35), inset 0 0 0 2px #000;
+      overflow: hidden;
     }
-    .btn-play:hover { background: rgba(48, 209, 88, 0.22); transform: scale(1.02); }
-
-    /* Apple Hairline Stat Strip */
-    .hero-stats {
-      margin-top: 3.4rem;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 1.5rem; padding-top: 2rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    .phone-status {
+      height: 30px; border-radius: 30px 30px 0 0; background: #fff;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0 16px; font-size: 9px; font-weight: 700; color: #0f2033; position: relative;
     }
-    .stat-item { display: flex; flex-direction: column; }
-    .stat-num { font-size: 2rem; font-weight: 700; line-height: 1.05; color: #fff; letter-spacing: -0.02em; }
-    .stat-label { font-size: .82rem; color: var(--text-muted); margin-top: .4rem; }
+    .dynamic-island {
+      position: absolute; left: 50%; top: 7px; transform: translateX(-50%);
+      width: 62px; height: 16px; background: #080c11; border-radius: 20px;
+    }
+    .phone-screen {
+      height: calc(100% - 30px); background: #f8fafc; border-radius: 0 0 30px 30px;
+      overflow: hidden; display: flex; flex-direction: column; color: #0f2033;
+    }
+    .phone-screen img { width: 100%; height: 185px; object-fit: cover; object-position: top; display: block; }
+    .phone-card-body { padding: 13px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .phone-tag {
+      display: inline-block; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px;
+      color: #19574e; background: #d1fae5; padding: 3px 8px; border-radius: 99px; margin-bottom: 6px; align-self: flex-start;
+    }
+    .phone-card-body h4 { font-size: 13.5px; color: #0f2033; margin-bottom: 5px; line-height: 1.25; }
+    .phone-card-body p { font-size: 10.5px; color: #475569; line-height: 1.45; }
+    .phone-metric {
+      margin-top: 10px; padding: 8px 10px; border-radius: 10px;
+      background: #0b1826; color: #a4f4d4; font-size: 10.5px; font-weight: 700; text-align: center;
+    }
+    .service-selector { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 16px; }
+    .service-selector button {
+      font-family: inherit; font-size: 11px; font-weight: 600;
+      border: 1px solid rgba(165, 191, 201, 0.35); background: rgba(255, 255, 255, 0.04);
+      color: #c2d6df; border-radius: 99px; padding: 8px 13px; cursor: pointer; transition: .2s;
+    }
+    .service-selector button[aria-pressed="true"] { background: var(--mint); color: #0f2e2b; border-color: var(--mint); }
 
     /* Sections */
-    .section { padding: clamp(3.2rem, 7vw, 5.5rem) 0; position: relative; }
-    .section-head {
-      display: flex; align-items: flex-end; justify-content: space-between;
-      gap: 1.5rem; margin-bottom: 2.2rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding-bottom: 1rem;
-    }
-    .section-tag {
-      display: inline-block; font-family: var(--font-mono);
-      font-size: .78rem; color: var(--apple-blue); margin-bottom: .35rem; font-weight: 500;
-    }
-    .section-head h2 {
-      font-size: clamp(1.75rem, 3.6vw, 2.45rem); font-weight: 700; letter-spacing: -0.022em; color: #fff;
-    }
-    .section-head .aside {
-      font-size: .88rem; color: var(--text-muted); max-width: 36ch; text-align: right; line-height: 1.5;
-    }
+    section.sec { padding: 74px 0; }
+    .soft-bg { background: var(--soft); }
+    .sec-head { max-width: 680px; margin-bottom: 42px; }
+    .eyebrow { color: var(--accent); font-weight: 700; font-size: 12.5px; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 10px; }
+    [data-theme="dark"] .eyebrow { color: var(--mint); }
+    .sec-head h2 { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.9px; margin-bottom: 10px; }
+    .sec-head p { font-size: 16px; color: var(--muted); }
 
-    /* 01 About Card */
-    .about-card {
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      border-radius: var(--radius-lg); padding: clamp(1.6rem, 4vw, 2.8rem);
-      display: grid; grid-template-columns: 1.45fr 1fr;
-      gap: clamp(1.8rem, 4.5vw, 3.5rem); align-items: center;
-      backdrop-filter: blur(20px) saturate(180%);
+    /* 3 Growth System Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .scard {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 26px 24px; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; justify-content: space-between; transition: .25s;
     }
-    .about-text p { color: var(--text-muted); font-size: 1.02rem; line-height: 1.7; margin-bottom: 1rem; }
-    .about-text p:last-child { margin-bottom: 0; }
-    .about-text strong { color: #fff; font-weight: 600; }
-    .facts-list { display: grid; gap: .75rem; }
-    .fact-box {
-      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: .95rem 1.15rem; border-radius: var(--radius-sm); transition: all .2s;
+    .scard:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .scard .ic {
+      width: 44px; height: 44px; border-radius: 12px; background: var(--soft);
+      color: var(--accent); font-weight: 800; font-size: 14px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
     }
-    .fact-box:hover { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.16); }
-    .f-label { font-size: .7rem; text-transform: uppercase; color: var(--text-dim); font-weight: 600; letter-spacing: .05em; }
-    .f-val { font-size: 1rem; font-weight: 600; color: #fff; margin-top: .15rem; }
+    [data-theme="dark"] .scard .ic { color: var(--mint); }
+    .scard h3 { font-size: 18.5px; margin-bottom: 10px; }
+    .scard p { font-size: 14.2px; color: var(--body); line-height: 1.62; }
+    .impact-box {
+      margin-top: 16px; padding: 10px 12px; border-radius: 10px;
+      background: var(--impact-bg); border: 1px solid var(--impact-border);
+      font-size: 12.5px; font-weight: 700; color: var(--impact-text);
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .impact-box .old { text-decoration: line-through; opacity: .7; font-weight: 500; }
 
-    /* Horizontal Apple Project / System Cards */
-    .projects { display: grid; gap: 1rem; }
-    .project-card {
-      display: grid; grid-template-columns: auto 1fr auto;
-      gap: clamp(1rem, 2.8vw, 2rem); align-items: center;
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      border-radius: var(--radius); padding: 1.5rem clamp(1.2rem, 3vw, 2rem);
-      backdrop-filter: blur(20px); transition: all .2s ease;
+    /* Live Business Websites with REAL .webp Screenshots */
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 26px; }
+    .filters button {
+      border: 1px solid var(--line); background: var(--card); color: var(--body);
+      font-weight: 600; font-size: 13.5px; padding: 8px 16px; border-radius: 99px; cursor: pointer; transition: .2s;
     }
-    .project-card:hover { background: var(--card-hover); border-color: var(--card-border-hover); }
-    .p-index { font-family: var(--font-mono); font-size: .95rem; color: var(--text-dim); font-weight: 500; }
-    .p-content h3 { font-size: clamp(1.1rem, 2vw, 1.35rem); font-weight: 600; color: #fff; margin-bottom: .35rem; letter-spacing: -0.01em; }
-    .p-content p { color: var(--text-muted); font-size: .94rem; line-height: 1.58; max-width: 72ch; }
-    .p-tags { margin-top: .8rem; display: flex; gap: .45rem; flex-wrap: wrap; align-items: center; }
-    .tag {
-      font-size: .74rem; color: var(--text-muted);
-      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1);
-      padding: .24rem .68rem; border-radius: var(--radius-pill);
+    .filters button.active, .filters button:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+    [data-theme="dark"] .filters button.active, [data-theme="dark"] .filters button:hover { background: var(--mint); color: #0b1826; border-color: var(--mint); }
+    .pcard {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; transition: .25s;
     }
-    .impact-pill {
-      display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap;
-      font-size: .78rem; font-weight: 600;
-      padding: .3rem .8rem; border-radius: var(--radius-pill);
-      background: rgba(48, 209, 88, 0.1); border: 1px solid rgba(48, 209, 88, 0.25);
-      color: var(--apple-green);
-    }
-    .impact-pill .before { color: var(--text-muted); text-decoration: line-through; font-weight: 400; }
-    .p-action {
-      display: flex; align-items: center; justify-content: center;
-      width: 40px; height: 40px; border-radius: 50%;
-      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1);
-      color: var(--text-muted); font-size: 1.05rem; transition: all .2s;
-    }
-    .project-card:hover .p-action { background: #fff; color: #000; }
-
-    /* Google Play Games Showcase */
-    .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.4rem; }
-    .game-card {
-      display: flex; flex-direction: column;
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      border-radius: var(--radius-lg); padding: 1.7rem;
-      backdrop-filter: blur(20px); transition: all .2s ease;
-    }
-    .game-card:hover { background: var(--card-hover); border-color: var(--card-border-hover); }
-    .game-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.1rem; }
-    .game-avatar {
-      width: 50px; height: 50px; border-radius: 14px;
-      background: #1c1c1e; border: 1px solid rgba(255, 255, 255, 0.14);
-      display: grid; place-items: center; font-size: 1.5rem;
-    }
-    .game-badge {
-      display: inline-flex; align-items: center; font-size: .74rem; font-weight: 500;
-      color: var(--apple-green); background: rgba(48, 209, 88, 0.1);
-      padding: .28rem .72rem; border-radius: var(--radius-pill); border: 1px solid rgba(48, 209, 88, 0.22);
-    }
-    .game-card h3 { font-size: 1.3rem; font-weight: 600; color: #fff; margin-bottom: .45rem; }
-    .game-card p { color: var(--text-muted); font-size: .93rem; line-height: 1.58; margin-bottom: 1.2rem; flex-grow: 1; }
-    .game-footer {
-      display: flex; align-items: center; justify-content: space-between;
-      padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.08); margin-top: auto;
-    }
-    .game-size { font-size: .8rem; color: var(--text-dim); }
-    .playstore-btn {
-      display: inline-flex; align-items: center; gap: .4rem;
-      padding: .48rem 1rem; border-radius: var(--radius-pill);
-      background: rgba(48, 209, 88, 0.12); border: 1px solid rgba(48, 209, 88, 0.28);
-      color: var(--apple-green); font-size: .82rem; font-weight: 600; transition: all .2s;
-    }
-    .playstore-btn:hover { background: var(--apple-green); color: #000; }
-
-    /* Live Business Websites Tracklist Grid */
-    .sites-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.1rem; }
-    .site-card {
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      border-radius: var(--radius); padding: 1.4rem;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;
-      transition: all .2s ease;
-    }
-    .site-card:hover { background: var(--card-hover); border-color: var(--card-border-hover); transform: translateY(-2px); }
-    .site-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem; }
-    .site-tag { font-size: .72rem; color: var(--apple-blue); font-weight: 600; }
-    .site-live { font-size: .72rem; color: var(--apple-green); font-weight: 500; }
-    .site-card h3 { font-size: 1.12rem; font-weight: 600; color: #fff; margin-bottom: .35rem; }
-    .site-card p { font-size: .88rem; color: var(--text-muted); line-height: 1.5; }
-    .site-foot {
+    .pcard:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .pcard.hidden { display: none; }
+    .pcard .thumb { aspect-ratio: 16/10; background: #0b1826; overflow: hidden; border-bottom: 1px solid var(--line); }
+    .pcard .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .35s ease; }
+    .pcard:hover .thumb img { transform: scale(1.03); }
+    .pcard .body { padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .pcard .cat { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .8px; margin-bottom: 6px; }
+    [data-theme="dark"] .pcard .cat { color: var(--mint); }
+    .pcard h3 { font-size: 17.5px; margin-bottom: 6px; }
+    .pcard p { font-size: 13.8px; color: var(--muted); margin-bottom: 14px; }
+    .pcard .pfoot {
       display: flex; justify-content: space-between; align-items: center;
-      padding-top: .8rem; border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: .8rem;
+      padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px;
     }
-    .site-foot span { font-family: var(--font-mono); color: var(--text-dim); }
-    .site-foot a { color: var(--apple-blue); font-weight: 600; }
+    .pcard .pfoot span { font-family: ui-monospace, monospace; color: var(--muted); }
+    .pcard .pfoot a { color: var(--accent); font-weight: 700; }
+    [data-theme="dark"] .pcard .pfoot a { color: var(--mint); }
 
-    /* Skills Grid */
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
-    .skill-card {
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      border-radius: var(--radius); padding: 1.5rem; transition: all .2s ease;
+    /* Google Play Games & Software Cards */
+    .gp-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 99px; font-size: 12.5px; font-weight: 700;
+      background: var(--impact-bg); border: 1px solid var(--impact-border); color: var(--impact-text);
+      transition: .2s;
     }
-    .skill-card:hover { background: var(--card-hover); border-color: var(--card-border-hover); }
-    .skill-card h3 { font-weight: 600; font-size: 1.1rem; margin-bottom: .9rem; color: #fff; }
-    .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .gp-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
     .chip {
-      font-size: .8rem; color: var(--text-muted);
-      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: .34rem .75rem; border-radius: var(--radius-pill); transition: all .15s;
+      font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 99px;
+      background: var(--pill-bg); border: 1px solid var(--line); color: var(--body);
     }
-    .chip:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
 
-    /* Contact Card */
-    .contact-card {
-      background: var(--card-bg); border: 1px solid var(--card-border);
-      border-radius: var(--radius-lg); padding: clamp(1.8rem, 4vw, 3rem);
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;
+    /* CTA Band */
+    .cta-band {
+      background: radial-gradient(ellipse at top right, #22554f, transparent 68%), #0b1826;
+      border-radius: 22px; padding: 52px 36px; text-align: center; color: #fff;
     }
-    .contact-card h3 { font-size: clamp(1.5rem, 3vw, 2.1rem); color: #fff; margin-bottom: .5rem; letter-spacing: -0.02em; }
-    .contact-card p { color: var(--text-muted); max-width: 52ch; font-size: .98rem; }
-    .contact-links { display: flex; flex-wrap: wrap; gap: .7rem; }
+    .cta-band h2 { color: #fff; font-size: clamp(24px, 3vw, 34px); margin-bottom: 12px; }
+    .cta-band p { color: #c4d6e0; font-size: 16px; max-width: 560px; margin: 0 auto 24px; }
+    .cta-band .hero-actions { justify-content: center; }
+    .cta-band .btn-primary { background: var(--mint); color: #0b2624; font-weight: 700; }
+    .cta-band .btn-ghost { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.25); color: #fff; }
 
-    footer {
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 2rem 0; font-size: .84rem; color: var(--text-dim);
-    }
-    .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    footer { border-top: 1px solid var(--line); padding: 26px 0; font-size: 13.5px; color: var(--muted); }
+    .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 
-    @media (max-width: 900px) {
-      .nav {
-        display: none; position: absolute; top: 64px; left: 0; right: 0;
-        flex-direction: column; align-items: flex-start; gap: 0;
-        background: rgba(0, 0, 0, 0.96); backdrop-filter: blur(20px);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding: .8rem var(--gap) 1.2rem;
-      }
-      .nav.open { display: flex; }
-      .nav a { width: 100%; padding: .65rem 0; font-size: 1rem; }
-      .menu-btn { display: block; }
-      .about-card { grid-template-columns: 1fr; }
-      .section-head { flex-direction: column; align-items: flex-start; }
-      .section-head .aside { text-align: left; }
-      .project-card { grid-template-columns: 1fr; gap: .8rem; }
-      .p-action { display: none; }
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .menu, .desktop-only { display: none; }
+      .burger { display: flex; }
+      .device-stage { height: 440px; }
     }
-    @media (max-width: 520px) {
-      .hero-stats { grid-template-columns: 1fr 1fr; gap: 1rem; }
-      .stat-num { font-size: 1.55rem; }
+    @media (max-width: 560px) {
+      .wrap { padding: 0 16px; }
+      .device.is-left, .device.is-right { opacity: 0; pointer-events: none; }
+      .hero { padding: 44px 0 42px; }
+      .hero h1 { font-size: 32px; letter-spacing: -1.2px; }
       .hero-actions .btn { width: 100%; }
+      .cta-band { padding: 36px 20px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Apple Glass Topbar -->
-  <header class="topbar">
-    <div class="wrap">
-      <a href="#" class="brand">
-        <span class="brand-avatar">EG</span>
-        <span>Emre Güneş<span class="dot">.</span></span>
+  <!-- Header with White/Dark Theme Switch + EN/TR Switch -->
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="logo">
+        <span class="logo-mark">EG</span>
+        <div class="brand-name">Emre Güneş<span data-i18n="brand_sub">SOFTWARE &amp; ADS</span></div>
       </a>
-      <nav class="nav" id="nav">
-        <a href="#about" data-i18n="nav_about">About</a>
-        <a href="#agency" data-i18n="nav_agency">Growth Systems</a>
-        <a href="#games" data-i18n="nav_games">Games</a>
-        <a href="#software" data-i18n="nav_soft">Software</a>
-        <a href="#websites" data-i18n="nav_web">Live Sites</a>
-        <a href="#skills" data-i18n="nav_skills">Skills</a>
-        <a href="cv.html" data-i18n="nav_cv">1-Page CV</a>
-        <a href="#contact" data-i18n="nav_contact">Contact</a>
-      </nav>
-      <div class="nav-right">
-        <div class="lang-pill" role="group" aria-label="Language">
-          <button id="btnEn" class="active" onclick="setLang('en')">EN</button>
-          <button id="btnTr" onclick="setLang('tr')">TR</button>
-        </div>
-        <button class="menu-btn" aria-label="Menu" id="menuBtn">☰</button>
+      <ul class="menu">
+        <li><a href="#systems" data-i18n="m_sys">Growth Systems</a></li>
+        <li><a href="#websites" data-i18n="m_web">Live Sites</a></li>
+        <li><a href="#games" data-i18n="m_games">Games &amp; Software</a></li>
+        <li><a href="#about" data-i18n="m_about">About</a></li>
+        <li><a href="cv.html" data-i18n="m_cv">1-Page CV</a></li>
+      </ul>
+      <div class="nav-cta">
+        <button id="themeBtn" class="theme-btn" onclick="toggleTheme()" aria-label="Toggle Light/Dark">🌙 <span id="themeLbl">Dark</span></button>
+        <button id="langBtn" class="lang-btn" onclick="toggleLang()">TR</button>
+        <a href="#contact" class="btn btn-primary desktop-only" style="padding:8px 16px;font-size:13.5px;" data-i18n="m_cta">Contact</a>
+        <button class="burger" aria-label="Menu" onclick="document.getElementById('mobNav').classList.toggle('open')"><span></span><span></span><span></span></button>
       </div>
     </div>
+    <nav id="mobNav" class="mobile-nav">
+      <a href="#systems" onclick="closeMob()" data-i18n="m_sys">Growth Systems</a>
+      <a href="#websites" onclick="closeMob()" data-i18n="m_web">Live Sites</a>
+      <a href="#games" onclick="closeMob()" data-i18n="m_games">Games &amp; Software</a>
+      <a href="#about" onclick="closeMob()" data-i18n="m_about">About</a>
+      <a href="cv.html" onclick="closeMob()" data-i18n="m_cv">1-Page CV</a>
+      <a href="#contact" onclick="closeMob()" data-i18n="m_cta">Contact</a>
+    </nav>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="wrap">
-        <div class="badge-status">
-          <span class="pulse-dot"></span>
-          <span data-i18n="hero_badge">Software Developer &amp; Digital Advertising Agency Founder · Alanya, Türkiye</span>
+  <!-- Hero with Exact Temel Technology Deep Teal + 3D Layered iPhone Stage -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="proof">
+          <span class="dot"></span>
+          <span data-i18n="hero_badge">Software Developer &amp; Digital Advertising Agency Founder · Alanya</span>
         </div>
-        <h1 data-i18n-html="hero_title">Turning ads &amp; software into <span class="gradient-text">high-volume customer systems.</span></h1>
-        <p class="lede" data-i18n-html="hero_lede">
-          Hi, I'm <strong>Emre</strong>. I build fast business websites wired into Google Ads &amp; Google Maps, scale Instagram (Meta) campaigns with automated AI chat assistants, run real estate &amp; rental funnels, and collaborate on Google Play games, mobile apps, and AI software.
+        <h1 data-i18n-html="hero_h1">Advertising &amp; software that <em>multiplies customers and revenue.</em></h1>
+        <p class="lead" data-i18n="hero_lead">
+          I'm Emre Güneş. I pair fast business websites with Google Ads &amp; Google Maps to make phones ring, scale Instagram (Meta) campaigns with automated AI chat assistants, operate real estate &amp; rental funnels, and build collaborative Google Play games &amp; software.
         </p>
-
         <div class="hero-actions">
-          <a href="#agency" class="btn btn-primary" data-i18n="cta_systems">Growth Systems →</a>
-          <a href="#games" class="btn btn-play" data-i18n="cta_games">🎮 Google Play Games</a>
+          <a href="#systems" class="btn btn-primary" data-i18n="cta_sys">Explore Systems →</a>
           <a href="cv.html" class="btn btn-ghost" data-i18n="cta_cv">📄 1-Page PDF CV</a>
-          <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+          <a href="#games" class="btn btn-ghost" data-i18n="cta_games">🎮 Google Play Games</a>
         </div>
-
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-num">10+</span>
-            <span class="stat-label" data-i18n="st1">Live Commercial Business Websites</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">5x–10x</span>
-            <span class="stat-label" data-i18n="st2">Shop Revenue Scaling (Google Ads &amp; Maps)</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">2</span>
-            <span class="stat-label" data-i18n="st3">Live Games on Google Play</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">AI &amp; Meta</span>
-            <span class="stat-label" data-i18n="st4">Automated DM/WhatsApp &amp; Video Systems</span>
-          </div>
+        <div class="stats">
+          <div class="stat"><div class="n">10+</div><div class="l" data-i18n="st1">Live Websites</div></div>
+          <div class="stat"><div class="n">5x–10x</div><div class="l" data-i18n="st2">Shop Revenue Scaling</div></div>
+          <div class="stat"><div class="n">2</div><div class="l" data-i18n="st3">Google Play Games</div></div>
+          <div class="stat"><div class="n">AI + Ads</div><div class="l" data-i18n="st4">Automated DM &amp; Calls</div></div>
         </div>
       </div>
-    </section>
 
-    <!-- 01 About -->
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-tag">// 01</span>
-            <h2 data-i18n="s1_h2">About Me</h2>
-          </div>
-          <span class="aside" data-i18n="s1_aside">Software developer, digital agency founder, and active university builder.</span>
+      <!-- 3D Layered iPhone Stage -->
+      <div class="hero-visual">
+        <div class="ecosystem-heading">
+          <span class="ecosystem-dot"></span>
+          <span data-i18n="eco_h">LIVE DIGITAL ECOSYSTEM</span>
+          <span class="ecosystem-number" id="ecoNum">01 / 03</span>
         </div>
-
-        <div class="about-card">
-          <div class="about-text">
-            <p data-i18n-html="ab_p1"><strong>I build systems that bring real customers.</strong> As a software developer and independent digital advertising agency founder based in Alanya, Türkiye, I connect custom websites with Google Ads, Google Maps, Instagram (Meta) advertising, and automated AI chat assistants to multiply daily sales and revenue.</p>
-            <p data-i18n="ab_p2">Alongside commercial growth systems and real estate/rental funnels, I collaborate with student developer teams on Flutter mobile apps, Google Play arcade games, and Python/JavaScript AI prototypes—while actively engaging with 2027 European technology conferences and youth programs.</p>
-          </div>
-          <div class="facts-list">
-            <div class="fact-box">
-              <div class="f-label" data-i18n="f1_l">University</div>
-              <div class="f-val" data-i18n="f1_v">ALKÜ · Software &amp; Technology</div>
-            </div>
-            <div class="fact-box">
-              <div class="f-label" data-i18n="f2_l">Prior Coursework</div>
-              <div class="f-val" data-i18n="f2_v">EMU · Software Engineering (2023–2026)</div>
-            </div>
-            <div class="fact-box">
-              <div class="f-label" data-i18n="f3_l">Core Focus</div>
-              <div class="f-val" data-i18n="f3_v">Ads, AI Automation &amp; Web Systems</div>
-            </div>
-            <div class="fact-box">
-              <div class="f-label" data-i18n="f4_l">Location</div>
-              <div class="f-val">Alanya, Türkiye</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 Digital Advertising Agency & Before->After Growth Systems -->
-    <section class="section" id="agency">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-tag">// 02</span>
-            <h2 data-i18n="s2_h2">Digital Advertising Agency &amp; Growth Systems</h2>
-          </div>
-          <span class="aside" data-i18n="s2_aside">Three core engines taking businesses from quiet days to high-volume daily customers.</span>
-        </div>
-
-        <div class="projects">
-          <article class="project-card">
-            <div class="p-index">01</div>
-            <div class="p-content">
-              <h3 data-i18n="p1_t">Business Websites + Google Ads &amp; Google Maps</h3>
-              <p data-i18n="p1_d">I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—taking shops from 2–3 random inquiries to 20–30 direct buyer calls per day and scaling shop revenue 5x–10x.</p>
-              <div class="p-tags">
-                <span class="impact-pill"><span class="before" data-i18n="i1_b">2–3 calls/day</span> → <span data-i18n="i1_a">20–30 calls/day · 5x–10x revenue</span></span>
-                <span class="tag">Google Ads</span>
-                <span class="tag" data-i18n="c_maps">Google Maps</span>
+        <div class="device-stage">
+          <!-- Phone 1: Google Ads & Maps -->
+          <div class="device is-active" data-idx="0">
+            <div class="phone-hardware">
+              <div class="phone-status"><span>9:41</span><div class="dynamic-island"></div><span>5G</span></div>
+              <div class="phone-screen">
+                <img src="images/projects/klima-desktop.webp" alt="Google Ads & Web System" />
+                <div class="phone-card-body">
+                  <div>
+                    <span class="phone-tag" data-i18n="ph1_tag">Google Ads &amp; Maps</span>
+                    <h4 data-i18n="ph1_t">Direct Buyer Phone Calls</h4>
+                    <p data-i18n="ph1_d">Fast service websites wired directly into Google Ads &amp; top Maps rankings.</p>
+                  </div>
+                  <div class="phone-metric" data-i18n="ph1_m">2–3 calls → 20–30 calls/day · 5–10x</div>
+                </div>
               </div>
             </div>
-            <a href="#contact" class="p-action" aria-label="Contact">↗</a>
-          </article>
-
-          <article class="project-card">
-            <div class="p-index">02</div>
-            <div class="p-content">
-              <h3 data-i18n="p2_t">Instagram (Meta) Ads &amp; Automated AI Chat</h3>
-              <p data-i18n="p2_d">I turn quiet business Instagram pages into high-volume customer machines—combining high-reach Meta campaigns, AI promotional videos, and instant Instagram DM &amp; WhatsApp chat assistants that reply immediately and convert leads into daily bookings.</p>
-              <div class="p-tags">
-                <span class="impact-pill"><span class="before" data-i18n="i2_b">Quiet Instagram</span> → <span data-i18n="i2_a">Dozens of daily leads &amp; bookings</span></span>
-                <span class="tag">Meta Ads</span>
-                <span class="tag" data-i18n="c_aichat">DM &amp; WhatsApp AI</span>
-                <span class="tag" data-i18n="c_aivid">AI Video</span>
+          </div>
+          <!-- Phone 2: Instagram Meta + AI Chat -->
+          <div class="device is-right" data-idx="1">
+            <div class="phone-hardware">
+              <div class="phone-status"><span>9:41</span><div class="dynamic-island"></div><span>5G</span></div>
+              <div class="phone-screen">
+                <img src="images/projects/ladyluks-desktop.webp" alt="Instagram Meta & AI Chat" />
+                <div class="phone-card-body">
+                  <div>
+                    <span class="phone-tag" data-i18n="ph2_tag">Meta &amp; AI Chat</span>
+                    <h4 data-i18n="ph2_t">Automated DM &amp; WhatsApp</h4>
+                    <p data-i18n="ph2_d">High-reach Instagram video ads + instant AI chat turning leads into bookings.</p>
+                  </div>
+                  <div class="phone-metric" data-i18n="ph2_m">Dozens of daily leads &amp; bookings</div>
+                </div>
               </div>
             </div>
-            <a href="#contact" class="p-action" aria-label="Contact">↗</a>
-          </article>
-
-          <article class="project-card">
-            <div class="p-index">03</div>
-            <div class="p-content">
-              <h3 data-i18n="p3_t">Real Estate &amp; Rental Customer Systems</h3>
-              <p data-i18n="p3_d">I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic and international guest demand and scaling seasonal occupancy and owner revenue on a commission model.</p>
-              <div class="p-tags">
-                <span class="impact-pill"><span class="before" data-i18n="i3_b">Empty calendar</span> → <span data-i18n="i3_a">Multi-channel bookings &amp; scaled revenue</span></span>
-                <span class="tag">Airbnb</span>
-                <span class="tag">Booking.com</span>
-                <span class="tag">Google Ads</span>
+          </div>
+          <!-- Phone 3: Agency & Rental Systems -->
+          <div class="device is-left" data-idx="2">
+            <div class="phone-hardware">
+              <div class="phone-status"><span>9:41</span><div class="dynamic-island"></div><span>5G</span></div>
+              <div class="phone-screen">
+                <img src="images/projects/eliva-desktop.webp" alt="Real Estate & Agency Systems" />
+                <div class="phone-card-body">
+                  <div>
+                    <span class="phone-tag" data-i18n="ph3_tag">Rentals &amp; Software</span>
+                    <h4 data-i18n="ph3_t">Airbnb, Booking &amp; Web Apps</h4>
+                    <p data-i18n="ph3_d">Multi-channel rental funnels plus collaborative Flutter games &amp; AI apps.</p>
+                  </div>
+                  <div class="phone-metric" data-i18n="ph3_m">Multi-channel bookings &amp; scaled revenue</div>
+                </div>
               </div>
             </div>
-            <a href="#contact" class="p-action" aria-label="Contact">↗</a>
-          </article>
+          </div>
+        </div>
+        <div class="service-selector">
+          <button aria-pressed="true" onclick="selectDevice(0)" data-i18n="sel1">Google Ads &amp; Maps</button>
+          <button aria-pressed="false" onclick="selectDevice(1)" data-i18n="sel2">Instagram &amp; AI Chat</button>
+          <button aria-pressed="false" onclick="selectDevice(2)" data-i18n="sel3">Rentals &amp; Software</button>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 03 Google Play Games -->
-    <section class="section" id="games">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-tag">// 03</span>
-            <h2 data-i18n="s3_h2">Google Play Games Showcase</h2>
-          </div>
-          <span class="aside" data-i18n="s3_aside">Collaborative mobile games live on the Google Play Store.</span>
-        </div>
-
-        <div class="games-grid">
-          <article class="game-card">
-            <div class="game-header">
-              <div class="game-avatar">🕹️</div>
-              <span class="game-badge" data-i18n="b_live_gp">● Live on Google Play</span>
-            </div>
-            <h3 data-i18n="g1_t">Tiny Arcade — 3MB 13 Games</h3>
-            <p data-i18n="g1_d">Collaborative mobile arcade collection packing 13 fast-paced games into an ultra-lightweight 3MB build—focused on smooth mobile UX, instant playability, and Play Store launch readiness.</p>
-            <div class="game-footer">
-              <span class="game-size" data-i18n="g_team">Team Collaboration · 3MB</span>
-              <a href="https://play.google.com/store/apps/details?id=com.temel.tinyarcade" target="_blank" rel="noopener" class="playstore-btn" data-i18n="open_gp">Google Play ↗</a>
-            </div>
-          </article>
-
-          <article class="game-card">
-            <div class="game-header">
-              <div class="game-avatar">🌊</div>
-              <span class="game-badge" data-i18n="b_live_gp">● Live on Google Play</span>
-            </div>
-            <h3 data-i18n="g2_t">Blue's River: Swim &amp; Grow</h3>
-            <p data-i18n="g2_d">Collaborative mobile arcade and survival game published on Google Play, featuring progressive gameplay mechanics, responsive touch controls, and iterative player testing.</p>
-            <div class="game-footer">
-              <span class="game-size" data-i18n="g2_team">Team Collaboration · Arcade</span>
-              <a href="https://play.google.com/store/apps/details?id=com.emircan.upstream" target="_blank" rel="noopener" class="playstore-btn" data-i18n="open_gp">Google Play ↗</a>
-            </div>
-          </article>
-        </div>
+  <!-- 01 Growth Systems -->
+  <section id="systems" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="s1_eye">01 · Digital Advertising Agency</div>
+        <h2 data-i18n="s1_h2">Three proven engines built to scale customers &amp; revenue.</h2>
+        <p data-i18n="s1_p">From local Google search calls to automated Instagram AI chat and multi-channel rental systems.</p>
       </div>
-    </section>
-
-    <!-- 04 Software & Collaborative Tech Projects -->
-    <section class="section" id="software">
-      <div class="wrap">
-        <div class="section-head">
+      <div class="grid-3">
+        <article class="scard">
           <div>
-            <span class="section-tag">// 04</span>
-            <h2 data-i18n="s4_h2">Software, Mobile &amp; AI Projects</h2>
+            <div class="ic">01</div>
+            <h3 data-i18n="p1_t">Websites + Google Ads &amp; Google Maps</h3>
+            <p data-i18n="p1_d">I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—taking shops from 2–3 random inquiries to 20–30 direct buyer calls per day and scaling shop revenue 5x–10x.</p>
           </div>
-          <span class="aside" data-i18n="s4_aside">Team engineering projects across Flutter mobile apps, Python AI, and JavaScript systems.</span>
-        </div>
+          <div class="impact-box"><span class="old" data-i18n="i1_b">2–3 calls/day</span> → <span data-i18n="i1_a">20–30 calls/day · 5x–10x revenue</span></div>
+        </article>
 
-        <div class="projects">
-          <article class="project-card">
-            <div class="p-index">01</div>
-            <div class="p-content">
-              <h3 data-i18n="sp1_t">PortföyCep &amp; English Study Guide (A1–B1)</h3>
-              <p data-i18n="sp1_d">Collaborative Flutter/Dart mobile applications for personal portfolio tracking and structured English learning, contributing across UI refinement, testing, and release workflows.</p>
-              <div class="p-tags"><span class="tag">Flutter / Dart</span><span class="tag" data-i18n="b_team">Team Collaboration</span><span class="tag">Mobile UI</span></div>
-            </div>
-          </article>
+        <article class="scard">
+          <div>
+            <div class="ic">02</div>
+            <h3 data-i18n="p2_t">Instagram (Meta) Ads &amp; Automated AI Chat</h3>
+            <p data-i18n="p2_d">I turn quiet business Instagram pages into high-volume customer machines—combining high-reach Meta campaigns, AI promotional videos, and instant Instagram DM &amp; WhatsApp chat assistants that reply immediately and lock in daily bookings.</p>
+          </div>
+          <div class="impact-box"><span class="old" data-i18n="i2_b">Quiet Instagram</span> → <span data-i18n="i2_a">Dozens of daily leads &amp; bookings</span></div>
+        </article>
 
-          <article class="project-card">
-            <div class="p-index">02</div>
-            <div class="p-content">
-              <h3 data-i18n="sp2_t">Radyolog-AI &amp; Python Automation Pipelines</h3>
-              <p data-i18n="sp2_d">Collaborative Python AI medical imaging prototype (Radyolog-AI) alongside custom Python media workflows, AI coding agents, and campaign analytics dashboards.</p>
-              <div class="p-tags"><span class="tag">Python</span><span class="tag">AI Prototype</span><span class="tag">Analytics</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="p-index">03</div>
-            <div class="p-content">
-              <h3 data-i18n="sp3_t">Emergency Mesh Server &amp; AI Chat Routing</h3>
-              <p data-i18n="sp3_d">Resilient JavaScript communication server prototype (Emergency Mesh Server) paired with automated Instagram DM &amp; WhatsApp customer-routing systems.</p>
-              <div class="p-tags"><span class="tag">JavaScript</span><span class="tag">Systems</span><span class="tag">Chat Automation</span></div>
-            </div>
-          </article>
-        </div>
+        <article class="scard">
+          <div>
+            <div class="ic">03</div>
+            <h3 data-i18n="p3_t">Real Estate &amp; Rental Systems</h3>
+            <p data-i18n="p3_d">I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic and international guest demand and scaling seasonal occupancy and owner revenue on a commission model.</p>
+          </div>
+          <div class="impact-box"><span class="old" data-i18n="i3_b">Empty calendar</span> → <span data-i18n="i3_a">Multi-channel bookings &amp; high revenue</span></div>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 05 Live Commercial Websites -->
-    <section class="section" id="websites">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-tag">// 05</span>
-            <h2 data-i18n="s5_h2">Selected Live Business Websites</h2>
-          </div>
-          <span class="aside" data-i18n="s5_aside">6 distinct commercial verticals live and connected to Google Ads, Maps, and Meta.</span>
-        </div>
+  <!-- 02 Live Commercial Websites with REAL Screenshots -->
+  <section id="websites" class="sec soft-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="s2_eye">02 · Live Commercial Portfolio</div>
+        <h2 data-i18n="s2_h2">6 live business websites across distinct industries.</h2>
+        <p data-i18n="s2_p">Real production deployments engineered for speed, Google Ads &amp; Maps calls, and Meta conversions.</p>
+      </div>
 
-        <div class="sites-grid">
-          <article class="site-card">
+      <div class="filters">
+        <button class="active" onclick="filterSites('all', this)" data-i18n="f_all">All (6)</button>
+        <button onclick="filterSites('brand', this)" data-i18n="f_brand">Agency &amp; Brand</button>
+        <button onclick="filterSites('local', this)" data-i18n="f_local">Google Ads &amp; Local</button>
+        <button onclick="filterSites('hosp', this)" data-i18n="f_hosp">Meta &amp; Wellness</button>
+      </div>
+
+      <div class="grid-3">
+        <article class="pcard" data-cat="brand">
+          <div class="thumb"><img src="images/projects/eliva-desktop.webp" alt="Eliva Digital" loading="lazy" /></div>
+          <div class="body">
             <div>
-              <div class="site-top"><span class="site-tag" data-i18n="pt_agency">Digital Agency</span><span class="site-live">● Live</span></div>
+              <div class="cat" data-i18n="pt_agency">Digital Agency</div>
               <h3>Eliva Digital</h3>
               <p data-i18n="w1">Agency showcase built for instant mobile speed and direct client lead capture.</p>
             </div>
-            <div class="site-foot"><span>elivadigital.com.tr</span><a href="https://elivadigital.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
-          </article>
+            <div class="pfoot"><span>elivadigital.com.tr</span><a href="https://elivadigital.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+          </div>
+        </article>
 
-          <article class="site-card">
+        <article class="pcard" data-cat="brand">
+          <div class="thumb"><img src="images/projects/moss-desktop.webp" alt="Eliva Moss" loading="lazy" /></div>
+          <div class="body">
             <div>
-              <div class="site-top"><span class="site-tag" data-i18n="pt_brand">Brand &amp; Web</span><span class="site-live">● Live</span></div>
+              <div class="cat" data-i18n="pt_brand">Brand &amp; Web</div>
               <h3>Eliva Moss</h3>
               <p data-i18n="w2">Modern commercial brand showcase engineered for ad traffic and conversion.</p>
             </div>
-            <div class="site-foot"><span>elivamoss.com.tr</span><a href="https://elivamoss.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
-          </article>
+            <div class="pfoot"><span>elivamoss.com.tr</span><a href="https://elivamoss.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+          </div>
+        </article>
 
-          <article class="site-card">
+        <article class="pcard" data-cat="local">
+          <div class="thumb"><img src="images/projects/klima-desktop.webp" alt="Alanya Klima Temizliği" loading="lazy" /></div>
+          <div class="body">
             <div>
-              <div class="site-top"><span class="site-tag">Google Ads &amp; Maps</span><span class="site-live">● Live</span></div>
+              <div class="cat">Google Ads &amp; Maps</div>
               <h3>Alanya Klima Temizliği</h3>
               <p data-i18n="w3">Local service website wired into Google Ads &amp; Maps for daily inbound calls.</p>
             </div>
-            <div class="site-foot"><span>alanyaklimatemizligi.com</span><a href="https://alanyaklimatemizligi.com" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
-          </article>
+            <div class="pfoot"><span>alanyaklimatemizligi.com</span><a href="https://alanyaklimatemizligi.com" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+          </div>
+        </article>
 
-          <article class="site-card">
+        <article class="pcard" data-cat="local">
+          <div class="thumb"><img src="images/projects/alanya-desktop.webp" alt="Alanya Ev Temizlik" loading="lazy" /></div>
+          <div class="body">
             <div>
-              <div class="site-top"><span class="site-tag">Google &amp; Meta Ads</span><span class="site-live">● Live</span></div>
+              <div class="cat">Google &amp; Meta Ads</div>
               <h3>Alanya Ev Temizlik</h3>
               <p data-i18n="w4">Direct-response cleaning portal capturing daily bookings from search and social ads.</p>
             </div>
-            <div class="site-foot"><span>alanyaevtemizlik.com.tr</span><a href="https://alanyaevtemizlik.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
-          </article>
+            <div class="pfoot"><span>alanyaevtemizlik.com.tr</span><a href="https://alanyaevtemizlik.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+          </div>
+        </article>
 
-          <article class="site-card">
+        <article class="pcard" data-cat="local">
+          <div class="thumb"><img src="images/projects/cekici-desktop.webp" alt="Alanya Çekici & Çilingir" loading="lazy" /></div>
+          <div class="body">
             <div>
-              <div class="site-top"><span class="site-tag" data-i18n="pt_247">Urgent Search</span><span class="site-live">● Live</span></div>
+              <div class="cat" data-i18n="pt_247">Urgent Search</div>
               <h3>Alanya Çekici &amp; Çilingir</h3>
               <p data-i18n="w5">Mobile-first emergency service site built for instant click-to-call conversion.</p>
             </div>
-            <div class="site-foot"><span>alanyacekicicilingir.com.tr</span><a href="https://alanyacekicicilingir.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
-          </article>
+            <div class="pfoot"><span>alanyacekicicilingir.com.tr</span><a href="https://alanyacekicicilingir.com.tr" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+          </div>
+        </article>
 
-          <article class="site-card">
+        <article class="pcard" data-cat="hosp">
+          <div class="thumb"><img src="images/projects/ladyluks-desktop.webp" alt="Lady Luks Spa" loading="lazy" /></div>
+          <div class="body">
             <div>
-              <div class="site-top"><span class="site-tag">Meta &amp; AI Chat</span><span class="site-live">● Live</span></div>
+              <div class="cat">Meta &amp; AI Chat</div>
               <h3>Lady Luks Spa</h3>
               <p data-i18n="w6">Commercial web showcase backed by Instagram ad campaigns and automated DM booking.</p>
             </div>
-            <div class="site-foot"><span>ladyluks.com.tr</span><a href="https://ladyluks.com.tr/" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+            <div class="pfoot"><span>ladyluks.com.tr</span><a href="https://ladyluks.com.tr/" target="_blank" rel="noopener" data-i18n="open_site">Open ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Google Play Games & Collaborative Software -->
+  <section id="games" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="s3_eye">03 · Google Play Games &amp; Software Engineering</div>
+        <h2 data-i18n="s3_h2">Mobile games live on Google Play &amp; team software projects.</h2>
+        <p data-i18n="s3_p">Collaborative mobile games, Flutter apps, Python AI prototypes, and JavaScript communication tools.</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:22px;">
+        <article class="scard">
+          <div>
+            <div class="ic">🕹️</div>
+            <h3 data-i18n="g1_t">Tiny Arcade — 3MB 13 Games</h3>
+            <p data-i18n="g1_d">Collaborative mobile arcade collection packing 13 fast-paced games into an ultra-lightweight 3MB build—focused on smooth mobile UX and Play Store launch readiness.</p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);">
+            <span style="font-size:12.5px;color:var(--muted);" data-i18n="g_team">Team Collaboration · 3MB</span>
+            <a href="https://play.google.com/store/apps/details?id=com.temel.tinyarcade" target="_blank" rel="noopener" class="gp-btn" data-i18n="open_gp">Google Play ↗</a>
+          </div>
+        </article>
+
+        <article class="scard">
+          <div>
+            <div class="ic">🌊</div>
+            <h3 data-i18n="g2_t">Blue's River: Swim &amp; Grow</h3>
+            <p data-i18n="g2_d">Collaborative mobile arcade and survival game published on Google Play, featuring progressive gameplay mechanics, responsive touch controls, and player testing.</p>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);">
+            <span style="font-size:12.5px;color:var(--muted);" data-i18n="g2_team">Team Collaboration · Arcade</span>
+            <a href="https://play.google.com/store/apps/details?id=com.emircan.upstream" target="_blank" rel="noopener" class="gp-btn" data-i18n="open_gp">Google Play ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="scard">
+          <div>
+            <h3 data-i18n="sp1_t">PortföyCep &amp; English Study Guide (A1–B1)</h3>
+            <p data-i18n="sp1_d">Collaborative Flutter/Dart mobile applications for portfolio tracking and structured English learning, contributing across UI refinement, testing, and launch workflows.</p>
+          </div>
+          <div class="chip-row"><span class="chip">Flutter / Dart</span><span class="chip" data-i18n="b_team">Team Collaboration</span><span class="chip">Mobile UI</span></div>
+        </article>
+
+        <article class="scard">
+          <div>
+            <h3 data-i18n="sp2_t">Radyolog-AI &amp; Emergency Mesh Server</h3>
+            <p data-i18n="sp2_d">Collaborative Python AI medical imaging prototype (Radyolog-AI) and resilient JavaScript messaging server (Emergency Mesh Server), alongside custom Python media &amp; analytics tools.</p>
+          </div>
+          <div class="chip-row"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">AI Automation</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 About & Education -->
+  <section id="about" class="sec soft-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="s4_eye">04 · About &amp; Education</div>
+        <h2 data-i18n="s4_h2">Independent builder based in Alanya, active across Europe.</h2>
+      </div>
+      <div class="grid-2">
+        <article class="scard">
+          <div>
+            <h3 data-i18n="ab_h">Emre Güneş</h3>
+            <p style="margin-bottom:12px;" data-i18n="ab_p1">Software Developer and Digital Advertising Agency Founder in Alanya, Türkiye. Focused on building systems that multiply customers and revenue through websites, Google Ads &amp; Maps, Instagram campaigns, automated AI chat, and rental funnels.</p>
+            <p data-i18n="ab_p2">Actively participating in 2027 European scientific software conferences, startup summits, and EU youth mobility programs.</p>
+          </div>
+          <div class="chip-row">
+            <span class="chip">HTML5 / CSS3 / JS</span><span class="chip">Python</span><span class="chip">Google Ads &amp; Maps</span><span class="chip">Meta Ads</span><span class="chip">AI Chat &amp; Video</span>
+          </div>
+        </article>
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <article class="scard" style="padding:22px;">
+            <h4>Alanya Alaaddin Keykubat University (ALKÜ)</h4>
+            <p style="margin-top:4px;" data-i18n="edu1">Software &amp; Technology Studies · Active Student · Alanya, Türkiye</p>
+          </article>
+          <article class="scard" style="padding:22px;">
+            <h4>Eastern Mediterranean University (EMU)</h4>
+            <p style="margin-top:4px;" data-i18n="edu2">Software Engineering (Prior Coursework, 2023–2026 · Transferred to ALKÜ)</p>
           </article>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 06 Skills -->
-    <section class="section" id="skills">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-tag">// 06</span>
-            <h2 data-i18n="s6_h2">Skills &amp; Technologies</h2>
-          </div>
-          <span class="aside" data-i18n="s6_aside">Core technical and advertising stack used in production.</span>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3 data-i18n="sk1_h">💻 Software &amp; Mobile</h3>
-            <div class="chips">
-              <span class="chip">HTML5 / CSS3</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">Python</span>
-              <span class="chip">Flutter / Dart</span>
-              <span class="chip">Git &amp; GitHub</span>
-              <span class="chip">AI Coding Tools</span>
-            </div>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="sk2_h">📈 Advertising &amp; Growth</h3>
-            <div class="chips">
-              <span class="chip">Google Ads</span>
-              <span class="chip" data-i18n="c_maps">Google Maps</span>
-              <span class="chip">Instagram (Meta) Ads</span>
-              <span class="chip">Airbnb &amp; Booking.com</span>
-              <span class="chip">Local SEO</span>
-            </div>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="sk3_h">🤖 AI &amp; Automation</h3>
-            <div class="chips">
-              <span class="chip" data-i18n="c_aichat">DM &amp; WhatsApp AI</span>
-              <span class="chip" data-i18n="c_aivid">AI Video Production</span>
-              <span class="chip">Analytics Dashboards</span>
-              <span class="chip">Workflow Automation</span>
-            </div>
-          </div>
+  <!-- 05 Contact CTA Band -->
+  <section id="contact" class="sec">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 data-i18n="cta_h">Ready to multiply your customers or collaborate in 2027?</h2>
+        <p data-i18n="cta_p">Reach out directly for Google Ads &amp; Maps, Instagram advertising with AI chat, rental funnels, or European tech conference collaborations.</p>
+        <div class="hero-actions">
+          <a href="mailto:emrekaaa24@gmail.com" class="btn btn-primary">emrekaaa24@gmail.com ↗</a>
+          <a href="cv.html" class="btn btn-ghost" data-i18n="cta_cv2">📄 1-Page CV</a>
+          <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
+          <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
         </div>
       </div>
-    </section>
-
-    <!-- 07 Contact -->
-    <section class="section" id="contact">
-      <div class="wrap">
-        <div class="contact-card">
-          <div>
-            <span class="section-tag">// 07</span>
-            <h3 data-i18n="cta_h">Have a business to grow or a project to build?</h3>
-            <p data-i18n="cta_p">Reach out directly for Google Ads &amp; Maps, Instagram advertising with AI chat, rental funnels, or 2027 European tech collaborations.</p>
-          </div>
-          <div class="contact-links">
-            <a href="mailto:emrekaaa24@gmail.com" class="btn btn-primary">emrekaaa24@gmail.com ↗</a>
-            <a href="cv.html" class="btn btn-ghost" data-i18n="cta_cv2">1-Page CV</a>
-            <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
-            <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
   <footer>
     <div class="wrap foot-inner">
@@ -750,56 +696,76 @@
   </footer>
 
   <script>
-    const menuBtn = document.getElementById('menuBtn');
-    const nav = document.getElementById('nav');
-    if (menuBtn && nav) {
-      menuBtn.addEventListener('click', () => nav.classList.toggle('open'));
-      nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+    function closeMob() { document.getElementById('mobNav').classList.remove('open'); }
+
+    // 3D iPhone Stage Switcher
+    let activeIdx = 0;
+    const devices = [...document.querySelectorAll('.device')];
+    const selBtns = [...document.querySelectorAll('.service-selector button')];
+    function selectDevice(idx) {
+      activeIdx = idx;
+      const n = devices.length;
+      devices.forEach((d, i) => {
+        d.classList.remove('is-active', 'is-left', 'is-right');
+        if (i === idx) d.classList.add('is-active');
+        else if (i === (idx + 1) % n) d.classList.add('is-right');
+        else d.classList.add('is-left');
+      });
+      selBtns.forEach((b, i) => b.setAttribute('aria-pressed', i === idx ? 'true' : 'false'));
+      document.getElementById('ecoNum').textContent = '0' + (idx + 1) + ' / 03';
+    }
+    setInterval(() => selectDevice((activeIdx + 1) % 3), 5200);
+
+    // Filter Live Websites
+    function filterSites(cat, btn) {
+      document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.pcard').forEach(c => c.classList.toggle('hidden', cat !== 'all' && c.dataset.cat !== cat));
     }
 
-    const navLinks = document.querySelectorAll('.nav a[href^="#"]');
-    if (navLinks.length) {
-      const secs = [...navLinks].map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
-      const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-          if (e.isIntersecting) {
-            navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-          }
-        });
-      }, { rootMargin: '-38% 0px -55% 0px' });
-      secs.forEach(s => obs.observe(s));
+    // Light / Dark Theme Toggle (Persisted in localStorage)
+    let curTheme = localStorage.getItem('emre_theme') || 'light';
+    function applyTheme(t) {
+      curTheme = t;
+      document.documentElement.setAttribute('data-theme', t);
+      localStorage.setItem('emre_theme', t);
+      updateThemeBtn();
+    }
+    function toggleTheme() { applyTheme(curTheme === 'light' ? 'dark' : 'light'); }
+    function updateThemeBtn() {
+      const btn = document.getElementById('themeBtn');
+      if (curLang === 'tr') {
+        btn.innerHTML = curTheme === 'light' ? '🌙 <span>Siyah</span>' : '☀️ <span>Beyaz</span>';
+      } else {
+        btn.innerHTML = curTheme === 'light' ? '🌙 <span>Dark</span>' : '☀️ <span>Light</span>';
+      }
     }
 
+    // EN / TR Language Toggle
+    let curLang = 'en';
     const dict = {
       en: {
         title: "Emre Güneş — Software Developer & Digital Advertising Agency Founder",
-        nav_about: "About", nav_agency: "Growth Systems", nav_games: "Games", nav_soft: "Software", nav_web: "Live Sites", nav_skills: "Skills", nav_cv: "1-Page CV", nav_contact: "Contact",
-        hero_badge: "Software Developer & Digital Advertising Agency Founder · Alanya, Türkiye",
-        hero_title: 'Turning ads &amp; software into <span class="gradient-text">high-volume customer systems.</span>',
-        hero_lede: "Hi, I'm <strong>Emre</strong>. I build fast business websites wired into Google Ads &amp; Google Maps, scale Instagram (Meta) campaigns with automated AI chat assistants, run real estate &amp; rental funnels, and collaborate on Google Play games, mobile apps, and AI software.",
-        cta_systems: "Growth Systems →", cta_games: "🎮 Google Play Games", cta_cv: "📄 1-Page PDF CV",
-        st1: "Live Commercial Business Websites", st2: "Shop Revenue Scaling (Google Ads & Maps)", st3: "Live Games on Google Play", st4: "Automated DM/WhatsApp & Video Systems",
-        s1_h2: "About Me", s1_aside: "Software developer, digital agency founder, and active university builder.",
-        ab_p1: "<strong>I build systems that bring real customers.</strong> As a software developer and independent digital advertising agency founder based in Alanya, Türkiye, I connect custom websites with Google Ads, Google Maps, Instagram (Meta) advertising, and automated AI chat assistants to multiply daily sales and revenue.",
-        ab_p2: "Alongside commercial growth systems and real estate/rental funnels, I collaborate with student developer teams on Flutter mobile apps, Google Play arcade games, and Python/JavaScript AI prototypes—while actively engaging with 2027 European technology conferences and youth programs.",
-        f1_l: "University", f1_v: "ALKÜ · Software & Technology", f2_l: "Prior Coursework", f2_v: "EMU · Software Engineering (2023–2026)", f3_l: "Core Focus", f3_v: "Ads, AI Automation & Web Systems", f4_l: "Location",
-        s2_h2: "Digital Advertising Agency & Growth Systems", s2_aside: "Three core engines taking businesses from quiet days to high-volume daily customers.",
-        p1_t: "Business Websites + Google Ads & Google Maps", p1_d: "I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—taking shops from 2–3 random inquiries to 20–30 direct buyer calls per day and scaling shop revenue 5x–10x.",
+        brand_sub: "SOFTWARE & ADS", m_sys: "Growth Systems", m_web: "Live Sites", m_games: "Games & Software", m_about: "About", m_cv: "1-Page CV", m_cta: "Contact",
+        hero_badge: "Software Developer & Digital Advertising Agency Founder · Alanya",
+        hero_h1: "Advertising &amp; software that <em>multiplies customers and revenue.</em>",
+        hero_lead: "I'm Emre Güneş. I pair fast business websites with Google Ads & Google Maps to make phones ring, scale Instagram (Meta) campaigns with automated AI chat assistants, operate real estate & rental funnels, and build collaborative Google Play games & software.",
+        cta_sys: "Explore Systems →", cta_cv: "📄 1-Page PDF CV", cta_games: "🎮 Google Play Games",
+        st1: "Live Websites", st2: "Shop Revenue Scaling", st3: "Google Play Games", st4: "Automated DM & Calls",
+        eco_h: "LIVE DIGITAL ECOSYSTEM",
+        ph1_tag: "Google Ads & Maps", ph1_t: "Direct Buyer Phone Calls", ph1_d: "Fast service websites wired directly into Google Ads & top Maps rankings.", ph1_m: "2–3 calls → 20–30 calls/day · 5–10x",
+        ph2_tag: "Meta & AI Chat", ph2_t: "Automated DM & WhatsApp", ph2_d: "High-reach Instagram video ads + instant AI chat turning leads into bookings.", ph2_m: "Dozens of daily leads & bookings",
+        ph3_tag: "Rentals & Software", ph3_t: "Airbnb, Booking & Web Apps", ph3_d: "Multi-channel rental funnels plus collaborative Flutter games & AI apps.", ph3_m: "Multi-channel bookings & scaled revenue",
+        sel1: "Google Ads & Maps", sel2: "Instagram & AI Chat", sel3: "Rentals & Software",
+        s1_eye: "01 · Digital Advertising Agency", s1_h2: "Three proven engines built to scale customers & revenue.", s1_p: "From local Google search calls to automated Instagram AI chat and multi-channel rental systems.",
+        p1_t: "Websites + Google Ads & Google Maps", p1_d: "I build fast, high-converting websites for service businesses and connect them directly to Google Ads and top-ranking Google Maps campaigns—taking shops from 2–3 random inquiries to 20–30 direct buyer calls per day and scaling shop revenue 5x–10x.",
         i1_b: "2–3 calls/day", i1_a: "20–30 calls/day · 5x–10x revenue",
-        p2_t: "Instagram (Meta) Ads & Automated AI Chat", p2_d: "I turn quiet business Instagram pages into high-volume customer machines—combining high-reach Meta campaigns, AI promotional videos, and instant Instagram DM & WhatsApp chat assistants that reply immediately and convert leads into daily bookings.",
+        p2_t: "Instagram (Meta) Ads & Automated AI Chat", p2_d: "I turn quiet business Instagram pages into high-volume customer machines—combining high-reach Meta campaigns, AI promotional videos, and instant Instagram DM & WhatsApp chat assistants that reply immediately and lock in daily bookings.",
         i2_b: "Quiet Instagram", i2_a: "Dozens of daily leads & bookings",
-        p3_t: "Real Estate & Rental Customer Systems", p3_d: "I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic and international guest demand and scaling seasonal occupancy and owner revenue on a commission model.",
-        i3_b: "Empty calendar", i3_a: "Multi-channel bookings & scaled revenue",
-        c_maps: "Google Maps", c_aichat: "DM & WhatsApp AI", c_aivid: "AI Video",
-        s3_h2: "Google Play Games Showcase", s3_aside: "Collaborative mobile games live on the Google Play Store.",
-        b_live_gp: "● Live on Google Play", g1_t: "Tiny Arcade — 3MB 13 Games", g1_d: "Collaborative mobile arcade collection packing 13 fast-paced games into an ultra-lightweight 3MB build—focused on smooth mobile UX, instant playability, and Play Store launch readiness.",
-        g2_t: "Blue's River: Swim & Grow", g2_d: "Collaborative mobile arcade and survival game published on Google Play, featuring progressive gameplay mechanics, responsive touch controls, and iterative player testing.",
-        g_team: "Team Collaboration · 3MB", g2_team: "Team Collaboration · Arcade", open_gp: "Google Play ↗",
-        s4_h2: "Software, Mobile & AI Projects", s4_aside: "Team engineering projects across Flutter mobile apps, Python AI, and JavaScript systems.",
-        b_team: "Team Collaboration", sp1_t: "PortföyCep & English Study Guide (A1–B1)", sp1_d: "Collaborative Flutter/Dart mobile applications for personal portfolio tracking and structured English learning, contributing across UI refinement, testing, and release workflows.",
-        sp2_t: "Radyolog-AI & Python Automation Pipelines", sp2_d: "Collaborative Python AI medical imaging prototype (Radyolog-AI) alongside custom Python media workflows, AI coding agents, and campaign analytics dashboards.",
-        sp3_t: "Emergency Mesh Server & AI Chat Routing", sp3_d: "Resilient JavaScript communication server prototype (Emergency Mesh Server) paired with automated Instagram DM & WhatsApp customer-routing systems.",
-        s5_h2: "Selected Live Business Websites", s5_aside: "6 distinct commercial verticals live and connected to Google Ads, Maps, and Meta.",
+        p3_t: "Real Estate & Rental Systems", p3_d: "I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic and international guest demand and scaling seasonal occupancy and owner revenue on a commission model.",
+        i3_b: "Empty calendar", i3_a: "Multi-channel bookings & high revenue",
+        s2_eye: "02 · Live Commercial Portfolio", s2_h2: "6 live business websites across distinct industries.", s2_p: "Real production deployments engineered for speed, Google Ads & Maps calls, and Meta conversions.",
+        f_all: "All (6)", f_brand: "Agency & Brand", f_local: "Google Ads & Local", f_hosp: "Meta & Wellness",
         pt_agency: "Digital Agency", pt_brand: "Brand & Web", pt_247: "Urgent Search", open_site: "Open ↗",
         w1: "Agency showcase built for instant mobile speed and direct client lead capture.",
         w2: "Modern commercial brand showcase engineered for ad traffic and conversion.",
@@ -807,40 +773,42 @@
         w4: "Direct-response cleaning portal capturing daily bookings from search and social ads.",
         w5: "Mobile-first emergency service site built for instant click-to-call conversion.",
         w6: "Commercial web showcase backed by Instagram ad campaigns and automated DM booking.",
-        s6_h2: "Skills & Technologies", s6_aside: "Core technical and advertising stack used in production.",
-        sk1_h: "💻 Software & Mobile", sk2_h: "📈 Advertising & Growth", sk3_h: "🤖 AI & Automation",
-        cta_h: "Have a business to grow or a project to build?", cta_p: "Reach out directly for Google Ads & Maps, Instagram advertising with AI chat, rental funnels, or 2027 European tech collaborations.",
-        cta_cv2: "1-Page CV", foot_l: "© 2026 Emre Güneş · Software Developer & Digital Advertising Agency Founder"
+        s3_eye: "03 · Google Play Games & Software Engineering", s3_h2: "Mobile games live on Google Play & team software projects.", s3_p: "Collaborative mobile games, Flutter apps, Python AI prototypes, and JavaScript communication tools.",
+        g1_t: "Tiny Arcade — 3MB 13 Games", g1_d: "Collaborative mobile arcade collection packing 13 fast-paced games into an ultra-lightweight 3MB build—focused on smooth mobile UX and Play Store launch readiness.",
+        g2_t: "Blue's River: Swim & Grow", g2_d: "Collaborative mobile arcade and survival game published on Google Play, featuring progressive gameplay mechanics, responsive touch controls, and player testing.",
+        g_team: "Team Collaboration · 3MB", g2_team: "Team Collaboration · Arcade", open_gp: "Google Play ↗",
+        sp1_t: "PortföyCep & English Study Guide (A1–B1)", sp1_d: "Collaborative Flutter/Dart mobile applications for portfolio tracking and structured English learning, contributing across UI refinement, testing, and launch workflows.",
+        sp2_t: "Radyolog-AI & Emergency Mesh Server", sp2_d: "Collaborative Python AI medical imaging prototype (Radyolog-AI) and resilient JavaScript messaging server (Emergency Mesh Server), alongside custom Python media & analytics tools.",
+        b_team: "Team Collaboration",
+        s4_eye: "04 · About & Education", s4_h2: "Independent builder based in Alanya, active across Europe.",
+        ab_h: "Emre Güneş", ab_p1: "Software Developer and Digital Advertising Agency Founder in Alanya, Türkiye. Focused on building systems that multiply customers and revenue through websites, Google Ads & Maps, Instagram campaigns, automated AI chat, and rental funnels.",
+        ab_p2: "Actively participating in 2027 European scientific software conferences, startup summits, and EU youth mobility programs.",
+        edu1: "Software & Technology Studies · Active Student · Alanya, Türkiye", edu2: "Software Engineering (Prior Coursework, 2023–2026 · Transferred to ALKÜ)",
+        cta_h: "Ready to multiply your customers or collaborate in 2027?", cta_p: "Reach out directly for Google Ads & Maps, Instagram advertising with AI chat, rental funnels, or European tech conference collaborations.",
+        cta_cv2: "📄 1-Page CV", foot_l: "© 2026 Emre Güneş · Software Developer & Digital Advertising Agency Founder"
       },
       tr: {
         title: "Emre Güneş — Yazılım Geliştirici & Dijital Reklam Ajansı Kurucusu",
-        nav_about: "Hakkımda", nav_agency: "Büyüme Sistemleri", nav_games: "Oyunlar", nav_soft: "Yazılım", nav_web: "Canlı Siteler", nav_skills: "Yetenekler", nav_cv: "Tek Sayfa CV", nav_contact: "İletişim",
-        hero_badge: "Yazılım Geliştirici & Dijital Reklam Ajansı Kurucusu · Alanya, Türkiye",
-        hero_title: 'Reklam ve yazılımı <span class="gradient-text">yüksek müşteri getiren sistemlere dönüştürüyorum.</span>',
-        hero_lede: "Merhaba, ben <strong>Emre</strong>. İşletme web sitelerini Google Ads ve Google Haritalar'a bağlayarak telefonları çaldırıyor, Instagram (Meta) reklamlarını otomatik yapay zeka sohbet sistemleriyle büyütüyor, emlak/kiralama sistemleri kuruyor ve ekip olarak Google Play oyunları, mobil uygulamalar ve yapay zeka yazılımları geliştiriyorum.",
-        cta_systems: "Büyüme Sistemleri →", cta_games: "🎮 Google Play Oyunları", cta_cv: "📄 Tek Sayfa PDF CV",
-        st1: "Yayındaki Ticari İşletme Web Sitesi", st2: "Ciro Artışı (Google Ads & Haritalar)", st3: "Google Play'de Canlı Oyun", st4: "Otomatik DM/WhatsApp & Video Akışı",
-        s1_h2: "Hakkımda", s1_aside: "Yazılım geliştirici, dijital reklam ajansı kurucusu ve aktif üniversite öğrencisi.",
-        ab_p1: "<strong>Gerçek müşteri getiren sistemler kuruyorum.</strong> Alanya merkezli yazılım geliştirici ve bağımsız dijital reklam ajansı kurucusu olarak; hızlı web sitelerini Google Ads, Google Haritalar, Instagram (Meta) reklamları ve otomatik yapay zeka sohbet sistemleriyle birleştirip işletmelerin müşteri sayısını ve cirosunu katlıyorum.",
-        ab_p2: "Ticari reklam ve emlak/kiralama sistemlerinin yanında ekip arkadaşlarımla Flutter mobil uygulamaları, Google Play oyunları ve Python/JavaScript yapay zeka prototipleri geliştiriyor; 2027 Avrupa teknoloji konferansları ve gençlik programlarında aktif yer alıyorum.",
-        f1_l: "Üniversite", f1_v: "ALKÜ · Yazılım & Teknoloji", f2_l: "Önceki Eğitim", f2_v: "DAÜ · Yazılım Mühendisliği (2023–2026)", f3_l: "Ana Odak", f3_v: "Reklam, AI Otomasyon & Web Sistemleri", f4_l: "Konum",
-        s2_h2: "Dijital Reklam Ajansı & Büyüme Sistemleri", s2_aside: "İşletmeleri durgun günlerden yüksek hacimli günlük müşteriye taşıyan 3 ana sistem.",
+        brand_sub: "YAZILIM & REKLAM", m_sys: "Büyüme Sistemleri", m_web: "Canlı Siteler", m_games: "Oyunlar & Yazılım", m_about: "Hakkımda", m_cv: "Tek Sayfa CV", m_cta: "İletişim",
+        hero_badge: "Yazılım Geliştirici & Dijital Reklam Ajansı Kurucusu · Alanya",
+        hero_h1: "İşletmelerin müşterisini ve cirosunu <em>katlayan reklam ve yazılım sistemleri.</em>",
+        hero_lead: "Ben Emre Güneş. İşletme web sitelerini Google Ads ve Google Haritalar'a bağlayarak telefonları çaldırıyor, Instagram (Meta) reklamlarını otomatik yapay zeka sohbet sistemleriyle büyütüyor, emlak/kiralama sistemleri kuruyor ve ortak Google Play oyunları ile yazılımlar geliştiriyorum.",
+        cta_sys: "Sistemleri İncele →", cta_cv: "📄 Tek Sayfa PDF CV", cta_games: "🎮 Google Play Oyunları",
+        st1: "Canlı Web Sitesi", st2: "Ciro Artışı (Ads & Haritalar)", st3: "Google Play Oyunu", st4: "Otomatik DM & Arama",
+        eco_h: "CANLI DİJİTAL EKOSİSTEM",
+        ph1_tag: "Google Ads & Haritalar", ph1_t: "Doğrudan Müşteri Aramaları", ph1_d: "Hızlı işletme sitelerini Google Ads ve Haritalar üst sırasına bağlıyorum.", ph1_m: "Günde 2–3 → 20–30 arama · 5–10x ciro",
+        ph2_tag: "Meta & AI Sohbet", ph2_t: "Otomatik DM & WhatsApp", ph2_d: "Yüksek erişimli Instagram video reklamları + anında randevu alan AI sohbet.", ph2_m: "Her gün onlarca yeni müşteri & randevu",
+        ph3_tag: "Emlak & Yazılım", ph3_t: "Airbnb, Booking & Mobil", ph3_d: "Çok kanallı kiralama sistemleri ve ekip olarak geliştirilen oyun/yazılımlar.", ph3_m: "Çok kanallı rezervasyon & yüksek ciro",
+        sel1: "Google Ads & Haritalar", sel2: "Instagram & AI Sohbet", sel3: "Emlak & Yazılım",
+        s1_eye: "01 · Dijital Reklam Ajansı", s1_h2: "Müşteri sayısını ve ciroyu katlayan 3 ana sistem.", s1_p: "Google arama telefonlarından otomatik Instagram AI sohbetine ve çok kanallı kiralama sistemlerine kadar.",
         p1_t: "Web Sitesi + Google Ads & Google Haritalar", p1_d: "Eskiden günde 2–3 tesadüfi arama alan hizmet işletmelerini hızlı web siteleri, Google Ads ve Google Haritalar üst sıra reklamlarıyla günde 20–30 doğrudan müşteri aramasına taşıyor; dükkan cirosunu 5–10 katına kadar büyütüyorum.",
         i1_b: "Günde 2–3 arama", i1_a: "Günde 20–30 müşteri · 5–10x ciro",
         p2_t: "Instagram (Meta) Reklamları & Otomatik Sohbet", p2_d: "Sadece takipçilerine sıkışan işletme hesaplarını hedefli Meta reklamları ve yapay zeka videolarıyla her gün onlarca yeni müşterinin yazdığı, otomatik DM & WhatsApp sohbetiyle anında randevuya dönen satış kanallarına çeviriyorum.",
         i2_b: "Durgun Instagram", i2_a: "Her gün onlarca yeni müşteri & randevu",
-        p3_t: "Emlak & Kiralama Müşteri Sistemleri", p3_d: "Boş kalan veya tek kanala bağlı mülkleri özel kiralama web sitesi, Google Ads, Airbnb ve Booking.com ağına bağlayarak yerli ve yabancı müşteri talebini katlıyor; mülk sahiplerinin doluluk oranını ve cirosunu üst seviyeye taşıyorum.",
+        p3_t: "Emlak & Kiralama Sistemleri", p3_d: "Boş kalan veya tek kanala bağlı mülkleri özel kiralama web sitesi, Google Ads, Airbnb ve Booking.com ağına bağlayarak yerli ve yabancı müşteri talebini katlıyor; mülk sahiplerinin doluluk oranını ve cirosunu üst seviyeye taşıyorum.",
         i3_b: "Boş takvim", i3_a: "Çok kanallı rezervasyon & yüksek ciro",
-        c_maps: "Google Haritalar", c_aichat: "DM & WhatsApp AI", c_aivid: "AI Video",
-        s3_h2: "Google Play Oyun Vitrini", s3_aside: "Google Play mağazasında yayında olan ortak mobil oyun projeleri.",
-        b_live_gp: "● Google Play'de Yayında", g1_t: "Tiny Arcade — 3MB 13 Oyun", g1_d: "Sadece 3MB boyutunda 13 farklı hızlı arcade oyununu tek uygulamada toplayan, akıcı mobil deneyimle Google Play'de yayında olan ortak mobil oyun projesi.",
-        g2_t: "Blue's River: Swim & Grow", g2_d: "Akıcı dokunmatik kontrolleri ve aşamalı oynanış mekanikleriyle Google Play mağazasında yayında olan ortak mobil arcade oyunu.",
-        g_team: "Ortak Ekip · 3MB", g2_team: "Ortak Ekip · Arcade", open_gp: "Google Play ↗",
-        s4_h2: "Yazılım, Mobil & Yapay Zeka Projeleri", s4_aside: "Flutter mobil uygulamalar, Python yapay zeka ve JavaScript sistemlerinde ekip projeleri.",
-        b_team: "Ortak Ekip Projesi", sp1_t: "PortföyCep & İngilizce Çalışma Rehberi (A1–B1)", sp1_d: "Kişisel portföy takibi ve A1–B1 İngilizce eğitimi için geliştirilen Flutter/Dart mobil uygulamalarında arayüz, test ve yayın süreçlerinde ekip katkısı.",
-        sp2_t: "Radyolog-AI & Python Otomasyon Akışları", sp2_d: "Python tabanlı yapay zeka görüntü analiz prototipi (Radyolog-AI) ile birlikte reklam kreatiflerini hızlandıran Python medya akışları ve analiz panelleri.",
-        sp3_t: "Emergency Mesh Server & AI Sohbet Sistemleri", sp3_d: "Kesintisiz iletişim için JavaScript tabanlı Emergency Mesh Server prototipi ile Instagram DM ve WhatsApp müşteri yönlendirme otomasyonları.",
-        s5_h2: "Yayındaki Seçili İşletme Web Siteleri", s5_aside: "Google Ads, Google Haritalar ve Meta reklamlarına bağlı 6 farklı sektördeki canlı siteler.",
+        s2_eye: "02 · Yayındaki İşletme Portfolyosu", s2_h2: "6 farklı sektörde yayında olan canlı işletme siteleri.", s2_p: "Hızlı açılış, Google Ads & Haritalar aramaları ve Meta dönüşümleri için kurulan canlı siteler.",
+        f_all: "Tümü (6)", f_brand: "Ajans & Marka", f_local: "Google Ads & Yerel", f_hosp: "Meta & Spa",
         pt_agency: "Dijital Ajans", pt_brand: "Marka & Web", pt_247: "Acil Arama", open_site: "Siteye Git ↗",
         w1: "Hızlı mobil açılış ve doğrudan müşteri talebi için kurulan ajans vitrin sitesi.",
         w2: "Dönüşüm ve reklam trafiğine odaklı modern kurumsal marka sitesi.",
@@ -848,18 +816,27 @@
         w4: "Arama ve sosyal medya reklamlarından doğrudan randevu toplayan temizlik portalı.",
         w5: "Acil aramalarda tek tıkla telefon getirmesi için tasarlanan mobil odaklı site.",
         w6: "Instagram reklamları ve otomatik DM/WhatsApp randevu akışıyla desteklenen canlı site.",
-        s6_h2: "Yetenekler & Teknolojiler", s6_aside: "Sahada ve üretimde aktif kullandığım teknik ve reklam yığını.",
-        sk1_h: "💻 Yazılım & Mobil", sk2_h: "📈 Reklam & Büyüme", sk3_h: "🤖 Yapay Zeka & Otomasyon",
-        cta_h: "Büyütmek istediğin bir işletme veya proje mi var?", cta_p: "Google Ads & Haritalar, yapay zeka sohbetli Instagram reklamları, kiralama sistemleri veya 2027 Avrupa teknoloji iş birlikleri için doğrudan ulaşabilirsin.",
-        cta_cv2: "Tek Sayfa CV", foot_l: "© 2026 Emre Güneş · Yazılım Geliştirici & Dijital Reklam Ajansı Kurucusu"
+        s3_eye: "03 · Google Play Oyunları & Yazılım Projeleri", s3_h2: "Google Play'de yayında olan oyunlar ve ortak yazılım projeleri.", s3_p: "Ekip olarak geliştirilen mobil oyunlar, Flutter uygulamaları, Python AI ve JavaScript sistemleri.",
+        g1_t: "Tiny Arcade — 3MB 13 Oyun", g1_d: "Sadece 3MB boyutunda 13 farklı hızlı arcade oyununu tek uygulamada toplayan, akıcı mobil deneyimle Google Play'de yayında olan ortak mobil oyun projesi.",
+        g2_t: "Blue's River: Swim & Grow", g2_d: "Akıcı dokunmatik kontrolleri ve aşamalı oynanış mekanikleriyle Google Play mağazasında yayında olan ortak mobil arcade oyunu.",
+        g_team: "Ortak Ekip · 3MB", g2_team: "Ortak Ekip · Arcade", open_gp: "Google Play ↗",
+        sp1_t: "PortföyCep & İngilizce Çalışma Rehberi (A1–B1)", sp1_d: "Kişisel portföy takibi ve A1–B1 İngilizce eğitimi için geliştirilen Flutter/Dart mobil uygulamalarında arayüz, test ve yayın süreçlerinde ekip katkısı.",
+        sp2_t: "Radyolog-AI & Emergency Mesh Server", sp2_d: "Python tabanlı yapay zeka görüntü analiz prototipi (Radyolog-AI) ve kesintisiz iletişim için JavaScript tabanlı Emergency Mesh Server ile özel medya/analiz araçları.",
+        b_team: "Ortak Ekip Projesi",
+        s4_eye: "04 · Hakkımda & Eğitim", s4_h2: "Alanya merkezli bağımsız geliştirici, Avrupa teknoloji ağında aktif.",
+        ab_h: "Emre Güneş", ab_p1: "Alanya merkezli Yazılım Geliştirici ve Dijital Reklam Ajansı Kurucusu. Web siteleri, Google Ads & Haritalar, Instagram reklamları, otomatik AI sohbet ve emlak/kiralama sistemleriyle işletmelerin müşterisini ve cirosunu katlamaya odaklanıyorum.",
+        ab_p2: "2027 yılında Avrupa'daki bilimsel yazılım konferansları, girişimcilik zirveleri ve AB gençlik programlarında aktif yer alıyorum.",
+        edu1: "Yazılım & Teknoloji Eğitimi · Aktif Öğrenci · Alanya, Türkiye", edu2: "Yazılım Mühendisliği (Önceki Dönemler, 2023–2026 · ALKÜ'ye Geçiş)",
+        cta_h: "Müşterinizi katlamaya veya 2027'de birlikte üretmeye hazır mısınız?", cta_p: "Google Ads & Haritalar, yapay zeka sohbetli Instagram reklamları, kiralama sistemleri veya Avrupa konferans iş birlikleri için doğrudan ulaşın.",
+        cta_cv2: "📄 Tek Sayfa CV", foot_l: "© 2026 Emre Güneş · Yazılım Geliştirici & Dijital Reklam Ajansı Kurucusu"
       }
     };
 
-    function setLang(l) {
+    function applyLang(l) {
+      curLang = l;
       document.documentElement.lang = l;
       document.title = dict[l].title;
-      document.getElementById('btnEn').classList.toggle('active', l === 'en');
-      document.getElementById('btnTr').classList.toggle('active', l === 'tr');
+      document.getElementById('langBtn').textContent = l === 'en' ? 'TR' : 'EN';
       const d = dict[l];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const k = el.getAttribute('data-i18n');
@@ -869,8 +846,12 @@
         const k = el.getAttribute('data-i18n-html');
         if (d[k]) el.innerHTML = d[k];
       });
+      updateThemeBtn();
     }
-    if (new URLSearchParams(window.location.search).get('lang') === 'tr') setLang('tr');
+    function toggleLang() { applyLang(curLang === 'en' ? 'tr' : 'en'); }
+
+    applyTheme(curTheme);
+    if (new URLSearchParams(window.location.search).get('lang') === 'tr') applyLang('tr');
   </script>
 </body>
 </html>
