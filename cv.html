@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emre Güneş — CV (Web Builder & Digital Growth)</title>
+  <title>Emre Güneş — CV (Software Developer & Growth Systems Founder)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
-    @page { size: A4; margin: 10.5mm 14mm; }
+    @page { size: A4; margin: 10mm 13.5mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       color: #1e293b;
       background: #0b0f19;
-      line-height: 1.48;
-      font-size: 9.3pt;
+      line-height: 1.47;
+      font-size: 9.25pt;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -61,42 +61,35 @@
       min-height: 297mm;
       margin: 0 auto;
       background: #ffffff;
-      padding: 15mm 17mm;
+      padding: 13mm 15mm;
       border-radius: 10px;
       box-shadow: 0 28px 70px rgba(0,0,0,0.48);
     }
 
-    /* Editorial Masthead */
+    /* Executive Masthead */
     header.cv-head {
       padding-bottom: 10px;
       margin-bottom: 12px;
-      border-bottom: 1.5px solid #0f172a;
-    }
-    .head-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 16px;
-      flex-wrap: wrap;
+      border-bottom: 2px solid #0f172a;
     }
     h1 {
       font-family: 'Newsreader', Georgia, serif;
-      font-size: 25pt;
+      font-size: 25.5pt;
       font-weight: 600;
       letter-spacing: -0.6px;
       color: #0f172a;
-      line-height: 1.05;
+      line-height: 1.04;
     }
     .subtitle {
       font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-      font-size: 9.6pt;
+      font-size: 9.7pt;
       color: #1e3a8a;
       font-weight: 700;
-      letter-spacing: 0.2px;
+      letter-spacing: 0.15px;
       margin-top: 3px;
     }
     .contact {
-      font-size: 8.4pt;
+      font-size: 8.35pt;
       color: #475569;
       margin-top: 7px;
       line-height: 1.4;
@@ -106,10 +99,10 @@
     .contact a { color: #0f172a; text-decoration: none; font-weight: 500; }
     .contact a:hover { color: #1e3a8a; text-decoration: underline; }
 
-    /* Book-Cover Opening Manifesto */
+    /* High-Impact Opening Manifesto */
     .manifesto {
       background: #f8fafc;
-      border-left: 3px solid #1e3a8a;
+      border-left: 3.5px solid #0f172a;
       padding: 9px 14px;
       margin-bottom: 13px;
       border-radius: 0 6px 6px 0;
@@ -117,14 +110,14 @@
     .manifesto-lead {
       font-family: 'Newsreader', Georgia, serif;
       font-style: italic;
-      font-size: 11pt;
+      font-size: 11.2pt;
       font-weight: 500;
       color: #0f172a;
-      line-height: 1.38;
+      line-height: 1.35;
       margin-bottom: 4px;
     }
     .manifesto-body {
-      font-size: 9.1pt;
+      font-size: 9.05pt;
       color: #334155;
       line-height: 1.48;
     }
@@ -133,7 +126,7 @@
     section:last-child { margin-bottom: 0; }
     h2 {
       font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-      font-size: 8.6pt;
+      font-size: 8.5pt;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 1.5px;
@@ -143,7 +136,7 @@
       margin-bottom: 7px;
     }
 
-    .item { margin-bottom: 8px; }
+    .item { margin-bottom: 7.5px; }
     .item:last-child { margin-bottom: 0; }
     .item-header {
       display: flex;
@@ -170,49 +163,69 @@
       font-size: 8.7pt;
       color: #64748b;
       margin-top: 1px;
-      margin-bottom: 5px;
+      margin-bottom: 5.5px;
     }
 
     ul { padding-left: 15px; }
     li {
       margin-bottom: 4.5px;
-      font-size: 9.15pt;
-      color: #334155;
-      line-height: 1.48;
-    }
-    li:last-child { margin-bottom: 0; }
-    li strong, .skill-line strong { color: #0f172a; font-weight: 600; }
-
-    .domain-list {
-      margin-top: 3px;
       font-size: 9.1pt;
       color: #334155;
+      line-height: 1.47;
     }
-    .domain {
-      font-weight: 600;
-      color: #1e3a8a;
-      text-decoration: none;
-    }
-    .domain:hover { text-decoration: underline; }
+    li:last-child { margin-bottom: 0; }
+    li strong { color: #0f172a; font-weight: 600; }
 
-    .skill-line {
-      font-size: 9.25pt;
-      color: #334155;
+    /* Modern Pill Skill Matrix */
+    .skill-group {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
       margin-bottom: 5px;
-      line-height: 1.5;
     }
-    .skill-line:last-child { margin-bottom: 0; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-cat {
+      min-width: 148px;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      flex-shrink: 0;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4.5px;
+    }
+    .pill {
+      display: inline-block;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      color: #1e293b;
+      font-size: 8.15pt;
+      font-weight: 500;
+      padding: 1.5px 7.5px;
+      border-radius: 4px;
+      line-height: 1.38;
+    }
+
+    .lang-line {
+      font-size: 9.05pt;
+      color: #334155;
+    }
+    .lang-line strong { color: #0f172a; font-weight: 600; }
 
     @media (max-width: 680px) {
       .page-shell { padding: 12px 8px 28px; }
       .page { padding: 22px 18px; min-height: auto; border-radius: 12px; }
       h1 { font-size: 22pt; }
       .contact { white-space: normal; }
-      .item-header, .item-sub { flex-direction: column; gap: 2px; }
+      .item-header, .item-sub, .skill-group { flex-direction: column; gap: 3px; }
+      .skill-cat { min-width: auto; }
     }
 
     @media print {
-      body { background: #fff; font-size: 9.2pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { background: #fff; font-size: 9.15pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .toolbar-wrap { display: none !important; }
       .page-shell { padding: 0; }
       .page {
@@ -241,10 +254,8 @@
   <div class="page-shell">
     <main class="page">
       <header class="cv-head">
-        <div class="head-top">
-          <h1>Emre Güneş</h1>
-        </div>
-        <div class="subtitle" data-i18n="sub">Independent Web Builder &amp; Digital Growth Architect</div>
+        <h1>Emre Güneş</h1>
+        <div class="subtitle" data-i18n="sub">Software Developer · Digital Growth &amp; AI Systems Founder</div>
         <div class="contact">
           Alanya, Türkiye<span class="sep">·</span>+90 534 350 36 30<span class="sep">·</span><a href="mailto:emrekaaa24@gmail.com">emrekaaa24@gmail.com</a><span class="sep">·</span><a href="https://emregunessoftware.github.io">emregunessoftware.github.io</a><span class="sep">·</span><a href="https://github.com/emregunessoftware">GitHub</a><span class="sep">·</span><a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/">LinkedIn</a>
         </div>
@@ -252,39 +263,38 @@
 
       <div class="manifesto">
         <div class="manifesto-lead" data-i18n="m_lead">
-          “Most businesses deliver great work in the real world, yet remain invisible online. I build the bridge between the two.”
+          “I don’t just build software—I architect complete digital revenue systems that bring businesses customers at scale.”
         </div>
         <p class="manifesto-body" data-i18n="m_body">
-          I design and ship custom websites from scratch, pair them with targeted Instagram and Google advertising, and wire intelligent messaging assistants that turn first clicks into real customer conversations. Beyond client work, I actively engage with European technology summits and scientific software communities.
+          As a software developer and digital growth founder, I engineer end-to-end acquisition ecosystems: custom high-conversion web platforms, high-reach Meta &amp; Google advertising engines, AI-generated video creatives, and autonomous AI sales assistants. I design repeatable, commission- and growth-driven digital infrastructures adaptable to any commercial vertical.
         </p>
       </div>
 
       <section>
-        <h2 data-i18n="h_exp">Craft &amp; Experience</h2>
+        <h2 data-i18n="h_exp">Systems Architected &amp; Experience</h2>
         <div class="item">
           <div class="item-header">
-            <span data-i18n="exp1_role">Founder &amp; Web Builder</span>
+            <span data-i18n="exp1_role">Founder &amp; Growth Systems Architect</span>
             <span class="item-date" data-i18n="exp1_date">2024 – Present</span>
           </div>
           <div class="item-sub">
-            <span data-i18n="exp1_sub">Independent Web &amp; Digital Systems Studio</span>
+            <span data-i18n="exp1_sub">Independent AI Advertising &amp; Digital Acquisition Studio</span>
             <span>Alanya, Türkiye</span>
           </div>
           <ul>
-            <li data-i18n-html="exp1_b1"><strong>Zero-to-One Web Craft:</strong> Designed, coded, and launched custom production websites for service businesses across wellness, HVAC, home services, and roadside assistance—built for instant mobile loading, local search discovery, and effortless customer contact.</li>
-            <li data-i18n-html="exp1_b2"><strong>Customer-First Digital Advertising:</strong> Rather than handing over static sites, I run focused Instagram (Meta) and Google Ads campaigns that connect local brands directly with people actively searching for their services.</li>
-            <li data-i18n-html="exp1_b3"><strong>Conversational AI &amp; Messaging Flows:</strong> Built responsive Instagram DM and WhatsApp assistants that greet inquiries naturally, share pricing and directions, and guide interested visitors smoothly toward booking.</li>
-            <li data-i18n-html="exp1_b4"><strong>Internal Tooling &amp; Creative Systems:</strong> Developed Python-assisted media workflows and clean HTML tracking views to test new ad concepts rapidly and keep daily operations clear.</li>
+            <li data-i18n-html="exp1_b1"><strong>AI-Powered Full-Service Advertising Agency:</strong> Built and operated a full-stack growth agency delivering high-reach Instagram (Meta) campaigns, AI-produced promotional videos, and autonomous AI DM &amp; WhatsApp sales assistants that convert incoming traffic into booked clients across multiple industries.</li>
+            <li data-i18n-html="exp1_b2"><strong>Search-Driven Lead Generation Networks:</strong> Engineered high-converting web platforms from scratch across high-demand service verticals and integrated them directly with Google Ads search funnels—creating scalable, performance-based inbound customer pipelines.</li>
+            <li data-i18n-html="exp1_b3"><strong>Real Estate &amp; Hospitality Acquisition Infrastructure:</strong> Designed multi-channel booking and lead systems uniting custom rental web portals, Google Ads acquisition, Airbnb, and Booking.com to capture domestic and international demand on a direct commission model.</li>
+            <li data-i18n-html="exp1_b4"><strong>Autonomous AI &amp; Creative Engineering:</strong> Developed Python-driven automation pipelines, AI agent workflows, and real-time HTML analytics views to scale ad production, automate customer handling, and optimize conversion efficiency.</li>
           </ul>
         </div>
       </section>
 
       <section>
-        <h2 data-i18n="h_proj">Selected Work &amp; Community</h2>
+        <h2 data-i18n="h_proj">Strategic Focus &amp; International Ecosystem</h2>
         <ul>
-          <li data-i18n-html="pr1"><strong>Live Client Websites:</strong> End-to-end design, code, and deployment for active local brands including <span class="domain">ladyluks.com.tr</span>, <span class="domain">elivamoss.com.tr</span>, <span class="domain">elivadigital.com.tr</span>, <span class="domain">alanyaklimatemizligi.com</span>, <span class="domain">alanyaevtemizlik.com.tr</span>, and <span class="domain">alanyacekicicilingir.com.tr</span>.</li>
-          <li data-i18n-html="pr2"><strong>European Tech &amp; Academic Ecosystem:</strong> University builder participating in European scientific software conferences, startup summits, and international youth mobility initiatives across Europe.</li>
-          <li data-i18n-html="pr3"><strong>Seasonal Hospitality Operations:</strong> Supported Mediterranean property hosts with digital listing setup and direct guest communication across Airbnb and Booking.com.</li>
+          <li data-i18n-html="pr1"><strong>Repeatable Growth Architecture:</strong> Proven cross-industry playbook combining <em>Custom Web Infrastructure + Paid Search &amp; Social Traffic + AI Conversational Conversion</em>—rapidly deployable to launch new revenue streams in any market.</li>
+          <li data-i18n-html="pr2"><strong>European Tech &amp; Academic Engagement:</strong> Active university builder engaging with European scientific software conferences, startup summits, and international innovation communities across Europe.</li>
         </ul>
       </section>
 
@@ -313,15 +323,42 @@
       </section>
 
       <section>
-        <h2 data-i18n="h_skills">Tools &amp; Capabilities</h2>
-        <div class="skill-line" data-i18n-html="sk1"><strong>Web &amp; Code:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Python, Git, GitHub Pages, Local SEO</div>
-        <div class="skill-line" data-i18n-html="sk2"><strong>Growth &amp; Ads:</strong> Instagram (Meta) Ads Manager, Google Ads, Local Customer Acquisition, Creative Testing</div>
-        <div class="skill-line" data-i18n-html="sk3"><strong>AI &amp; Systems:</strong> Instagram &amp; WhatsApp AI Assistants, AI Video Workflows, Custom Tracking Dashboards</div>
+        <h2 data-i18n="h_skills">Core Capabilities &amp; Stack</h2>
+        <div class="skill-group">
+          <div class="skill-cat" data-i18n="sk1_c">Software &amp; Systems</div>
+          <div class="pills" data-i18n-html="sk1_p">
+            <span class="pill">Full-Stack Web (HTML/CSS/JS)</span>
+            <span class="pill">Python Automation</span>
+            <span class="pill">AI Coding Agents</span>
+            <span class="pill">Conversion Architecture</span>
+            <span class="pill">Technical &amp; Local SEO</span>
+            <span class="pill">Git &amp; Cloud Deploy</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat" data-i18n="sk2_c">Growth &amp; Acquisition</div>
+          <div class="pills" data-i18n-html="sk2_p">
+            <span class="pill">Meta (Instagram) Ads</span>
+            <span class="pill">Google Search Ads</span>
+            <span class="pill">Lead-Gen Funnels</span>
+            <span class="pill">Multi-Channel Booking Systems</span>
+            <span class="pill">Performance Scaling</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-cat" data-i18n="sk3_c">AI &amp; Creative Tech</div>
+          <div class="pills" data-i18n-html="sk3_p">
+            <span class="pill">AI Sales &amp; DM Assistants</span>
+            <span class="pill">WhatsApp Automation</span>
+            <span class="pill">AI Video Production</span>
+            <span class="pill">Custom Analytics Dashboards</span>
+          </div>
+        </div>
       </section>
 
       <section>
         <h2 data-i18n="h_lang">Languages</h2>
-        <div class="skill-line" data-i18n-html="lang_line"><strong>Turkish:</strong> Native &nbsp;·&nbsp; <strong>English:</strong> Intermediate–Upper Intermediate (B1–B2, Working Proficiency)</div>
+        <div class="lang-line" data-i18n-html="lang_line"><strong>Turkish:</strong> Native &nbsp;·&nbsp; <strong>English:</strong> Professional Working Proficiency (B1–B2)</div>
       </section>
     </main>
   </div>
@@ -329,58 +366,62 @@
   <script>
     const cvDict = {
       en: {
-        title: "Emre Güneş — CV (Web Builder & Digital Growth)",
+        title: "Emre Güneş — CV (Software Developer & Growth Systems Founder)",
         tb_back: "← Back to Portfolio", tb_pdf: "Print / Save as PDF",
-        sub: "Independent Web Builder & Digital Growth Architect",
-        m_lead: "“Most businesses deliver great work in the real world, yet remain invisible online. I build the bridge between the two.”",
-        m_body: "I design and ship custom websites from scratch, pair them with targeted Instagram and Google advertising, and wire intelligent messaging assistants that turn first clicks into real customer conversations. Beyond client work, I actively engage with European technology summits and scientific software communities.",
-        h_exp: "Craft & Experience",
-        exp1_role: "Founder & Web Builder", exp1_date: "2024 – Present",
-        exp1_sub: "Independent Web & Digital Systems Studio",
-        exp1_b1: "<strong>Zero-to-One Web Craft:</strong> Designed, coded, and launched custom production websites for service businesses across wellness, HVAC, home services, and roadside assistance—built for instant mobile loading, local search discovery, and effortless customer contact.",
-        exp1_b2: "<strong>Customer-First Digital Advertising:</strong> Rather than handing over static sites, I run focused Instagram (Meta) and Google Ads campaigns that connect local brands directly with people actively searching for their services.",
-        exp1_b3: "<strong>Conversational AI &amp; Messaging Flows:</strong> Built responsive Instagram DM and WhatsApp assistants that greet inquiries naturally, share pricing and directions, and guide interested visitors smoothly toward booking.",
-        exp1_b4: "<strong>Internal Tooling &amp; Creative Systems:</strong> Developed Python-assisted media workflows and clean HTML tracking views to test new ad concepts rapidly and keep daily operations clear.",
-        h_proj: "Selected Work & Community",
-        pr1: "<strong>Live Client Websites:</strong> End-to-end design, code, and deployment for active local brands including <span class='domain'>ladyluks.com.tr</span>, <span class='domain'>elivamoss.com.tr</span>, <span class='domain'>elivadigital.com.tr</span>, <span class='domain'>alanyaklimatemizligi.com</span>, <span class='domain'>alanyaevtemizlik.com.tr</span>, and <span class='domain'>alanyacekicicilingir.com.tr</span>.",
-        pr2: "<strong>European Tech &amp; Academic Ecosystem:</strong> University builder participating in European scientific software conferences, startup summits, and international youth mobility initiatives across Europe.",
-        pr3: "<strong>Seasonal Hospitality Operations:</strong> Supported Mediterranean property hosts with digital listing setup and direct guest communication across Airbnb and Booking.com.",
+        sub: "Software Developer · Digital Growth & AI Systems Founder",
+        m_lead: "“I don’t just build software—I architect complete digital revenue systems that bring businesses customers at scale.”",
+        m_body: "As a software developer and digital growth founder, I engineer end-to-end acquisition ecosystems: custom high-conversion web platforms, high-reach Meta & Google advertising engines, AI-generated video creatives, and autonomous AI sales assistants. I design repeatable, commission- and growth-driven digital infrastructures adaptable to any commercial vertical.",
+        h_exp: "Systems Architected & Experience",
+        exp1_role: "Founder & Growth Systems Architect", exp1_date: "2024 – Present",
+        exp1_sub: "Independent AI Advertising & Digital Acquisition Studio",
+        exp1_b1: "<strong>AI-Powered Full-Service Advertising Agency:</strong> Built and operated a full-stack growth agency delivering high-reach Instagram (Meta) campaigns, AI-produced promotional videos, and autonomous AI DM &amp; WhatsApp sales assistants that convert incoming traffic into booked clients across multiple industries.",
+        exp1_b2: "<strong>Search-Driven Lead Generation Networks:</strong> Engineered high-converting web platforms from scratch across high-demand service verticals and integrated them directly with Google Ads search funnels—creating scalable, performance-based inbound customer pipelines.",
+        exp1_b3: "<strong>Real Estate &amp; Hospitality Acquisition Infrastructure:</strong> Designed multi-channel booking and lead systems uniting custom rental web portals, Google Ads acquisition, Airbnb, and Booking.com to capture domestic and international demand on a direct commission model.",
+        exp1_b4: "<strong>Autonomous AI &amp; Creative Engineering:</strong> Developed Python-driven automation pipelines, AI agent workflows, and real-time HTML analytics views to scale ad production, automate customer handling, and optimize conversion efficiency.",
+        h_proj: "Strategic Focus & International Ecosystem",
+        pr1: "<strong>Repeatable Growth Architecture:</strong> Proven cross-industry playbook combining <em>Custom Web Infrastructure + Paid Search &amp; Social Traffic + AI Conversational Conversion</em>—rapidly deployable to launch new revenue streams in any market.",
+        pr2: "<strong>European Tech &amp; Academic Engagement:</strong> Active university builder engaging with European scientific software conferences, startup summits, and international innovation communities across Europe.",
         h_edu: "Education",
         edu1_school: "Alanya Alaaddin Keykubat University (ALKÜ)", edu1_deg: "Software & Technology Studies", edu1_date: "Active Student",
         edu2_school: "Eastern Mediterranean University (EMU)", edu2_deg: "Software Engineering (Prior Coursework, Transferred to ALKÜ)", edu2_date: "2023 – 2026",
-        h_skills: "Tools & Capabilities",
-        sk1: "<strong>Web &amp; Code:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Python, Git, GitHub Pages, Local SEO",
-        sk2: "<strong>Growth &amp; Ads:</strong> Instagram (Meta) Ads Manager, Google Ads, Local Customer Acquisition, Creative Testing",
-        sk3: "<strong>AI &amp; Systems:</strong> Instagram &amp; WhatsApp AI Assistants, AI Video Workflows, Custom Tracking Dashboards",
+        h_skills: "Core Capabilities & Stack",
+        sk1_c: "Software & Systems",
+        sk1_p: "<span class='pill'>Full-Stack Web (HTML/CSS/JS)</span><span class='pill'>Python Automation</span><span class='pill'>AI Coding Agents</span><span class='pill'>Conversion Architecture</span><span class='pill'>Technical &amp; Local SEO</span><span class='pill'>Git &amp; Cloud Deploy</span>",
+        sk2_c: "Growth & Acquisition",
+        sk2_p: "<span class='pill'>Meta (Instagram) Ads</span><span class='pill'>Google Search Ads</span><span class='pill'>Lead-Gen Funnels</span><span class='pill'>Multi-Channel Booking Systems</span><span class='pill'>Performance Scaling</span>",
+        sk3_c: "AI & Creative Tech",
+        sk3_p: "<span class='pill'>AI Sales &amp; DM Assistants</span><span class='pill'>WhatsApp Automation</span><span class='pill'>AI Video Production</span><span class='pill'>Custom Analytics Dashboards</span>",
         h_lang: "Languages",
-        lang_line: "<strong>Turkish:</strong> Native &nbsp;·&nbsp; <strong>English:</strong> Intermediate–Upper Intermediate (B1–B2, Working Proficiency)"
+        lang_line: "<strong>Turkish:</strong> Native &nbsp;·&nbsp; <strong>English:</strong> Professional Working Proficiency (B1–B2)"
       },
       tr: {
-        title: "Emre Güneş — Özgeçmiş (Web Geliştirici & Dijital Büyüme)",
+        title: "Emre Güneş — Özgeçmiş (Yazılım Geliştirici & Büyüme Sistemleri Kurucusu)",
         tb_back: "← Portfolyoya Dön", tb_pdf: "Yazdır / PDF Kaydet",
-        sub: "Bağımsız Web Geliştirici & Dijital Büyüme Mimarı",
-        m_lead: "“Birçok işletme gerçek dünyada harika işler çıkarır ama dijital dünyada görünmez kalır. Ben o aradaki köprüyü kuruyorum.”",
-        m_body: "İşletmeler için sıfırdan özgün web siteleri tasarlayıp yayına alıyor, bu siteleri hedefli Instagram ve Google reklamlarıyla büyütüyor, gelen mesajları doğal bir dille karşılayan yapay zeka destekli iletişim akışlarıyla gerçek müşteriye dönüştürüyorum. Kendi projelerimin yanında Avrupa teknoloji zirveleri ve bilimsel yazılım topluluklarında aktif rol alıyorum.",
-        h_exp: "Deneyim & Üretim",
-        exp1_role: "Kurucu & Web Geliştirici", exp1_date: "2024 – Günümüz",
-        exp1_sub: "Bağımsız Web & Dijital Sistemler Stüdyosu",
-        exp1_b1: "<strong>Sıfırdan Canlıya Web Mimarisi:</strong> Spa, iklimlendirme, ev hizmetleri ve yol yardım gibi gerçek sahadaki işletmeler için mobilde anında açılan, yerel aramalarda öne çıkan ve ziyaretçiyi zahmetsizce iletişime taşıyan web siteleri tasarlayıp kodladım.",
-        exp1_b2: "<strong>Müşteri Odaklı Dijital Reklamcılık:</strong> Yalnızca site kurup bırakmak yerine, Instagram (Meta) ve Google reklam kampanyalarını bizzat yöneterek işletmelerin aradığı müşterilerle doğrudan buluşmasını sağladım.",
-        exp1_b3: "<strong>Akıllı Mesajlaşma &amp; Yapay Zeka Akışları:</strong> Reklamlardan gelen soruları anında ve doğal bir dille karşılayan, fiyat ve konum bilgisini paylaşarak ziyaretçiyi randevuya yönlendiren Instagram DM ve WhatsApp asistanları kurdum.",
-        exp1_b4: "<strong>Kendi Araçlarımı Üretme Kültürü:</strong> Yeni reklam fikirlerini hızla test etmek ve günlük akışı tek ekrandan görmek için Python destekli medya araçları ve sade HTML takip panelleri geliştirdim.",
-        h_proj: "Seçili Çalışmalar & Topluluk",
-        pr1: "<strong>Yayındaki İşletme Web Siteleri:</strong> Tasarım, kodlama ve yayın süreçlerini uçtan uca üstlendiğim canlı markalar: <span class='domain'>ladyluks.com.tr</span>, <span class='domain'>elivamoss.com.tr</span>, <span class='domain'>elivadigital.com.tr</span>, <span class='domain'>alanyaklimatemizligi.com</span>, <span class='domain'>alanyaevtemizlik.com.tr</span> ve <span class='domain'>alanyacekicicilingir.com.tr</span>.",
-        pr2: "<strong>Avrupa Teknoloji &amp; Bilim Ekosistemi:</strong> Üniversite dönemini yalnızca derslerle sınırlamadan; Avrupa'daki bilimsel yazılım konferansları, girişimcilik zirveleri ve uluslararası gençlik programlarında aktif yer alıyorum.",
-        pr3: "<strong>Sezonluk Dijital Operasyonlar:</strong> Akdeniz bölgesindeki konaklama girişimleri için Airbnb ve Booking.com üzerinde dijital vitrin kurulumu ve doğrudan misafir iletişimi süreçlerine destek verdim.",
+        sub: "Yazılım Geliştirici · Dijital Büyüme & Yapay Zeka Sistemleri Kurucusu",
+        m_lead: "“Sadece yazılım yazmıyorum — işletmelere yüksek ölçekte müşteri ve gelir üreten dijital sistemler kuruyorum.”",
+        m_body: "Yazılım geliştirici ve dijital büyüme girişimcisi olarak uçtan uca müşteri kazanım ekosistemleri inşa ediyorum: dönüşüm odaklı özel web platformları, yüksek erişimli Meta & Google reklam motorları, yapay zeka destekli reklam videoları ve otonom AI satış asistanları. Her sektöre uyarlanabilen, doğrudan gelir ve komisyon üreten ölçeklenebilir sistemler tasarlıyorum.",
+        h_exp: "Kurduğum Sistemler & Deneyim",
+        exp1_role: "Kurucu & Büyüme Sistemleri Mimarı", exp1_date: "2024 – Günümüz",
+        exp1_sub: "Bağımsız Yapay Zeka Reklam Ajansı & Dijital Büyüme Stüdyosu",
+        exp1_b1: "<strong>Yapay Zeka Destekli Dijital Reklam Ajansı:</strong> Farklı sektörlerdeki markalar için sıfırdan büyüme operasyonları kurdum; yüksek erişimli Instagram (Meta) reklam kampanyaları, AI tabanlı tanıtım videoları ve gelen talepleri anında müşteriye çeviren otonom DM &amp; WhatsApp yapay zeka asistanları sağladım.",
+        exp1_b2: "<strong>Arama Motoru Tabanlı Müşteri Kazanım Ağları (Lead-Gen):</strong> Yüksek talep gören hizmet sektörleri için sıfırdan dönüşüm odaklı web platformları geliştirip Google Ads arama ağına entegre ederek doğrudan telefon ve talep üreten performans bazlı müşteri akış sistemleri kurdum.",
+        exp1_b3: "<strong>Gayrimenkul &amp; Konaklama Dijital Aracılık Altyapısı:</strong> Özel olarak geliştirdiğim kiralama web portalları, Google Ads trafiği, Airbnb ve Booking.com kanallarını tek yapıda birleştirerek yerel ve uluslararası talepleri komisyon modeliyle gelire dönüştüren çok kanallı sistemler oluşturdum.",
+        exp1_b4: "<strong>Otonom Yapay Zeka &amp; Yazılım Otomasyonu:</strong> Reklam üretim hızını ve dönüşüm verimini katlamak için Python tabanlı otomasyon akışları, yapay zeka ajanları ve canlı performans takip panelleri geliştirdim.",
+        h_proj: "Stratejik Yaklaşım & Uluslararası Ekosistem",
+        pr1: "<strong>Ölçeklenebilir Gelir Mimarisi:</strong> <em>Özel Web Altyapısı + Yüksek Erişimli Arama &amp; Sosyal Medya Reklamları + Yapay Zeka Satış Otomasyonu</em> formülüyle her sektörde sıfırdan müşteri kazandıran sistemler kurma yetkinliği.",
+        pr2: "<strong>Avrupa Teknoloji &amp; Bilim Ekosistemi:</strong> Üniversite eğitimini küresel teknoloji ağıyla birleştirerek Avrupa'daki bilimsel yazılım konferansları, girişimcilik zirveleri ve uluslararası inovasyon topluluklarında aktif rol alıyorum.",
         h_edu: "Eğitim",
         edu1_school: "Alanya Alaaddin Keykubat Üniversitesi (ALKÜ)", edu1_deg: "Yazılım & Teknoloji Eğitimi", edu1_date: "Aktif Öğrenci",
         edu2_school: "Doğu Akdeniz Üniversitesi (DAÜ)", edu2_deg: "Yazılım Mühendisliği (Önceki Dönemler, ALKÜ'ye Geçiş)", edu2_date: "2023 – 2026",
-        h_skills: "Araçlar & Yetkinlikler",
-        sk1: "<strong>Web &amp; Yazılım:</strong> HTML5, CSS3, Tailwind CSS, JavaScript, Python, Git, GitHub Pages, Yerel SEO",
-        sk2: "<strong>Büyüme &amp; Reklam:</strong> Instagram (Meta) Reklam Yöneticisi, Google Ads, Yerel Müşteri Kazanımı, Kreatif Testi",
-        sk3: "<strong>Yapay Zeka &amp; Sistemler:</strong> Instagram &amp; WhatsApp AI Asistanları, AI Video Akışları, Özel Takip Panelleri",
+        h_skills: "Yetenek Haritası & Teknoloji Yığını",
+        sk1_c: "Yazılım & Sistem",
+        sk1_p: "<span class='pill'>Full-Stack Web (HTML/CSS/JS)</span><span class='pill'>Python Otomasyon</span><span class='pill'>AI Kodlama Ajanları</span><span class='pill'>Dönüşüm Mimarisi</span><span class='pill'>Teknik &amp; Yerel SEO</span><span class='pill'>Git &amp; Bulut Yayın</span>",
+        sk2_c: "Reklam & Gelir Ağları",
+        sk2_p: "<span class='pill'>Meta (Instagram) Ads</span><span class='pill'>Google Search Ads</span><span class='pill'>Lead-Gen Sistemleri</span><span class='pill'>Çok Kanallı Kiralama Ağları</span><span class='pill'>Performans Ölçekleme</span>",
+        sk3_c: "Yapay Zeka & Kreatif",
+        sk3_p: "<span class='pill'>AI Satış &amp; DM Asistanları</span><span class='pill'>WhatsApp Otomasyonu</span><span class='pill'>AI Video Üretimi</span><span class='pill'>Özel Analitik Panelleri</span>",
         h_lang: "Diller",
-        lang_line: "<strong>Türkçe:</strong> Anadil &nbsp;·&nbsp; <strong>İngilizce:</strong> Orta–İleri (B1–B2, Profesyonel Çalışma Seviyesi)"
+        lang_line: "<strong>Türkçe:</strong> Anadil &nbsp;·&nbsp; <strong>İngilizce:</strong> Profesyonel Çalışma Seviyesi (B1–B2)"
       }
     };
     function setLang(l) {
