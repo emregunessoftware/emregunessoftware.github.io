@@ -117,7 +117,11 @@
       background: var(--pill-bg); border: 1px solid var(--line);
       border-radius: 10px; padding: 7px 11px; cursor: pointer; transition: .2s;
     }
-    .theme-btn:hover, .lang-btn:hover { border-color: var(--accent); }
+    .lang-btn {
+      background: var(--impact-bg); border-color: var(--impact-border); color: var(--impact-text);
+      padding: 7px 13px; white-space: nowrap;
+    }
+    .lang-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
     .burger {
       display: none; flex-direction: column; gap: 5px; cursor: pointer;
       background: none; border: none; padding: 6px;
@@ -585,7 +589,7 @@
       </ul>
       <div class="nav-cta">
         <button id="themeBtn" class="theme-btn" onclick="toggleTheme()" aria-label="Toggle Light/Dark">🌙 <span>Dark</span></button>
-        <button id="langBtn" class="lang-btn" onclick="toggleLang()">TR</button>
+        <button id="langBtn" class="lang-btn" onclick="toggleLang()">🌐 Türkçeye Çevir</button>
         <a href="#contact" class="btn btn-primary desktop-only" style="padding:8px 16px;font-size:13.5px;" data-i18n="m_cta">Contact</a>
         <button class="burger" aria-label="Menu" onclick="document.getElementById('mobNav').classList.toggle('open')"><span></span><span></span><span></span></button>
       </div>
@@ -1369,7 +1373,7 @@
       curLang = l;
       document.documentElement.lang = l;
       document.title = dict[l].title;
-      document.getElementById('langBtn').textContent = l === 'en' ? 'TR' : 'EN';
+      document.getElementById('langBtn').textContent = l === 'en' ? '🌐 Türkçeye Çevir' : '🌐 İngilizceye Çevir';
       const d = dict[l];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const k = el.getAttribute('data-i18n');
