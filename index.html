@@ -6,6 +6,7 @@
   <title>Emre Güneş — Software Developer &amp; Digital Advertising Agency Founder</title>
   <meta name="description" content="Emre Güneş — Software Developer & Digital Advertising Agency Founder in Alanya, Türkiye. Google Ads & Maps, Instagram (Meta) Ads with automated AI chat, rental funnels, Google Play games, and live commercial websites." />
   <link rel="canonical" href="https://emregunessoftware.github.io/" />
+  <link rel="icon" type="image/jpeg" href="images/emre-profile.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -83,12 +84,27 @@
     }
     .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 14px; }
     .logo { display: flex; align-items: center; gap: 11px; color: var(--ink); }
-    .logo-mark {
-      width: 38px; height: 38px; border-radius: 11px;
-      background: linear-gradient(135deg, #0b1826, #256e63);
-      color: #a4f4d4; display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 14px; letter-spacing: -0.5px;
+    .logo-avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      object-fit: cover; object-position: center 42%;
+      border: 2px solid var(--accent);
+      box-shadow: 0 2px 8px rgba(11, 24, 38, 0.14);
+      display: block; flex-shrink: 0;
     }
+    [data-theme="dark"] .logo-avatar { border-color: var(--mint); }
+    .about-head {
+      display: flex; align-items: center; gap: 16px; margin-bottom: 16px;
+    }
+    .about-avatar {
+      width: 72px; height: 72px; border-radius: 50%;
+      object-fit: cover; object-position: center 42%;
+      border: 2.5px solid var(--accent);
+      box-shadow: 0 8px 20px rgba(11, 24, 38, 0.14);
+      flex-shrink: 0;
+    }
+    [data-theme="dark"] .about-avatar { border-color: var(--mint); }
+    .about-role { font-size: 13px; font-weight: 600; color: var(--accent); margin-top: 2px; }
+    [data-theme="dark"] .about-role { color: var(--mint); }
     .brand-name { display: flex; flex-direction: column; font-weight: 800; font-size: 18px; line-height: 1.05; letter-spacing: -0.5px; }
     .brand-name span { font-size: 9px; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase; color: var(--accent); margin-top: 3px; }
     [data-theme="dark"] .brand-name span { color: var(--mint); }
@@ -333,7 +349,7 @@
   <header>
     <div class="wrap nav">
       <a href="#" class="logo">
-        <span class="logo-mark">EG</span>
+        <img src="images/emre-profile.jpg" alt="Emre Güneş" class="logo-avatar" />
         <div class="brand-name">Emre Güneş<span data-i18n="brand_sub">SOFTWARE &amp; ADS</span></div>
       </a>
       <ul class="menu">
@@ -650,7 +666,13 @@
       <div class="grid-2">
         <article class="scard">
           <div>
-            <h3 data-i18n="ab_h">Emre Güneş</h3>
+            <div class="about-head">
+              <img src="images/emre-profile.jpg" alt="Emre Güneş" class="about-avatar" />
+              <div>
+                <h3 data-i18n="ab_h" style="margin-bottom:0;">Emre Güneş</h3>
+                <div class="about-role" data-i18n="ab_role">Software Developer &amp; Agency Founder</div>
+              </div>
+            </div>
             <p style="margin-bottom:12px;" data-i18n="ab_p1">Software Developer and Digital Advertising Agency Founder in Alanya, Türkiye. Focused on building systems that multiply customers and revenue through websites, Google Ads &amp; Maps, Instagram campaigns, automated AI chat, and rental funnels.</p>
             <p data-i18n="ab_p2">Actively participating in 2027 European scientific software conferences, startup summits, and EU youth mobility programs.</p>
           </div>
@@ -781,7 +803,7 @@
         sp2_t: "Radyolog-AI & Emergency Mesh Server", sp2_d: "Collaborative Python AI medical imaging prototype (Radyolog-AI) and resilient JavaScript messaging server (Emergency Mesh Server), alongside custom Python media & analytics tools.",
         b_team: "Team Collaboration",
         s4_eye: "04 · About & Education", s4_h2: "Independent builder based in Alanya, active across Europe.",
-        ab_h: "Emre Güneş", ab_p1: "Software Developer and Digital Advertising Agency Founder in Alanya, Türkiye. Focused on building systems that multiply customers and revenue through websites, Google Ads & Maps, Instagram campaigns, automated AI chat, and rental funnels.",
+        ab_h: "Emre Güneş", ab_role: "Software Developer & Agency Founder", ab_p1: "Software Developer and Digital Advertising Agency Founder in Alanya, Türkiye. Focused on building systems that multiply customers and revenue through websites, Google Ads & Maps, Instagram campaigns, automated AI chat, and rental funnels.",
         ab_p2: "Actively participating in 2027 European scientific software conferences, startup summits, and EU youth mobility programs.",
         edu1: "Software & Technology Studies · Active Student · Alanya, Türkiye", edu2: "Software Engineering (Prior Coursework, 2023–2026 · Transferred to ALKÜ)",
         cta_h: "Ready to multiply your customers or collaborate in 2027?", cta_p: "Reach out directly for Google Ads & Maps, Instagram advertising with AI chat, rental funnels, or European tech conference collaborations.",
@@ -824,7 +846,7 @@
         sp2_t: "Radyolog-AI & Emergency Mesh Server", sp2_d: "Python tabanlı yapay zeka görüntü analiz prototipi (Radyolog-AI) ve kesintisiz iletişim için JavaScript tabanlı Emergency Mesh Server ile özel medya/analiz araçları.",
         b_team: "Ortak Ekip Projesi",
         s4_eye: "04 · Hakkımda & Eğitim", s4_h2: "Alanya merkezli bağımsız geliştirici, Avrupa teknoloji ağında aktif.",
-        ab_h: "Emre Güneş", ab_p1: "Alanya merkezli Yazılım Geliştirici ve Dijital Reklam Ajansı Kurucusu. Web siteleri, Google Ads & Haritalar, Instagram reklamları, otomatik AI sohbet ve emlak/kiralama sistemleriyle işletmelerin müşterisini ve cirosunu katlamaya odaklanıyorum.",
+        ab_h: "Emre Güneş", ab_role: "Yazılım Geliştirici & Ajans Kurucusu", ab_p1: "Alanya merkezli Yazılım Geliştirici ve Dijital Reklam Ajansı Kurucusu. Web siteleri, Google Ads & Haritalar, Instagram reklamları, otomatik AI sohbet ve emlak/kiralama sistemleriyle işletmelerin müşterisini ve cirosunu katlamaya odaklanıyorum.",
         ab_p2: "2027 yılında Avrupa'daki bilimsel yazılım konferansları, girişimcilik zirveleri ve AB gençlik programlarında aktif yer alıyorum.",
         edu1: "Yazılım & Teknoloji Eğitimi · Aktif Öğrenci · Alanya, Türkiye", edu2: "Yazılım Mühendisliği (Önceki Dönemler, 2023–2026 · ALKÜ'ye Geçiş)",
         cta_h: "Müşterinizi katlamaya veya 2027'de birlikte üretmeye hazır mısınız?", cta_p: "Google Ads & Haritalar, yapay zeka sohbetli Instagram reklamları, kiralama sistemleri veya Avrupa konferans iş birlikleri için doğrudan ulaşın.",
