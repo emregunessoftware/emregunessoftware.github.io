@@ -435,6 +435,30 @@
     .impact-box .old { text-decoration: line-through; opacity: .7; font-weight: 500; }
 
     /* Live Business Websites with Browser Chrome & Filters */
+    /* Turnkey Setup Services Compact Grid */
+    .setup-head { margin: 44px 0 18px; display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .setup-head h3 { font-size: 20px; letter-spacing: -0.4px; }
+    .setup-head span { font-size: 13px; color: var(--muted); font-weight: 500; }
+    .setup-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .setup-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 15px;
+      padding: 18px 18px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+      box-shadow: var(--shadow); transition: .22s;
+    }
+    .setup-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .setup-top { display: flex; align-items: center; gap: 10px; }
+    .setup-ic {
+      width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+      background: var(--impact-bg); border: 1px solid var(--impact-border); color: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+    }
+    [data-theme="dark"] .setup-ic { color: #38bdf8; }
+    .setup-ic svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.1; }
+    .setup-card h4 { font-size: 14.8px; color: var(--ink); line-height: 1.25; }
+    .setup-card p { font-size: 12.8px; color: var(--muted); line-height: 1.5; }
+    .setup-cta { font-size: 12px; font-weight: 700; color: var(--accent); display: inline-flex; align-items: center; gap: 4px; }
+    [data-theme="dark"] .setup-cta { color: #38bdf8; }
+
     .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 26px; }
     .filters button {
       border: 1px solid var(--line); background: var(--card); color: var(--body);
@@ -517,7 +541,7 @@
     .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 
     @media (max-width: 1020px) {
-      .hero-grid, .grid-3, .grid-2, .reach-panel { grid-template-columns: 1fr; }
+      .hero-grid, .grid-3, .grid-2, .reach-panel, .setup-grid { grid-template-columns: 1fr; }
       .menu, .desktop-only { display: none; }
       .burger { display: flex; }
       .device-stage { height: 525px; }
@@ -753,6 +777,79 @@
           </div>
           <div class="impact-box"><span class="old" data-i18n="i3_b">Empty calendar</span> → <span data-i18n="i3_a">Multi-channel bookings &amp; high revenue</span></div>
         </article>
+      </div>
+
+      <!-- Turnkey Setup Services (SEO + 1-Click WhatsApp Inquiry) -->
+      <div class="setup-head">
+        <h3 data-i18n="set_h">Turnkey Setup &amp; Custom Automation Services</h3>
+        <span data-i18n="set_sub">Click any service to request setup directly on WhatsApp</span>
+      </div>
+      <div class="setup-grid">
+        <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20Google%20Haritalar%20kurulumu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <div>
+            <div class="setup-top">
+              <span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <h4 data-i18n="su1_t">Google Maps Setup &amp; Ranking</h4>
+            </div>
+            <p style="margin-top:8px;" data-i18n="su1_d">Business profile creation, verification, local SEO optimization, and top-rank Maps ads.</p>
+          </div>
+          <span class="setup-cta" data-i18n="su_cta">Request Setup ↗</span>
+        </a>
+
+        <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20web%20sitesi%20kurulumu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <div>
+            <div class="setup-top">
+              <span class="setup-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <h4 data-i18n="su2_t">Business Website Setup</h4>
+            </div>
+            <p style="margin-top:8px;" data-i18n="su2_d">Fast, mobile-first commercial websites engineered for click-to-call and WhatsApp leads.</p>
+          </div>
+          <span class="setup-cta" data-i18n="su_cta">Request Setup ↗</span>
+        </a>
+
+        <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20Google%20Ads%20reklam%20kurulumu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <div>
+            <div class="setup-top">
+              <span class="setup-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+              <h4 data-i18n="su3_t">Google Ads Campaign Setup</h4>
+            </div>
+            <p style="margin-top:8px;" data-i18n="su3_d">High-intent search campaigns, keyword targeting, and conversion tracking for daily calls.</p>
+          </div>
+          <span class="setup-cta" data-i18n="su_cta">Request Setup ↗</span>
+        </a>
+
+        <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20Instagram%20Meta%20reklam%20kurulumu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <div>
+            <div class="setup-top">
+              <span class="setup-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span>
+              <h4 data-i18n="su4_t">Instagram &amp; Meta Ads Setup</h4>
+            </div>
+            <p style="margin-top:8px;" data-i18n="su4_d">Targeted Meta ad accounts, AI promotional videos, and high-volume DM lead campaigns.</p>
+          </div>
+          <span class="setup-cta" data-i18n="su_cta">Request Setup ↗</span>
+        </a>
+
+        <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20WhatsApp%20ve%20Instagram%20AI%20bot%20kurulumu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <div>
+            <div class="setup-top">
+              <span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l1.8-5A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+              <h4 data-i18n="su5_t">WhatsApp &amp; IG AI Bot Setup</h4>
+            </div>
+            <p style="margin-top:8px;" data-i18n="su5_d">24/7 automated customer replies, appointment booking, and instant lead capture.</p>
+          </div>
+          <span class="setup-cta" data-i18n="su_cta">Request Setup ↗</span>
+        </a>
+
+        <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20WhatsApp%20not%20alma%20ve%20%C3%B6zel%20AI%20otomasyon%20sistemleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <div>
+            <div class="setup-top">
+              <span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg></span>
+              <h4 data-i18n="su6_t">WhatsApp Voice Notes &amp; AI Assistants</h4>
+            </div>
+            <p style="margin-top:8px;" data-i18n="su6_d">Custom WhatsApp bots that log your spoken/text notes, track tasks, and organize business operations.</p>
+          </div>
+          <span class="setup-cta" data-i18n="su_cta">Request Setup ↗</span>
+        </a>
       </div>
     </div>
   </section>
@@ -1150,6 +1247,13 @@
         i2_b: "2–3 DMs/day", i2_a: "20–30+ leads & bookings/day · 5x–10x",
         p3_t: "Real Estate & Rental Systems", p3_d: "I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic and international guest demand and scaling seasonal occupancy and owner revenue on a performance commission model.",
         i3_b: "Empty calendar", i3_a: "Multi-channel bookings & high revenue",
+        set_h: "Turnkey Setup & Custom Automation Services", set_sub: "Click any service to request setup directly on WhatsApp", su_cta: "Request Setup ↗",
+        su1_t: "Google Maps Setup & Ranking", su1_d: "Business profile creation, verification, local SEO optimization, and top-rank Maps ads.",
+        su2_t: "Business Website Setup", su2_d: "Fast, mobile-first commercial websites engineered for click-to-call and WhatsApp leads.",
+        su3_t: "Google Ads Campaign Setup", su3_d: "High-intent search campaigns, keyword targeting, and conversion tracking for daily calls.",
+        su4_t: "Instagram & Meta Ads Setup", su4_d: "Targeted Meta ad accounts, AI promotional videos, and high-volume DM lead campaigns.",
+        su5_t: "WhatsApp & IG AI Bot Setup", su5_d: "24/7 automated customer replies, appointment booking, and instant lead capture.",
+        su6_t: "WhatsApp Voice Notes & AI Assistants", su6_d: "Custom WhatsApp bots that log your spoken/text notes, track tasks, and organize business operations.",
         s2_eye: "02 · Live Commercial Portfolio", s2_h2: "6 live business websites across distinct industries.", s2_p: "Real production deployments engineered for speed, Google Ads & Maps phone calls, and Meta ad conversions.",
         f_all: "All (6)", f_brand: "Agency & Brand", f_local: "Google Ads & Local", f_hosp: "Meta & Wellness",
         pt_agency: "Digital Agency", pt_brand: "Brand & Web", pt_247: "Urgent Search", open_site: "Open ↗",
@@ -1194,6 +1298,13 @@
         i2_b: "Günde 2–3 mesaj", i2_a: "Günde 20–30+ müşteri & randevu · 5–10x ciro",
         p3_t: "Emlak & Kiralama Sistemleri", p3_d: "Boş kalan veya tek kanala bağlı mülkleri özel kiralama web sitesi, Google Ads, Airbnb ve Booking.com ağına bağlayarak yerli ve yabancı müşteri talebini katlıyor; performans bazlı komisyon modeliyle mülk sahiplerinin doluluk oranını ve cirosunu büyütüyorum.",
         i3_b: "Boş takvim", i3_a: "Çok kanallı rezervasyon & yüksek ciro",
+        set_h: "Anahtar Teslim Kurulum & Özel Otomasyon Sistemleri", set_sub: "İhtiyacın olan kurulumu seç, doğrudan WhatsApp'tan konuşalım", su_cta: "Kurulum Talep Et ↗",
+        su1_t: "Google Haritalar Kurulumu & Üst Sıra", su1_d: "İşletme profili açılışı, doğrulama, yerel SEO ve haritada üst sıra reklam kurulumu.",
+        su2_t: "Web Sitesi Kurulumu", su2_d: "Hızlı açılan, mobil uyumlu, telefon araması ve WhatsApp dönüşümü getiren işletme siteleri.",
+        su3_t: "Google Ads Reklam Kurulumu", su3_d: "Doğrudan alıcıya ulaşan arama reklamları, anahtar kelime stratejisi ve günlük arama takibi.",
+        su4_t: "Instagram (Meta) Reklam Kurulumu", su4_d: "Hedefli Meta reklam yönetimi, yapay zeka tanıtım videoları ve yüksek hacimli DM akışı.",
+        su5_t: "WhatsApp & Instagram AI Bot Kurulumu", su5_d: "7/24 otomatik müşteri yanıtlama, anında randevu alma ve müşteri talep kaydı.",
+        su6_t: "WhatsApp Not Alma & Özel AI Otomasyonları", su6_d: "Söylediklerini WhatsApp'tan otomatik not alan, iş/randevu takibi yapan kişiye ve işletmeye özel AI botları.",
         s2_eye: "02 · Yayındaki İşletme Portfolyosu", s2_h2: "6 farklı sektörde yayında olan canlı işletme siteleri.", s2_p: "Hızlı açılış, Google Ads & Haritalar telefon aramaları ve Meta reklam dönüşümleri için kurulan canlı siteler.",
         f_all: "Tümü (6)", f_brand: "Ajans & Marka", f_local: "Google Ads & Yerel", f_hosp: "Meta & Spa",
         pt_agency: "Dijital Ajans", pt_brand: "Marka & Web", pt_247: "Acil Arama", open_site: "Siteye Git ↗",
