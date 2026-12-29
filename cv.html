@@ -67,9 +67,23 @@
     }
 
     header.cv-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
       padding-bottom: 9px;
       margin-bottom: 11px;
       border-bottom: 1.5px solid #0f172a;
+    }
+    .cv-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center center;
+      border: 2px solid #1e3a8a;
+      flex-shrink: 0;
+      cursor: zoom-in;
     }
     h1 {
       font-family: 'Newsreader', Georgia, serif;
@@ -259,11 +273,14 @@
   <div class="page-shell">
     <main class="page">
       <header class="cv-head">
-        <h1>Emre Güneş</h1>
-        <div class="subtitle" data-i18n="sub">Software Developer &amp; Digital Advertising Agency Founder</div>
-        <div class="contact">
-          Alanya, Türkiye<span class="sep">·</span>+90 534 350 36 30<span class="sep">·</span><a href="mailto:emrekaaa24@gmail.com">emrekaaa24@gmail.com</a><span class="sep">·</span><a href="https://emregunessoftware.github.io">emregunessoftware.github.io</a><span class="sep">·</span><a href="https://github.com/emregunessoftware">GitHub</a><span class="sep">·</span><a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/">LinkedIn</a>
+        <div>
+          <h1>Emre Güneş</h1>
+          <div class="subtitle" data-i18n="sub">Software Developer &amp; Digital Advertising Agency Founder</div>
+          <div class="contact">
+            Alanya, Türkiye<span class="sep">·</span>+90 534 350 36 30<span class="sep">·</span><a href="mailto:emrekaaa24@gmail.com">emrekaaa24@gmail.com</a><span class="sep">·</span><a href="https://emregunessoftware.github.io">emregunessoftware.github.io</a><span class="sep">·</span><a href="https://github.com/emregunessoftware">GitHub</a><span class="sep">·</span><a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/">LinkedIn</a>
+          </div>
         </div>
+        <img src="images/emre-profile.jpg?v=3" alt="Emre Güneş" class="cv-avatar" onclick="openCvPhoto()" />
       </header>
 
       <section>
@@ -292,8 +309,8 @@
             </div>
 
             <div class="pillar">
-              <div class="pillar-title" data-i18n="p2_t">2. Instagram (Meta) Advertising &amp; Automated AI Chat — Quiet Pages → High-Volume Daily Sales</div>
-              <div class="pillar-desc" data-i18n="p2_d">Transform low-reach business Instagram accounts into high-volume acquisition channels using Meta ads and AI promotional videos—bringing dozens of daily inquiries converted instantly into bookings via automated DM &amp; WhatsApp chat.</div>
+              <div class="pillar-title" data-i18n="p2_t">2. Instagram (Meta) Ads, AI Videos &amp; 24/7 DM Bot — 2–3 Messages → 20–30+ Daily Customers (5x–10x Revenue)</div>
+              <div class="pillar-desc" data-i18n="p2_d">Scale quiet business Instagram accounts from 2–3 daily messages to 20–30+ daily customers and 5x–10x revenue using high-reach Meta campaigns, custom AI promotional videos, and instant 24/7 automated DM &amp; WhatsApp chat assistants that close bookings in seconds.</div>
             </div>
 
             <div class="pillar">
@@ -307,7 +324,7 @@
       <section>
         <h2 data-i18n="h_proj">Software, Mobile &amp; Collaborative Projects</h2>
         <ul>
-          <li data-i18n-html="pr1"><strong>Mobile Apps &amp; Game Development (Team Collaborations — Flutter/Dart):</strong> Contributed to collaborative mobile product &amp; game builds including <em>PortföyCep</em> (portfolio tracker app), <em>TinyArcade</em> (mobile arcade game), and <em>English Study Guide (A1–B1)</em> across UI, testing, and launch workflows.</li>
+          <li data-i18n-html="pr1"><strong>Google Play Mobile Games &amp; Flutter Apps (Team Collaborations):</strong> Contributed to live Google Play mobile games (<em>Tiny Arcade — 3MB 13 Games</em>, <em>Blue's River: Swim &amp; Grow</em>) and Flutter/Dart apps (<em>PortföyCep</em>, <em>English Study Guide A1–B1</em>) across UI, testing, and store launch workflows.</li>
           <li data-i18n-html="pr2"><strong>AI &amp; Systems Software Prototypes (Python &amp; JavaScript):</strong> Collaborated on technical prototypes including <em>Radyolog-AI</em> (Python AI imaging assistant), <em>Emergency Mesh Server</em> (JavaScript resilient messaging server), and custom ad analytics dashboards.</li>
           <li data-i18n-html="pr3"><strong>Multi-Industry Commercial Web Network:</strong> Co-developed and launched 10+ live business websites across wellness, dental clinics, HVAC, cleaning, roadside assistance, and real estate verticals.</li>
         </ul>
@@ -388,12 +405,12 @@
         exp1_sub: "Independent Digital Advertising Agency & Software Studio",
         p1_t: "1. Business Websites + Google Ads & Google Maps — 2–3 Calls → 20–30 Daily Calls (5x–10x Revenue)",
         p1_d: "Take local service shops from a handful of random inquiries to 20–30 direct inbound buyer calls per day through fast websites, Google Ads, and top-ranking Google Maps campaigns—scaling shop revenue up to 5x–10x.",
-        p2_t: "2. Instagram (Meta) Advertising & Automated AI Chat — Quiet Pages → High-Volume Daily Sales",
-        p2_d: "Transform low-reach business Instagram accounts into high-volume acquisition channels using Meta ads and AI promotional videos—bringing dozens of daily inquiries converted instantly into bookings via automated DM & WhatsApp chat.",
+        p2_t: "2. Instagram (Meta) Ads, AI Videos & 24/7 DM Bot — 2–3 Messages → 20–30+ Daily Customers (5x–10x Revenue)",
+        p2_d: "Scale quiet business Instagram accounts from 2–3 daily messages to 20–30+ daily customers and 5x–10x revenue using high-reach Meta campaigns, custom AI promotional videos, and instant 24/7 automated DM & WhatsApp chat assistants that close bookings in seconds.",
         p3_t: "3. Real Estate & Rental Systems (Airbnb, Booking.com & Google Ads) — Empty Calendars → Scaled Revenue",
         p3_d: "Connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic & international guest demand and dramatically growing seasonal occupancy and owner revenue.",
         h_proj: "Software, Mobile & Collaborative Projects",
-        pr1: "<strong>Mobile Apps &amp; Game Development (Team Collaborations — Flutter/Dart):</strong> Contributed to collaborative mobile product &amp; game builds including <em>PortföyCep</em> (portfolio tracker app), <em>TinyArcade</em> (mobile arcade game), and <em>English Study Guide (A1–B1)</em> across UI, testing, and launch workflows.",
+        pr1: "<strong>Google Play Mobile Games &amp; Flutter Apps (Team Collaborations):</strong> Contributed to live Google Play mobile games (<em>Tiny Arcade — 3MB 13 Games</em>, <em>Blue's River: Swim &amp; Grow</em>) and Flutter/Dart apps (<em>PortföyCep</em>, <em>English Study Guide A1–B1</em>) across UI, testing, and store launch workflows.",
         pr2: "<strong>AI &amp; Systems Software Prototypes (Python &amp; JavaScript):</strong> Collaborated on technical prototypes including <em>Radyolog-AI</em> (Python AI imaging assistant), <em>Emergency Mesh Server</em> (JavaScript resilient messaging server), and custom ad analytics dashboards.",
         pr3: "<strong>Multi-Industry Commercial Web Network:</strong> Co-developed and launched 10+ live business websites across wellness, dental clinics, HVAC, cleaning, roadside assistance, and real estate verticals.",
         h_edu: "Education & International Community",
@@ -420,12 +437,12 @@
         exp1_sub: "Bağımsız Dijital Reklam Ajansı & Yazılım Stüdyosu",
         p1_t: "1. Web Sitesi + Google Ads & Google Haritalar — Günde 2–3 Aramadan 20–30 Müşteriye (5–10x Ciro)",
         p1_d: "Eskiden günde 2–3 tesadüfi arama alan işletmeleri hızlı web siteleri, Google Ads ve Google Haritalar üst sıra reklamlarıyla günde 20–30 doğrudan müşteri aramasına taşıyor; dükkan cirosunu 5–10 katına kadar büyütüyorum.",
-        p2_t: "2. Instagram (Meta) Reklamları & Otomatik Sohbet — Durgun Hesaptan Yüksek Hacimli Satışa",
-        p2_d: "Sadece takipçilerine sıkışan işletmeleri hedefli Meta reklamları ve yapay zeka videolarıyla her gün onlarca yeni müşterinin yazdığı, otomatik DM & WhatsApp sohbetiyle anında randevuya dönen satış kanallarına çeviriyorum.",
+        p2_t: "2. Instagram (Meta) Reklamları, AI Video & 7/24 DM Botu — Günde 2–3 Mesajdan 20–30+ Müşteriye (5–10x Ciro)",
+        p2_d: "Günde 2–3 mesajda kalan durgun işletme hesaplarını hedefli Meta reklamları, özel yapay zeka tanıtım videoları ve saniyeler içinde cevap verip randevu kapatan 7/24 otomatik DM & WhatsApp sohbet asistanlarıyla günde 20–30+ yeni müşteriye ve 5–10 kat ciroya taşıyorum.",
         p3_t: "3. Emlak & Kiralama Sistemleri (Airbnb, Booking.com & Google Ads) — Boş Takvimden Yüksek Ciroya",
         p3_d: "Tek kanala bağlı veya boş kalan mülkleri özel web sitesi, Google Ads, Airbnb ve Booking.com ağına bağlayarak yerli ve yabancı müşteri akışını katlıyor; mülk sahiplerinin doluluk ve sezonluk cirosunu ciddi oranda artırıyorum.",
         h_proj: "Yazılım, Mobil & Ortak Ekip Projeleri",
-        pr1: "<strong>Mobil Uygulama &amp; Oyun Projeleri (Ortak Ekip — Flutter/Dart):</strong> <em>PortföyCep</em> (mobil portföy takip uygulaması), <em>TinyArcade</em> (mobil oyun projesi) ve <em>İngilizce Çalışma Rehberi (A1–B1)</em> projelerinin arayüz, test ve yayın süreçlerinde ekip katkısı.",
+        pr1: "<strong>Google Play Mobil Oyunlar &amp; Flutter Uygulamaları (Ortak Ekip):</strong> Google Play'de yayında olan <em>Tiny Arcade (3MB 13 Oyun)</em> ve <em>Blue's River: Swim &amp; Grow</em> mobil oyunları ile <em>PortföyCep</em> ve <em>İngilizce Çalışma Rehberi (A1–B1)</em> uygulamalarının arayüz, test ve yayın süreçlerinde ekip katkısı.",
         pr2: "<strong>Yapay Zeka &amp; Sistem Yazılımı Prototipleri (Python &amp; JavaScript):</strong> <em>Radyolog-AI</em> (Python yapay zeka görüntü analiz prototipi), <em>Emergency Mesh Server</em> (JavaScript kesintisiz iletişim sunucusu) ve özel reklam analiz panelleri.",
         pr3: "<strong>Çoklu Sektör Ticari Web Ağı:</strong> Spa, diş kliniği, iklimlendirme, ev temizliği, yol yardım ve emlak sektörleri için ortak geliştirilen ve yayına alınan 10+ canlı işletme web sitesi.",
         h_edu: "Eğitim & Uluslararası Topluluk",
@@ -458,6 +475,17 @@
       });
     }
     if (new URLSearchParams(window.location.search).get('lang') === 'tr') setLang('tr');
+    function openCvPhoto() {
+      let ov = document.getElementById('cvPhotoModal');
+      if (!ov) {
+        ov = document.createElement('div');
+        ov.id = 'cvPhotoModal';
+        ov.style.cssText = 'position:fixed;inset:0;z-index:200;background:rgba(5,11,18,.84);backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:center;cursor:pointer;';
+        ov.innerHTML = '<img src="images/emre-profile.jpg?v=3" alt="Emre Güneş" style="width:min(320px,78vw);height:min(320px,78vw);border-radius:50%;object-fit:cover;border:4px solid #a4f4d4;box-shadow:0 24px 60px rgba(0,0,0,.6);" />';
+        ov.onclick = () => ov.remove();
+        document.body.appendChild(ov);
+      }
+    }
   </script>
 </body>
 </html>
