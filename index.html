@@ -381,37 +381,39 @@
     [data-theme="dark"] .journey-labels i { color: var(--mint); }
 
     .channel-network {
-      position: relative; height: 290px; max-width: 460px; width: 100%; margin: 0 auto;
+      position: relative; width: 100%; max-width: 520px; min-height: 280px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr auto 1fr; grid-template-rows: auto auto auto;
+      align-items: center; justify-items: center; gap: 18px 16px; padding: 12px 4px;
     }
     .network-ring {
-      position: absolute; left: 50%; top: 50%; width: 210px; height: 210px;
-      margin-left: -105px; margin-top: -105px; border-radius: 50%;
+      position: absolute; left: 50%; top: 50%; width: 204px; height: 204px;
+      margin-left: -102px; margin-top: -102px; border-radius: 50%; z-index: 0; pointer-events: none;
       border: 1.5px dashed rgba(37, 99, 235, 0.35);
       animation: spinSlow 36s linear infinite;
     }
     @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     .network-center {
-      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-      width: 104px; height: 104px; border-radius: 50%; z-index: 2;
+      grid-column: 2; grid-row: 2; position: relative; z-index: 2;
+      width: 112px; height: 112px; border-radius: 50%; flex-shrink: 0;
       background: linear-gradient(135deg, #090d16, #1e3a8a);
       border: 2px solid #38bdf8; color: #fff;
       display: flex; flex-direction: column; align-items: center; justify-content: center;
-      box-shadow: 0 14px 32px rgba(37, 99, 235, 0.28); text-align: center;
+      box-shadow: 0 14px 32px rgba(37, 99, 235, 0.28); text-align: center; padding: 8px;
     }
-    .network-center strong { font-size: 12px; color: #7dd3fc; letter-spacing: .3px; }
-    .network-center span { font-size: 10px; color: #e2e8f0; margin-top: 2px; }
+    .network-center strong { font-size: 12px; color: #7dd3fc; letter-spacing: .3px; line-height: 1.2; }
+    .network-center span { font-size: 10px; color: #e2e8f0; margin-top: 3px; line-height: 1.2; }
     .channel-node {
-      position: absolute; z-index: 3; display: inline-flex; align-items: center; gap: 6px;
+      position: relative; z-index: 3; display: inline-flex; align-items: center; gap: 6px;
       background: var(--card); border: 1px solid var(--line); border-radius: 99px;
-      padding: 8px 14px; font-size: 12px; font-weight: 700; color: var(--ink);
-      box-shadow: 0 8px 20px rgba(9, 13, 22, 0.09); white-space: nowrap;
+      padding: 8px 13px; font-size: 12px; font-weight: 700; color: var(--ink);
+      box-shadow: 0 8px 20px rgba(9, 13, 22, 0.09); white-space: nowrap; max-width: 100%;
     }
     .channel-node svg { width: 14px; height: 14px; stroke: var(--accent); fill: none; stroke-width: 2.2; flex-shrink: 0; }
     [data-theme="dark"] .channel-node svg { stroke: #38bdf8; }
-    .node-google { top: 4px; left: 50%; transform: translateX(-50%); }
-    .node-instagram { top: 50%; right: 0; transform: translateY(-50%); }
-    .node-maps { bottom: 4px; left: 50%; transform: translateX(-50%); }
-    .node-whatsapp { top: 50%; left: 0; transform: translateY(-50%); }
+    .node-google { grid-column: 2; grid-row: 1; }
+    .node-instagram { grid-column: 3; grid-row: 2; justify-self: start; }
+    .node-maps { grid-column: 2; grid-row: 3; }
+    .node-whatsapp { grid-column: 1; grid-row: 2; justify-self: end; }
 
     /* Growth System Cards */
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
