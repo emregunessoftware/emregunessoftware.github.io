@@ -1373,7 +1373,7 @@
       curLang = l;
       document.documentElement.lang = l;
       document.title = dict[l].title;
-      document.getElementById('langBtn').textContent = l === 'en' ? '🌐 Türkçeye Çevir' : '🌐 İngilizceye Çevir';
+      document.getElementById('langBtn').textContent = l === 'en' ? '🌐 Türkçeye Çevir' : '🌐 Translate to English';
       const d = dict[l];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const k = el.getAttribute('data-i18n');
