@@ -318,6 +318,111 @@
     .real-app-source { position: absolute; display: block; width: 150%; height: 149.016%; max-width: none; left: -25%; top: -40.317%; pointer-events: none; }
     .real-app-crop::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 13px; background: #fff; pointer-events: none; }
 
+    /* Real Tiny Arcade + Lady Luks Spa Instagram Phone Screens */
+    .device-app .phone-status { background: #0c0a22; color: #f8fafc; }
+    .device-app .phone-content { background: #0c0a22; }
+    .device-app .home-indicator { background: #fbbf24; }
+    .real-tinyarcade-screen { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; pointer-events: none; }
+
+    .ig-app { height: 100%; background: #ffffff; color: #0f172a; font-family: 'Inter', -apple-system, sans-serif; display: flex; flex-direction: column; overflow: hidden; }
+    .ig-top { display: flex; align-items: center; justify-content: space-between; padding: 6px 11px 5px; border-bottom: 1px solid #f1f5f9; font-size: 10px; font-weight: 800; color: #0f172a; }
+    .ig-top .ig-handle { display: inline-flex; align-items: center; gap: 4px; }
+    .ig-top .ig-badge { display: inline-flex; align-items: center; justify-content: center; width: 11px; height: 11px; border-radius: 50%; background: #0ea5e9; color: #fff; font-size: 7px; }
+    .ig-prof { display: flex; align-items: center; gap: 10px; padding: 9px 11px 6px; }
+    .ig-ava-ring { width: 46px; height: 46px; border-radius: 50%; padding: 2px; background: linear-gradient(135deg, #f59e0b, #ec4899, #8b5cf6); flex-shrink: 0; }
+    .ig-ava-ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 2px solid #fff; display: block; }
+    .ig-stats { display: flex; flex: 1; justify-content: space-around; text-align: center; }
+    .ig-stats b { display: block; font-size: 10.5px; color: #0f172a; line-height: 1.1; }
+    .ig-stats span { font-size: 7.5px; color: #64748b; }
+    .ig-bio { padding: 0 11px 7px; font-size: 8px; line-height: 1.38; color: #334155; }
+    .ig-bio strong { display: block; font-size: 8.8px; color: #0f172a; }
+    .ig-bio .ig-link { color: #1d4ed8; font-weight: 600; }
+    .ig-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; padding: 0 11px 7px; }
+    .ig-btns span { text-align: center; font-size: 8px; font-weight: 700; padding: 4px 0; border-radius: 6px; }
+    .ig-btns .ig-b1 { background: #0ea5e9; color: #fff; }
+    .ig-btns .ig-b2 { background: #f1f5f9; color: #0f172a; }
+    .ig-hl { display: flex; gap: 7px; padding: 0 11px 7px; }
+    .ig-hl-item { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 6.8px; color: #475569; }
+    .ig-hl-item i { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid #cbd5e1; background: #1e293b; color: #fbbf24; font-style: normal; font-size: 10px; display: flex; align-items: center; justify-content: center; }
+    .ig-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; flex: 1; background: #f8fafc; overflow: hidden; }
+    .ig-grid img { width: 100%; height: 100%; min-height: 66px; object-fit: cover; display: block; }
+    .ig-ad-bar { padding: 5px 9px; background: #0b1826; color: #a4f4d4; font-size: 7.5px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+
+    /* Forum-Backed Interactive Growth Lab (ROI Calculator + Live AI Chat Demo) */
+    .lab-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 24px; align-items: stretch; }
+    .lab-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+      padding: 28px 26px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .lab-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0 18px; }
+    .lab-tabs button {
+      border: 1px solid var(--line); background: var(--soft); color: var(--body);
+      font-size: 12.5px; font-weight: 700; padding: 8px 13px; border-radius: 10px; cursor: pointer; transition: .2s;
+    }
+    .lab-tabs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    [data-theme="dark"] .lab-tabs button.active { background: var(--mint); color: #0b1826; border-color: var(--mint); }
+    .slider-row { margin-bottom: 18px; }
+    .slider-head { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+    .slider-head strong { color: var(--accent); font-size: 15px; }
+    [data-theme="dark"] .slider-head strong { color: var(--mint); }
+    .lab-range { width: 100%; accent-color: var(--accent); cursor: pointer; height: 6px; }
+    .roi-results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
+    .roi-box {
+      background: var(--soft); border: 1px solid var(--line); border-radius: 14px; padding: 14px 12px; text-align: center;
+    }
+    .roi-box.hi { background: var(--impact-bg); border-color: var(--impact-border); }
+    .roi-box .v { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; font-weight: 800; color: var(--ink); line-height: 1.15; }
+    .roi-box.hi .v { color: var(--impact-text); }
+    .roi-box .k { font-size: 11px; color: var(--muted); margin-top: 4px; font-weight: 600; }
+
+    /* Live Interactive AI DM / WhatsApp Bot Simulator */
+    .bot-window {
+      background: #0b1826; border: 1px solid #1e3547; border-radius: 18px; overflow: hidden;
+      display: flex; flex-direction: column; flex: 1; min-height: 290px;
+    }
+    .bot-top {
+      background: #102536; padding: 12px 15px; display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .bot-id { display: flex; align-items: center; gap: 9px; color: #f1f5f9; }
+    .bot-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(164, 244, 212, 0.2); }
+    .bot-id strong { font-size: 13px; display: block; line-height: 1.15; }
+    .bot-id span { font-size: 10.5px; color: #8fb0c2; }
+    .bot-speed { font-size: 10.5px; font-weight: 700; color: var(--mint); background: rgba(164, 244, 212, 0.12); padding: 4px 9px; border-radius: 99px; }
+    .bot-feed { padding: 14px; display: flex; flex-direction: column; gap: 9px; flex: 1; overflow-y: auto; max-height: 220px; }
+    .msg { max-width: 86%; padding: 9px 12px; border-radius: 13px; font-size: 12.5px; line-height: 1.48; animation: msgPop .22s ease; }
+    @keyframes msgPop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .msg.user { align-self: flex-end; background: #256e63; color: #fff; border-bottom-right-radius: 4px; }
+    .msg.ai { align-self: flex-start; background: #162b3d; color: #e2ecf5; border: 1px solid rgba(164, 244, 212, 0.18); border-bottom-left-radius: 4px; }
+    .bot-prompts { padding: 11px 12px; background: #0e2030; border-top: 1px solid rgba(255, 255, 255, 0.08); display: flex; flex-wrap: wrap; gap: 6px; }
+    .bot-prompts button {
+      border: 1px solid rgba(164, 244, 212, 0.3); background: rgba(164, 244, 212, 0.08); color: #dff9ee;
+      font-size: 11.5px; font-weight: 600; padding: 6px 11px; border-radius: 99px; cursor: pointer; transition: .18s;
+    }
+    .bot-prompts button:hover { background: var(--mint); color: #0b1826; }
+
+    /* Floating Quick-Contact Dock */
+    .quick-dock {
+      position: fixed; right: 18px; bottom: 18px; z-index: 90;
+      display: flex; gap: 8px; padding: 6px; border-radius: 99px;
+      background: rgba(11, 24, 38, 0.88); backdrop-filter: blur(12px);
+      border: 1px solid rgba(164, 244, 212, 0.28);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
+    }
+    .quick-dock a {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 99px; font-size: 12.5px; font-weight: 700; transition: .2s;
+    }
+    .qd-wa { background: #22c55e; color: #052e16; }
+    .qd-wa:hover { background: #4ade80; transform: translateY(-1px); }
+    .qd-call { background: rgba(255, 255, 255, 0.1); color: #f8fafc; }
+    .qd-call:hover { background: var(--mint); color: #0b1826; }
+
+    /* Subtle Scroll Reveal */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
     .ecosystem-stamp {
       position: absolute; left: 50%; bottom: 2px; transform: translateX(-50%);
       white-space: nowrap; color: #799b9f; font-size: 8px; font-weight: 700; letter-spacing: 2px;
@@ -500,7 +605,7 @@
     .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 
     @media (max-width: 1020px) {
-      .hero-grid, .grid-3, .grid-2, .reach-panel { grid-template-columns: 1fr; }
+      .hero-grid, .grid-3, .grid-2, .reach-panel, .lab-grid { grid-template-columns: 1fr; }
       .menu, .desktop-only { display: none; }
       .burger { display: flex; }
       .device-stage { height: 525px; }
@@ -515,6 +620,8 @@
       .hero h1 { font-size: 32px; letter-spacing: -1.2px; }
       .hero-actions .btn { width: 100%; }
       .reach-panel { padding: 24px 18px; }
+      .roi-results { grid-template-columns: 1fr; }
+      .quick-dock { right: 12px; bottom: 12px; }
       .cta-band { padding: 36px 20px; }
     }
   </style>
@@ -604,7 +711,44 @@
             <div class="phone-hardware">
               <div class="phone-status"><span>9:41</span><i class="dynamic-island"></i><span class="status-signals">▮▮▮ ▰</span></div>
               <div class="phone-content">
-                <img class="real-instagram-screen" src="images/hero-instagram-screen.webp" alt="Instagram & Meta Ads" draggable="false" />
+                <div class="ig-app">
+                  <div class="ig-top">
+                    <span class="ig-handle">laddyluksspa <span class="ig-badge">✓</span></span>
+                    <span style="font-size:11px;color:#475569;">☰</span>
+                  </div>
+                  <div class="ig-prof">
+                    <div class="ig-ava-ring"><img src="images/ladyluks-spa-3.jpg" alt="Lady Luks Spa" draggable="false" /></div>
+                    <div class="ig-stats">
+                      <div><b>148</b><span>Gönderi</span></div>
+                      <div><b>12,4K</b><span>Takipçi</span></div>
+                      <div><b>30+</b><span>Günlük DM</span></div>
+                    </div>
+                  </div>
+                  <div class="ig-bio">
+                    <strong>Lady Luks Spa · Aydın</strong>
+                    Masaj &amp; Spa Deneyimi · Meta Ads &amp; 7/24 AI DM<br />
+                    <span class="ig-link">ladyluks.com.tr</span>
+                  </div>
+                  <div class="ig-btns">
+                    <span class="ig-b1">Randevu Al</span>
+                    <span class="ig-b2">Mesaj (AI)</span>
+                  </div>
+                  <div class="ig-hl">
+                    <div class="ig-hl-item"><i>✦</i><span>VIP</span></div>
+                    <div class="ig-hl-item"><i>◈</i><span>Spa</span></div>
+                    <div class="ig-hl-item"><i>★</i><span>Yorumlar</span></div>
+                    <div class="ig-hl-item"><i>📍</i><span>Konum</span></div>
+                  </div>
+                  <div class="ig-grid">
+                    <img src="images/projects/ladyluks-desktop.webp" alt="Lady Luks Spa" draggable="false" />
+                    <img src="images/ladyluks-spa-1.jpg" alt="Spa Suite" draggable="false" />
+                    <img src="images/ladyluks-spa-2.jpg" alt="Relaxation Room" draggable="false" />
+                    <img src="images/ladyluks-spa-3.jpg" alt="Lounge" draggable="false" />
+                    <img src="images/ladyluks-spa-2.jpg" alt="Wellness" draggable="false" />
+                    <img src="images/ladyluks-spa-1.jpg" alt="Care" draggable="false" />
+                  </div>
+                  <div class="ig-ad-bar"><span>Meta Reklam Aktif</span><span>20–30+ DM/gün</span></div>
+                </div>
               </div>
               <div class="home-indicator"></div>
             </div>
@@ -636,9 +780,7 @@
             <div class="phone-hardware">
               <div class="phone-status"><span>9:41</span><i class="dynamic-island"></i><span class="status-signals">▮▮▮ ▰</span></div>
               <div class="phone-content">
-                <div class="real-app-crop">
-                  <img class="real-app-source" src="images/hero-app-trendyol-screen.webp" alt="Mobile Apps & Google Play Games" draggable="false" />
-                </div>
+                <img class="real-tinyarcade-screen" src="images/hero-mobile-tinyarcade.jpg" alt="Tiny Arcade — 13 Games on Google Play" draggable="false" />
               </div>
               <div class="home-indicator"></div>
             </div>
@@ -738,8 +880,83 @@
     </div>
   </section>
 
+  <!-- 01.5 Interactive Growth Lab (ROI Simulator + Live AI Assistant Demo) -->
+  <section id="lab" class="sec soft-bg reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="lab_eye">Interactive Demo · Try It Live</div>
+        <h2 data-i18n="lab_h2">Calculate your growth &amp; test the 24/7 AI assistant live.</h2>
+        <p data-i18n="lab_p">Don't just read claims—simulate your daily customer potential and click a sample message to see how my AI DM/WhatsApp assistant closes leads in seconds.</p>
+      </div>
+      <div class="lab-grid">
+        <!-- Interactive ROI Calculator -->
+        <div class="lab-card">
+          <div>
+            <h3 style="font-size:20px;margin-bottom:4px;" data-i18n="calc_t">Customer &amp; Revenue Simulator</h3>
+            <p style="font-size:13.5px;color:var(--muted);" data-i18n="calc_sub">Select your channel and current daily inquiries to see the target scale.</p>
+            <div class="lab-tabs" id="calcTabs">
+              <button type="button" class="active" onclick="setCalcChannel('google', this)" data-i18n="ct_g">Google Ads &amp; Maps</button>
+              <button type="button" onclick="setCalcChannel('insta', this)" data-i18n="ct_i">Instagram + AI Bot</button>
+              <button type="button" onclick="setCalcChannel('rental', this)" data-i18n="ct_r">Airbnb &amp; Booking</button>
+            </div>
+            <div class="slider-row">
+              <div class="slider-head">
+                <span data-i18n="sl_lbl">Current daily customer inquiries:</span>
+                <strong id="curInqVal">3 / day</strong>
+              </div>
+              <input id="inqSlider" class="lab-range" type="range" min="1" max="8" value="3" oninput="updateCalc()" />
+            </div>
+            <div class="roi-results">
+              <div class="roi-box hi">
+                <div class="v" id="resDaily">21–30</div>
+                <div class="k" data-i18n="rk1">Target Daily Leads</div>
+              </div>
+              <div class="roi-box">
+                <div class="v" id="resMonthly">650+</div>
+                <div class="k" data-i18n="rk2">Monthly Customers</div>
+              </div>
+              <div class="roi-box hi">
+                <div class="v" id="resMult">7x–10x</div>
+                <div class="k" data-i18n="rk3">Revenue Potential</div>
+              </div>
+            </div>
+          </div>
+          <a id="calcWaBtn" href="https://wa.me/905343503630" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;" data-i18n="calc_cta">Get This Growth Plan on WhatsApp ↗</a>
+        </div>
+
+        <!-- Live Interactive AI DM/WhatsApp Bot Demo -->
+        <div class="lab-card" style="padding:20px;">
+          <div style="margin-bottom:12px;">
+            <h3 style="font-size:19px;margin-bottom:3px;" data-i18n="bot_t">Live 24/7 AI DM &amp; WhatsApp Assistant</h3>
+            <p style="font-size:13px;color:var(--muted);" data-i18n="bot_sub">Click a customer question below to test instant automated booking.</p>
+          </div>
+          <div class="bot-window">
+            <div class="bot-top">
+              <div class="bot-id">
+                <span class="bot-dot"></span>
+                <div>
+                  <strong data-i18n="bot_name">Emre AI Sales Assistant</strong>
+                  <span data-i18n="bot_status">Instagram DM &amp; WhatsApp · Online 24/7</span>
+                </div>
+              </div>
+              <span class="bot-speed">⚡ 0.8s</span>
+            </div>
+            <div class="bot-feed" id="botFeed">
+              <div class="msg ai" data-i18n="bot_welcome">Hi! Welcome 👋 Ask about prices, available hours, or location—I reply instantly and book your slot.</div>
+            </div>
+            <div class="bot-prompts">
+              <button type="button" onclick="sendBotDemo('price')" data-i18n="bp1">What are your prices?</button>
+              <button type="button" onclick="sendBotDemo('book')" data-i18n="bp2">Any slot tomorrow at 18:00?</button>
+              <button type="button" onclick="sendBotDemo('loc')" data-i18n="bp3">Where are you located?</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 02 Live Commercial Websites with Browser Chrome & Real Screenshots -->
-  <section id="websites" class="sec soft-bg">
+  <section id="websites" class="sec reveal">
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow" data-i18n="s2_eye">02 · Live Commercial Portfolio</div>
@@ -837,7 +1054,7 @@
   </section>
 
   <!-- 03 Google Play Games & Collaborative Software -->
-  <section id="games" class="sec">
+  <section id="games" class="sec soft-bg reveal">
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow" data-i18n="s3_eye">03 · Google Play Games &amp; Software Engineering</div>
@@ -892,7 +1109,7 @@
   </section>
 
   <!-- 04 About & Education -->
-  <section id="about" class="sec soft-bg">
+  <section id="about" class="sec reveal">
     <div class="wrap">
       <div class="sec-head">
         <div class="eyebrow" data-i18n="s4_eye">04 · About &amp; Education</div>
@@ -953,6 +1170,12 @@
       <span>Alanya, Türkiye · +90 534 350 36 30</span>
     </div>
   </footer>
+
+  <!-- Floating Quick-Contact Dock -->
+  <nav class="quick-dock" aria-label="Quick contact">
+    <a class="qd-wa" href="https://wa.me/905343503630" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="qd-call" href="tel:+905343503630" data-i18n="qd_call">📞 Call</a>
+  </nav>
 
   <!-- Instagram-Style In-Page Profile Photo Lightbox -->
   <div id="profileLightbox" class="ig-lightbox" role="dialog" aria-modal="true" aria-label="Emre Güneş profile photo" onclick="if(event.target===this) closeProfileModal()">
@@ -1131,6 +1354,15 @@
         i2_b: "2–3 DMs/day", i2_a: "20–30+ leads & bookings/day · 5x–10x",
         p3_t: "Real Estate & Rental Systems", p3_d: "I connect under-booked properties to custom rental websites, Google Ads, Airbnb, and Booking.com—multiplying domestic and international guest demand and scaling seasonal occupancy and owner revenue on a performance commission model.",
         i3_b: "Empty calendar", i3_a: "Multi-channel bookings & high revenue",
+        lab_eye: "Interactive Demo · Try It Live", lab_h2: "Calculate your growth & test the 24/7 AI assistant live.", lab_p: "Don't just read claims—simulate your daily customer potential and click a sample message to see how my AI DM/WhatsApp assistant closes leads in seconds.",
+        calc_t: "Customer & Revenue Simulator", calc_sub: "Select your channel and current daily inquiries to see the target scale.",
+        ct_g: "Google Ads & Maps", ct_i: "Instagram + AI Bot", ct_r: "Airbnb & Booking",
+        sl_lbl: "Current daily customer inquiries:", rk1: "Target Daily Leads", rk2: "Monthly Customers", rk3: "Revenue Potential",
+        calc_cta: "Get This Growth Plan on WhatsApp ↗",
+        bot_t: "Live 24/7 AI DM & WhatsApp Assistant", bot_sub: "Click a customer question below to test instant automated booking.",
+        bot_name: "Emre AI Sales Assistant", bot_status: "Instagram DM & WhatsApp · Online 24/7",
+        bot_welcome: "Hi! Welcome 👋 Ask about prices, available hours, or location—I reply instantly and book your slot.",
+        bp1: "What are your prices?", bp2: "Any slot tomorrow at 18:00?", bp3: "Where are you located?", qd_call: "📞 Call",
         s2_eye: "02 · Live Commercial Portfolio", s2_h2: "6 live business websites across distinct industries.", s2_p: "Real production deployments engineered for speed, Google Ads & Maps phone calls, and Meta ad conversions.",
         f_all: "All (6)", f_brand: "Agency & Brand", f_local: "Google Ads & Local", f_hosp: "Meta & Wellness",
         pt_agency: "Digital Agency", pt_brand: "Brand & Web", pt_247: "Urgent Search", open_site: "Open ↗",
@@ -1175,6 +1407,15 @@
         i2_b: "Günde 2–3 mesaj", i2_a: "Günde 20–30+ müşteri & randevu · 5–10x ciro",
         p3_t: "Emlak & Kiralama Sistemleri", p3_d: "Boş kalan veya tek kanala bağlı mülkleri özel kiralama web sitesi, Google Ads, Airbnb ve Booking.com ağına bağlayarak yerli ve yabancı müşteri talebini katlıyor; performans bazlı komisyon modeliyle mülk sahiplerinin doluluk oranını ve cirosunu büyütüyorum.",
         i3_b: "Boş takvim", i3_a: "Çok kanallı rezervasyon & yüksek ciro",
+        lab_eye: "Canlı İnteraktif Demo · Hemen Dene", lab_h2: "Büyümeni hesapla & 7/24 AI asistanı canlı test et.", lab_p: "Sadece yazıları okuma — günlük müşteri potansiyelini kendin hesapla ve aşağıdaki örnek soruya basıp yapay zeka DM/WhatsApp asistanının saniyeler içinde nasıl randevu aldığını gör.",
+        calc_t: "Müşteri & Ciro Hesaplayıcı", calc_sub: "Kanalını ve şu anki günlük müşteri sayını seç, hedef büyümeyi gör.",
+        ct_g: "Google Ads & Haritalar", ct_i: "Instagram + AI Bot", ct_r: "Airbnb & Booking",
+        sl_lbl: "Şu anki günlük müşteri/mesaj sayın:", rk1: "Hedef Günlük Müşteri", rk2: "Aylık Yeni Talep", rk3: "Tahmini Ciro Artışı",
+        calc_cta: "Bu Büyüme Planını WhatsApp'tan İste ↗",
+        bot_t: "Canlı 7/24 AI DM & WhatsApp Asistanı", bot_sub: "Aşağıdan bir müşteri sorusuna tıkla, botun saniyesinde cevabını gör.",
+        bot_name: "Emre AI Satış Asistanı", bot_status: "Instagram DM & WhatsApp · 7/24 Aktif",
+        bot_welcome: "Merhaba! Hoş geldiniz 👋 Fiyat, randevu saati veya konum sorabilirsiniz — saniyeler içinde yanıtlayıp kaydınızı oluşturuyorum.",
+        bp1: "Fiyatlarınız nedir?", bp2: "Yarın 18:00 için yer var mı?", bp3: "Konumunuz neresi?", qd_call: "📞 Ara",
         s2_eye: "02 · Yayındaki İşletme Portfolyosu", s2_h2: "6 farklı sektörde yayında olan canlı işletme siteleri.", s2_p: "Hızlı açılış, Google Ads & Haritalar telefon aramaları ve Meta reklam dönüşümleri için kurulan canlı siteler.",
         f_all: "Tümü (6)", f_brand: "Ajans & Marka", f_local: "Google Ads & Yerel", f_hosp: "Meta & Spa",
         pt_agency: "Dijital Ajans", pt_brand: "Marka & Web", pt_247: "Acil Arama", open_site: "Siteye Git ↗",
@@ -1217,12 +1458,81 @@
       });
       ecoCaption.textContent = ecoDescriptions[curLang][ecoCurrent];
       updateThemeBtn();
+      updateCalc();
+      resetBotFeed();
     }
     function toggleLang() { applyLang(curLang === 'en' ? 'tr' : 'en'); }
+
+    // Interactive ROI Calculator Logic
+    let calcChannel = 'google';
+    function setCalcChannel(ch, btn) {
+      calcChannel = ch;
+      document.querySelectorAll('#calcTabs button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      updateCalc();
+    }
+    function updateCalc() {
+      const cur = parseInt(document.getElementById('inqSlider').value, 10) || 3;
+      const multMin = calcChannel === 'rental' ? 5 : 6;
+      const multMax = calcChannel === 'insta' ? 10 : 9;
+      const low = Math.max(18, cur * multMin);
+      const high = Math.max(28, cur * multMax);
+      const monthly = Math.round(((low + high) / 2) * 28);
+      document.getElementById('curInqVal').textContent = curLang === 'tr' ? `${cur} / gün` : `${cur} / day`;
+      document.getElementById('resDaily').textContent = `${low}–${high}+`;
+      document.getElementById('resMonthly').textContent = `${monthly}+`;
+      document.getElementById('resMult').textContent = `${multMin}x–${multMax}x`;
+      const chNames = {
+        en: { google: 'Google Ads & Maps', insta: 'Instagram Ads + AI Bot', rental: 'Airbnb & Booking Funnel' },
+        tr: { google: 'Google Ads & Haritalar', insta: 'Instagram Reklam + AI Bot', rental: 'Emlak / Airbnb & Booking' }
+      };
+      const waText = curLang === 'tr'
+        ? `Merhaba Emre, ${chNames.tr[calcChannel]} için büyüme planı konuşmak istiyorum (Mevcut: günde ${cur}, Hedef: ${low}-${high}+).`
+        : `Hi Emre, I'd like to discuss a ${chNames.en[calcChannel]} growth plan (Current: ${cur}/day, Target: ${low}-${high}+).`;
+      document.getElementById('calcWaBtn').href = `https://wa.me/905343503630?text=${encodeURIComponent(waText)}`;
+    }
+
+    // Live Interactive AI Assistant Simulator
+    const botScripts = {
+      en: {
+        price: ["What are your prices?", "Our packages start from $45 with same-day availability ✨ Would you like me to reserve a slot for today or tomorrow?"],
+        book: ["Any slot tomorrow at 18:00?", "Yes! 18:00 tomorrow is open ✅ Share your name & phone number and I'll lock in your booking immediately."],
+        loc: ["Where are you located?", "We're right in the city center with free parking 📍 Open daily 09:00–22:00. Want me to send the Google Maps pin?"]
+      },
+      tr: {
+        price: ["Fiyatlarınız nedir?", "Güncel paketlerimiz ve kampanyalarımız bugün için aktif ✨ İsterseniz hemen bugün veya yarın için size uygun saati ayırayım?"],
+        book: ["Yarın 18:00 için yer var mı?", "Evet! Yarın 18:00 müsait ✅ Adınızı ve telefonunuzu yazın, randevunuzu hemen onaylayıp konum bilgisini atayım."],
+        loc: ["Konumunuz neresi?", "Merkezde, kolay ulaşım ve otopark imkanıyla her gün 09:00–22:00 açığız 📍 Google Haritalar konumunu hemen göndereyim mi?"]
+      }
+    };
+    function resetBotFeed() {
+      const feed = document.getElementById('botFeed');
+      feed.innerHTML = `<div class="msg ai">${dict[curLang].bot_welcome}</div>`;
+    }
+    function sendBotDemo(key) {
+      const feed = document.getElementById('botFeed');
+      const [q, a] = botScripts[curLang][key];
+      const u = document.createElement('div'); u.className = 'msg user'; u.textContent = q;
+      feed.appendChild(u);
+      const t = document.createElement('div'); t.className = 'msg ai'; t.textContent = '...';
+      feed.appendChild(t);
+      feed.scrollTop = feed.scrollHeight;
+      setTimeout(() => {
+        t.textContent = a;
+        feed.scrollTop = feed.scrollHeight;
+      }, 550);
+    }
+
+    // Lightweight Scroll Reveal
+    const revObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
 
     applyTheme(curTheme);
     ecoSelect('instagram', false);
     ecoSchedule();
+    updateCalc();
     if (new URLSearchParams(window.location.search).get('lang') === 'tr') applyLang('tr');
   </script>
 </body>
