@@ -280,7 +280,9 @@ footer{padding-bottom:calc(98px + env(safe-area-inset-bottom,0px))}
 .page-back-bar{margin:0 0 18px}
 .avatar-zoom-trigger{cursor:zoom-in;transition:transform .2s,box-shadow .2s;border-radius:50%;object-fit:cover;display:block}
 .avatar-zoom-trigger:hover{transform:scale(1.06);box-shadow:0 8px 24px rgba(112,64,204,.25)}
-.header-avatar{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #e2d6f3;display:block}
+.header-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid #d9c8f2;box-shadow:0 3px 10px rgba(112,64,204,.16);display:block;flex-shrink:0}
+header,.nav{height:64px}
+@media(max-width:600px){.header-avatar{width:38px;height:38px}}
 .photo-lightbox{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(10,14,28,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .photo-lightbox.is-open{display:flex}
 .photo-lightbox-card{position:relative;max-width:460px;width:100%;background:#fff;border-radius:24px;padding:16px;text-align:center;box-shadow:0 24px 64px rgba(0,0,0,.35)}
