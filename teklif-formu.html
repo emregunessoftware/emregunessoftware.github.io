@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Proje Talebi & Teklif Formu | Emre Güneş Digital</title>
-<meta name="description" content="Web sitesi, mobil uygulama, özel yazılım, yapay zeka otomasyonu, Google ve Instagram reklam projeleriniz için adım adım ön görüşme talebi oluşturun.">
+<title>Hızlı Proje Talebi (3 Adım) | Emre Güneş Digital</title>
+<meta name="description" content="Web sitesi, Google & Instagram reklamları, Google Haritalar ve yapay zeka projeleriniz için 3 hızlı adımda ön görüşme talebi oluşturun.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://emregunesdigital.com.tr/teklif-formu.html">
+<link rel="icon" type="image/jpeg" href="images/emre-profile.jpg?v=3">
 <style>
-  :root{--navy:#123a5e;--navy2:#1c507d;--ink:#0f2033;--body:#3f4d63;--muted:#6b7a90;--accent:#2e6fa8;--accent-d:#245b8c;--line:#e6ebf2;--bg:#ffffff;--soft:#f5f8fb;--ok:#1f9d55;--radius:14px;--max:1160px}
+  :root{--navy:#123a5e;--navy2:#1c507d;--ink:#0f2033;--body:#3f4d63;--muted:#6b7a90;--accent:#7040cc;--accent-d:#5b2eb1;--line:#e6ebf2;--bg:#ffffff;--soft:#f5f8fb;--ok:#1f9d55;--radius:14px;--max:1160px}
   *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
   body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--body);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
   a{text-decoration:none;color:inherit}h1,h2,h3,h4{color:var(--ink);line-height:1.2;font-weight:800}
@@ -16,63 +17,58 @@
   .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:12px 22px;border-radius:10px;cursor:pointer;transition:.2s;border:1.5px solid transparent}
   .btn-primary{background:var(--accent);color:#fff}.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
   header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
   .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);font-size:18px;letter-spacing:-.3px}
-  .logo .mark{width:36px;height:36px;display:flex;align-items:center;justify-content:center}
   .menu{display:flex;gap:30px;list-style:none}.menu a{font-size:15px;font-weight:500;color:var(--body);transition:.2s}.menu a:hover{color:var(--accent)}
-  .nav-cta{display:flex;align-items:center;gap:14px}.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px}
-  .page-head{background:linear-gradient(180deg,#fff 0%,var(--soft) 100%);border-bottom:1px solid var(--line);padding:54px 0 40px;text-align:center}
-  .page-head .eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px}
-  .page-head h1{font-size:40px;letter-spacing:-1px;margin-bottom:12px}.page-head p{font-size:17px;max-width:560px;margin:0 auto}
-  .form-section{padding:56px 0 80px;background:var(--soft)}.form-wrap{max-width:660px;margin:0 auto}
-  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 32px;box-shadow:0 20px 50px rgba(11,34,57,.06)}
-  .progress{height:6px;background:#eef2f7;border-radius:99px;overflow:hidden;margin-bottom:26px}.progress>i{display:block;height:100%;width:20%;background:linear-gradient(90deg,var(--accent),var(--accent-d));transition:width .35s ease}
-  .step{display:none;animation:fade .35s ease}.step.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .nav-cta{display:flex;align-items:center;gap:10px}.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px}
+  .page-head{background:linear-gradient(180deg,#fff 0%,var(--soft) 100%);border-bottom:1px solid var(--line);padding:46px 0 34px;text-align:center}
+  .page-head .eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+  .page-head h1{font-size:38px;letter-spacing:-1px;margin-bottom:10px}.page-head p{font-size:16.5px;max-width:560px;margin:0 auto}
+  .form-section{padding:44px 0 96px;background:var(--soft)}.form-wrap{max-width:660px;margin:0 auto}
+  .card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 20px 50px rgba(11,34,57,.06)}
+  .progress{height:6px;background:#eef2f7;border-radius:99px;overflow:hidden;margin-bottom:24px}.progress>i{display:block;height:100%;width:33%;background:linear-gradient(90deg,var(--accent),var(--accent-d));transition:width .35s ease}
+  .step{display:none;animation:fade .3s ease}.step.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   .kicker{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
-  .step h2{font-size:23px;margin-bottom:4px;color:var(--ink)}.sub{color:var(--muted);font-size:14.5px;margin-bottom:20px}
-  .opts{display:grid;gap:12px}.opts.two{grid-template-columns:1fr 1fr}@media(max-width:480px){.opts.two{grid-template-columns:1fr}}
-  .opt{cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:14px 16px;display:flex;align-items:center;gap:12px;transition:.2s;user-select:none}
-  .opt .emoji{font-size:22px}.opt .t{font-weight:600;font-size:15px;color:var(--ink)}.opt .d{font-size:12.5px;color:var(--muted)}
-  .opt .check{margin-left:auto;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px}
+  .step h2{font-size:23px;margin-bottom:4px;color:var(--ink)}.sub{color:var(--muted);font-size:14.5px;margin-bottom:18px}
+  .opts{display:grid;gap:10px}.opts.two{grid-template-columns:1fr 1fr}@media(max-width:480px){.opts.two{grid-template-columns:1fr}}
+  .opt{cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:13px 15px;display:flex;align-items:center;gap:11px;transition:.2s;user-select:none}
+  .opt .emoji{font-size:20px}.opt .t{font-weight:600;font-size:14.5px;color:var(--ink)}.opt .d{font-size:12px;color:var(--muted)}
+  .opt .check{margin-left:auto;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;flex-shrink:0}
   .opt.sel .check{background:var(--accent);border-color:var(--accent)}
-  .field{margin-bottom:14px}.fl{display:block;font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:600}
-  input,textarea{width:100%;background:#fff;border:1.5px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;font-size:14px;outline:none;transition:.2s;font-family:inherit}
-  textarea{min-height:110px;resize:vertical}.nav-btns{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
-  .form-btn{border:none;cursor:pointer;border-radius:10px;padding:12px 24px;font-size:15px;font-weight:700;transition:.2s;font-family:inherit}
+  .field{margin-bottom:13px}.fl{display:block;font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:600}
+  input,textarea{width:100%;background:#fff;border:1.5px solid var(--line);border-radius:12px;color:var(--ink);padding:12px 14px;font-size:14px;outline:none;transition:.2s;font-family:inherit}
+  textarea{min-height:84px;resize:vertical}.nav-btns{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
+  .form-btn{border:none;cursor:pointer;border-radius:999px;padding:12px 24px;font-size:15px;font-weight:700;transition:.2s;font-family:inherit}
   .form-btn.back{background:#fff;color:var(--muted);border:1.5px solid var(--line)}.form-btn.next{background:var(--accent);color:#fff;flex:1;max-width:240px;margin-left:auto}
   .err{color:#d83a3a;font-size:12.5px;margin-top:10px;display:none}
-  .success{text-align:center;padding:14px 0;display:none}.success .big{width:74px;height:74px;border-radius:50%;background:rgba(31,157,85,.1);border:2px solid var(--ok);color:var(--ok);font-size:38px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
-  .quote-summary{color:var(--body);white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;font:inherit;font-size:14px;line-height:1.6;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:20px}
+  .success{text-align:center;padding:12px 0;display:none}.success .big{width:68px;height:68px;border-radius:50%;background:rgba(31,157,85,.1);border:2px solid var(--ok);color:var(--ok);font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .quote-summary{color:var(--body);white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;font:inherit;font-size:13.5px;line-height:1.6;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:18px}
   .quote-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-  .trust{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
-  footer{background:var(--navy);color:rgba(255,255,255,.72);padding:56px 0 26px}.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
-  footer h4{color:#fff;font-size:15px;margin-bottom:16px}footer ul{list-style:none}footer li{margin-bottom:10px;font-size:14px}
-  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px}
-  @media(max-width:640px){.menu{display:none}.burger{display:flex}.foot-grid{grid-template-columns:1fr}.page-head h1{font-size:30px}.card{padding:26px 20px}}
+  .trust{text-align:center;color:var(--muted);font-size:13px;margin-top:16px}
+  @media(max-width:640px){.menu{display:none}.burger{display:flex}.page-head h1{font-size:28px}.card{padding:24px 18px}}
 </style>
-<link rel="icon" type="image/jpeg" href="images/emre-profile.jpg?v=3">
-<link rel="stylesheet" href="theme.css?v=20270104">
-<link rel="stylesheet" href="content-pages.css">
-<link rel="stylesheet" href="experience.css">
+<link rel="stylesheet" href="theme.css?v=20270106">
+<link rel="stylesheet" href="content-pages.css?v=20270104">
+<link rel="stylesheet" href="experience.css?v=20270104">
+<link rel="stylesheet" href="dark-mode.css?v=20270105">
 <script src="lang-auto.js?v=20270107" defer></script>
 <script src="navigation.js" defer></script>
-<script src="teklif-formu.js?v=20270102" defer></script>
-<link rel="stylesheet" href="dark-mode.css?v=20270105">
+<script src="teklif-formu.js?v=20270108" defer></script>
 </head>
 <body>
 <header>
   <div class="wrap nav">
     <a href="/" class="logo"><img class="header-avatar" src="images/emre-profile.jpg?v=3" width="44" height="44" alt="Emre Güneş"><span class="brand-name">emre<span>GÜNEŞ DIGITAL</span></span></a>
     <nav aria-label="Ana menü"><ul class="menu" id="site-menu">
-      <li><a href="/#hizmetler" data-tr="Yazılım" data-en="Software">Yazılım</a></li>
-      <li><a href="/#reklam" data-tr="Reklam" data-en="Advertising">Reklam</a></li>
-      <li><a href="/#islerimiz" data-tr="Çalışmalar" data-en="Portfolio">Çalışmalar</a></li>
+      <li><a href="ozel-yazilim.html" data-tr="Yazılım" data-en="Software">Yazılım</a></li>
+      <li><a href="dijital-reklam.html" data-tr="Reklam" data-en="Advertising">Reklam</a></li>
+      <li><a href="web-tasarim.html" data-tr="Web Tasarım" data-en="Web Design">Web Tasarım</a></li>
       <li><a href="yonetim-paneli-demo.html" data-tr="Panel Demosu" data-en="Panel Demo">Panel Demosu</a></li>
       <li><a href="cv.html">CV</a></li>
-      <li><a href="/#iletisim" data-tr="İletişim" data-en="Contact">İletişim</a></li>
     </ul></nav>
     <div class="nav-cta">
-      <button type="button" id="lang-toggle-btn" class="lang-pill-btn" data-next-lang="en" aria-label="Switch to English">EN · English</button><button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-pressed="false" aria-label="Koyu tema / Dark mode">🌙</button>
+      <button type="button" id="lang-toggle-btn" class="lang-pill-btn" data-next-lang="en">EN · English</button>
+      <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-pressed="false" aria-label="Koyu tema / Dark mode">🌙</button>
       <a href="/" class="back-home-pill" data-tr="← Ana Sayfa" data-en="← Home">← Ana Sayfa</a>
       <button class="burger" type="button" aria-label="Menüyü aç" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -82,9 +78,9 @@
 <main>
   <div class="page-head">
     <div class="wrap">
-      <div class="eyebrow" data-tr="Proje Talebi" data-en="Project Request">Proje Talebi</div>
+      <div class="eyebrow" data-tr="30 Saniyede Proje Talebi" data-en="30-Second Project Brief">30 Saniyede Proje Talebi</div>
       <h1 data-tr="Projenizi konuşalım" data-en="Let’s plan your project">Projenizi konuşalım</h1>
-      <p data-tr="Türkiye ve dünya genelinde her sektör için web, mobil, yapay zeka ve reklam çözümleri. 1 dakikada ön talebinizi oluşturun." data-en="Web, mobile, AI, and digital advertising for every industry worldwide. Build your brief in 60 seconds.">Türkiye ve dünya genelinde her sektör için web, mobil, yapay zeka ve reklam çözümleri. 1 dakikada ön talebinizi oluşturun.</p>
+      <p data-tr="3 hızlı adımda ihtiyacınızı seçin, özetiniz tek tuşla WhatsApp’a hazır gelsin." data-en="Pick what you need in 3 fast steps and send your ready brief via WhatsApp.">3 hızlı adımda ihtiyacınızı seçin, özetiniz tek tuşla WhatsApp’a hazır gelsin.</p>
     </div>
   </div>
 
@@ -92,80 +88,64 @@
     <div class="wrap">
       <div class="form-wrap">
         <div class="card">
-          <p class="request-note" id="request-scope" data-tr="Bu form ihtiyacınızı hızlıca özetleyip doğrudan Emre Güneş'e WhatsApp veya e-posta üzerinden iletmenizi sağlar." data-en="This quick wizard summarizes your scope so you can send it directly to Emre Güneş via WhatsApp or Email.">Bu form ihtiyacınızı hızlıca özetleyip doğrudan Emre Güneş'e WhatsApp veya e-posta üzerinden iletmenizi sağlar.</p>
-          <div class="progress" role="progressbar" aria-label="Proje talebi adımları" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><i id="bar"></i></div>
+          <div class="progress" role="progressbar" aria-label="Proje talebi adımları" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><i id="bar"></i></div>
           <form id="quoteForm" novalidate>
+            <!-- STEP 1 -->
             <div class="step active" data-step="1">
-              <div class="kicker" data-tr="Adım 1 / 5" data-en="Step 1 / 5">Adım 1 / 5</div>
-              <h2 tabindex="-1" data-tr="Kimin için proje?" data-en="Who is this project for?">Kimin için proje?</h2>
-              <p class="sub" data-tr="Sektörünüzü ve ölçeğinizi daha iyi anlayabilmemiz için." data-en="Helps tailor the right scope and architecture.">Sektörünüzü ve ölçeğinizi daha iyi anlayabilmemiz için.</p>
-              <div class="opts" data-single="musteri_tipi">
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="İşletme / KOBİ"><span class="emoji">🏬</span><div><div class="t" data-tr="İşletme / KOBİ" data-en="Local Business / SME">İşletme / KOBİ</div><div class="d" data-tr="Hizmet, restoran, klinik, otel, spa, mağaza" data-en="Services, clinics, hotels, spas, retail">Hizmet, restoran, klinik, otel, spa, mağaza</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Kurumsal / İnşaat / Emlak"><span class="emoji">🏢</span><div><div class="t" data-tr="Kurumsal / İnşaat / Emlak" data-en="Corporate / Construction / Real Estate">Kurumsal / İnşaat / Emlak</div><div class="d" data-tr="Çok dilli marka vitrini, global reklam, özel yazılım" data-en="Multilingual showcase, international ads, custom software">Çok dilli marka vitrini, global reklam, özel yazılım</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Bireysel / Girişim"><span class="emoji">👤</span><div><div class="t" data-tr="Bireysel / Girişim" data-en="Individual / Startup">Bireysel / Girişim</div><div class="d" data-tr="Kişisel marka, mobil oyun/uygulama, ilk ürün" data-en="Personal brand, mobile app/game, MVP launch">Kişisel marka, mobil oyun/uygulama, ilk ürün</div></div><span class="check">✓</span></div>
-              </div>
-              <div class="err" role="alert" data-tr="Lütfen bir seçim yapın." data-en="Please select an option.">Lütfen bir seçim yapın.</div>
-            </div>
-
-            <div class="step" data-step="2">
-              <div class="kicker" data-tr="Adım 2 / 5" data-en="Step 2 / 5">Adım 2 / 5</div>
+              <div class="kicker" data-tr="Adım 1 / 3" data-en="Step 1 / 3">Adım 1 / 3</div>
               <h2 tabindex="-1" data-tr="Hangi alanlarda destek istiyorsunuz?" data-en="Which services do you need?">Hangi alanlarda destek istiyorsunuz?</h2>
               <p class="sub" data-tr="Birden fazla seçebilirsiniz." data-en="Select as many as apply.">Birden fazla seçebilirsiniz.</p>
               <div class="opts two" data-multi="hizmetler">
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Reklam (Google &amp; Instagram)"><span class="emoji">📢</span><div><div class="t" data-tr="Reklam (Google &amp; Instagram)" data-en="Google &amp; Instagram Ads">Reklam (Google &amp; Instagram)</div></div><span class="check">✓</span></div>
                 <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Web sitesi"><span class="emoji">🌐</span><div><div class="t" data-tr="Web sitesi" data-en="Website">Web sitesi</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Dijital reklam (Google / Instagram / Meta)"><span class="emoji">📢</span><div><div class="t" data-tr="Reklam (Google &amp; Instagram)" data-en="Google &amp; Meta Ads">Reklam (Google &amp; Instagram)</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Google Haritalar &amp; Yerel SEO"><span class="emoji">📍</span><div><div class="t" data-tr="Google Haritalar &amp; SEO" data-en="Google Maps &amp; SEO">Google Haritalar &amp; SEO</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Yapay zeka &amp; WhatsApp/DM otomasyon"><span class="emoji">🤖</span><div><div class="t" data-tr="AI Video &amp; DM/WhatsApp Bot" data-en="AI Video &amp; Chat Bot">AI Video &amp; DM/WhatsApp Bot</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Mobil uygulama"><span class="emoji">📱</span><div><div class="t" data-tr="Mobil uygulama / Oyun" data-en="Mobile App / Game">Mobil uygulama / Oyun</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Kurumsal yazılım &amp; AI"><span class="emoji">⚙️</span><div><div class="t" data-tr="Özel yazılım &amp; Panel" data-en="Custom Software / Panel">Özel yazılım &amp; Panel</div></div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="E-ticaret"><span class="emoji">🛒</span><div><div class="t" data-tr="E-ticaret / Turizm" data-en="E-Commerce / Tourism">E-ticaret / Turizm</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Google Haritalar &amp; SEO"><span class="emoji">📍</span><div><div class="t" data-tr="Google Haritalar &amp; SEO" data-en="Google Maps &amp; SEO">Google Haritalar &amp; SEO</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="AI Video &amp; DM/WhatsApp Bot"><span class="emoji">🤖</span><div><div class="t" data-tr="AI Video &amp; DM/WhatsApp Bot" data-en="AI Video &amp; Chat Bot">AI Video &amp; DM/WhatsApp Bot</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Mobil uygulama / Oyun"><span class="emoji">📱</span><div><div class="t" data-tr="Mobil uygulama / Oyun" data-en="Mobile App / Game">Mobil uygulama / Oyun</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Özel yazılım &amp; Panel"><span class="emoji">⚙️</span><div><div class="t" data-tr="Özel yazılım &amp; Panel" data-en="Custom Software / Panel">Özel yazılım &amp; Panel</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="E-ticaret / Turizm"><span class="emoji">🛒</span><div><div class="t" data-tr="E-ticaret / Turizm" data-en="E-Commerce / Tourism">E-ticaret / Turizm</div></div><span class="check">✓</span></div>
                 <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Entegrasyon / API"><span class="emoji">🔗</span><div><div class="t" data-tr="Entegrasyon / API" data-en="API Integration">Entegrasyon / API</div></div><span class="check">✓</span></div>
               </div>
               <div class="err" role="alert" data-tr="Lütfen en az bir hizmet seçin." data-en="Please choose at least one service.">Lütfen en az bir hizmet seçin.</div>
             </div>
 
-            <div class="step" data-step="3">
-              <div class="kicker" data-tr="Adım 3 / 5" data-en="Step 3 / 5">Adım 3 / 5</div>
-              <h2 tabindex="-1" data-tr="Bütçe ve zamanlama" data-en="Budget &amp; timeline">Bütçe ve zamanlama</h2>
-              <p class="sub" data-tr="Yaklaşık aralık yeterli — en verimli planı birlikte çıkarırız." data-en="An estimate is enough — we finalize scope together.">Yaklaşık aralık yeterli — en verimli planı birlikte çıkarırız.</p>
-              <p class="fl" data-tr="Tahmini bütçe" data-en="Estimated budget">Tahmini bütçe</p>
-              <div class="opts two" data-single="butce" style="margin-bottom:16px">
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="< 15.000 ₺ / < $500"><div class="t">&lt; 15.000 ₺</div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="15.000 – 40.000 ₺"><div class="t">15.000 – 40.000 ₺</div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="40.000 – 100.000 ₺"><div class="t">40.000 – 100.000 ₺</div><span class="check">✓</span></div>
-                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Birlikte belirleyelim"><div class="t" data-tr="Birlikte belirleyelim" data-en="Let’s decide together">Birlikte belirleyelim</div><span class="check">✓</span></div>
+            <!-- STEP 2 -->
+            <div class="step" data-step="2">
+              <div class="kicker" data-tr="Adım 2 / 3" data-en="Step 2 / 3">Adım 2 / 3</div>
+              <h2 tabindex="-1" data-tr="İşletmeniz ve zamanlamanız" data-en="Your business &amp; timeline">İşletmeniz ve zamanlamanız</h2>
+              <p class="sub" data-tr="Size en doğru planı çıkarabilmem için 2 kısa seçim." data-en="Two quick choices to tailor the best plan.">Size en doğru planı çıkarabilmem için 2 kısa seçim.</p>
+              <p class="fl" data-tr="İşletme tipi" data-en="Business type">İşletme tipi</p>
+              <div class="opts" data-single="musteri_tipi" style="margin-bottom:16px">
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="İşletme / KOBİ"><span class="emoji">🏬</span><div><div class="t" data-tr="İşletme / KOBİ" data-en="Local Business / SME">İşletme / KOBİ</div><div class="d" data-tr="Hizmet, restoran, klinik, otel, spa, mağaza" data-en="Services, clinics, hotels, spas, retail">Hizmet, restoran, klinik, otel, spa, mağaza</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Kurumsal / İnşaat / Emlak"><span class="emoji">🏢</span><div><div class="t" data-tr="Kurumsal / İnşaat / Emlak" data-en="Corporate / Construction / Real Estate">Kurumsal / İnşaat / Emlak</div><div class="d" data-tr="Çok dilli marka vitrini, global reklam, özel yazılım" data-en="Multilingual showcase, international ads, custom software">Çok dilli marka vitrini, global reklam, özel yazılım</div></div><span class="check">✓</span></div>
+                <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Bireysel / Girişim"><span class="emoji">👤</span><div><div class="t" data-tr="Bireysel / Girişim" data-en="Individual / Startup">Bireysel / Girişim</div><div class="d" data-tr="Kişisel marka, mobil oyun/uygulama, ilk ürün" data-en="Personal brand, mobile app/game, MVP launch">Kişisel marka, mobil oyun/uygulama, ilk ürün</div></div><span class="check">✓</span></div>
               </div>
               <p class="fl" data-tr="Ne zaman başlamak istersiniz?" data-en="When would you like to start?">Ne zaman başlamak istersiniz?</p>
-              <div class="opts two" data-single="zaman">
+              <div class="opts two" data-single="zaman" style="margin-bottom:16px">
                 <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Hemen / Bu hafta"><div class="t" data-tr="Hemen / Bu hafta" data-en="Immediately">Hemen / Bu hafta</div><span class="check">✓</span></div>
                 <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="1 ay içinde"><div class="t" data-tr="1 ay içinde" data-en="Within 1 month">1 ay içinde</div><span class="check">✓</span></div>
                 <div class="opt" role="button" tabindex="0" aria-pressed="false" data-value="Sadece bilgi alıyorum"><div class="t" data-tr="Sadece bilgi alıyorum" data-en="Just exploring">Sadece bilgi alıyorum</div><span class="check">✓</span></div>
               </div>
-              <div class="err" role="alert" data-tr="Lütfen bütçe ve zaman seçin." data-en="Please select budget and timeline.">Lütfen bütçe ve zaman seçin.</div>
+              <div class="field"><label class="fl" for="detay" data-tr="Kısa not (isteğe bağlı)" data-en="Short note (optional)">Kısa not (isteğe bağlı)</label><textarea id="detay" name="detay" maxlength="1000" placeholder="Örn: Alanya'daki işletmem için web sitesi ve Instagram reklamları istiyorum..."></textarea></div>
+              <div class="err" role="alert" data-tr="Lütfen işletme tipi ve zamanlama seçin." data-en="Please select business type and timeline.">Lütfen işletme tipi ve zamanlama seçin.</div>
             </div>
 
-            <div class="step" data-step="4">
-              <div class="kicker" data-tr="Adım 4 / 5" data-en="Step 4 / 5">Adım 4 / 5</div>
-              <h2 tabindex="-1" data-tr="Projenizi kısaca anlatın" data-en="Tell me about your project">Projenizi kısaca anlatın</h2>
-              <p class="sub" data-tr="İsteğe bağlı — boş bırakarak da devam edebilirsiniz." data-en="Optional — you can skip this step.">İsteğe bağlı — boş bırakarak da devam edebilirsiniz.</p>
-              <div class="field"><label class="fl" for="detay" data-tr="Proje detayı" data-en="Project notes">Proje detayı</label><textarea id="detay" name="detay" maxlength="1500" placeholder="Örn: İşletmem için çok dilli web sitesi ve Instagram/Google reklamları istiyorum..."></textarea></div>
-            </div>
-
-            <div class="step" data-step="5">
-              <div class="kicker" data-tr="Adım 5 / 5" data-en="Step 5 / 5">Adım 5 / 5</div>
-              <h2 tabindex="-1" data-tr="İletişim bilgileriniz" data-en="Your contact details">İletişim bilgileriniz</h2>
-              <p class="sub" data-tr="Size hızlıca dönüş yapabilmem için adınız ve telefon numaranız yeterli." data-en="Your name and phone number are enough for a fast reply.">Size hızlıca dönüş yapabilmem için adınız ve telefon numaranız yeterli.</p>
+            <!-- STEP 3 -->
+            <div class="step" data-step="3">
+              <div class="kicker" data-tr="Adım 3 / 3" data-en="Step 3 / 3">Adım 3 / 3</div>
+              <h2 tabindex="-1" data-tr="Size nasıl ulaşalım?" data-en="How should we reach you?">Size nasıl ulaşalım?</h2>
+              <p class="sub" data-tr="Adınız ve telefon numaranız yeterli." data-en="Your name and phone number are enough.">Adınız ve telefon numaranız yeterli.</p>
               <div class="field"><label class="fl" for="ad" data-tr="Ad Soyad *" data-en="Full Name *">Ad Soyad *</label><input id="ad" required type="text" placeholder="Adınız Soyadınız"></div>
               <div class="field"><label class="fl" for="telefon" data-tr="Telefon / WhatsApp *" data-en="Phone / WhatsApp *">Telefon / WhatsApp *</label><input id="telefon" required type="tel" placeholder="+90 5XX XXX XX XX"></div>
+              <div class="field"><label class="fl" for="sirket" data-tr="İşletme / Marka Adı (isteğe bağlı)" data-en="Business / Brand (optional)">İşletme / Marka Adı (isteğe bağlı)</label><input id="sirket" type="text" placeholder="Marka adı"></div>
               <div class="field"><label class="fl" for="email" data-tr="E-posta (isteğe bağlı)" data-en="Email (optional)">E-posta (isteğe bağlı)</label><input id="email" type="email" placeholder="ornek@eposta.com"></div>
-              <div class="field"><label class="fl" for="sirket" data-tr="Şirket / Marka (isteğe bağlı)" data-en="Company / Brand (optional)">Şirket / Marka (isteğe bağlı)</label><input id="sirket" type="text" placeholder="Marka adı"></div>
               <div class="err" role="alert" data-tr="Lütfen ad soyad ve telefon alanlarını doldurun." data-en="Please fill in your name and phone number.">Lütfen ad soyad ve telefon alanlarını doldurun.</div>
             </div>
 
+            <!-- SUCCESS -->
             <div class="success">
               <div class="big">✓</div>
               <h2 tabindex="-1" data-tr="Özetiniz hazır!" data-en="Your brief is ready!">Özetiniz hazır!</h2>
-              <p class="sub" data-tr="Aşağıdaki tek tuşla özetinizi doğrudan Emre Güneş’in WhatsApp hattına veya e-postasına gönderebilirsiniz." data-en="Send your summary directly to Emre Güneş on WhatsApp or Email with one click.">Aşağıdaki tek tuşla özetinizi doğrudan Emre Güneş’in WhatsApp hattına veya e-postasına gönderebilirsiniz.</p>
+              <p class="sub" data-tr="Tek tuşla doğrudan Emre Güneş’in WhatsApp hattına veya e-postasına gönderebilirsiniz." data-en="Send your summary directly to Emre Güneş via WhatsApp or Email with one click.">Tek tuşla doğrudan Emre Güneş’in WhatsApp hattına veya e-postasına gönderebilirsiniz.</p>
               <pre class="quote-summary" id="quote-summary"></pre>
               <div class="quote-actions">
                 <a class="btn btn-primary" id="wa-send" href="#" target="_blank" rel="noopener noreferrer" data-tr="WhatsApp ile Gönder ↗" data-en="Send via WhatsApp ↗">WhatsApp ile Gönder ↗</a>
@@ -179,7 +159,7 @@
             </div>
           </form>
         </div>
-        <p class="trust" data-tr="Doğrudan Emre Güneş (+90 534 350 36 30) ile aracısız iletişim." data-en="Direct 1-on-1 communication with Emre Güneş (+90 534 350 36 30).">Doğrudan Emre Güneş (+90 534 350 36 30) ile aracısız iletişim.</p>
+        <p class="trust" data-tr="Doğrudan Emre Güneş (+90 534 350 36 30) ile aracısız iletişim." data-en="Direct communication with Emre Güneş (+90 534 350 36 30).">Doğrudan Emre Güneş (+90 534 350 36 30) ile aracısız iletişim.</p>
       </div>
     </div>
   </section>
