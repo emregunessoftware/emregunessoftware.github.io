@@ -1,5 +1,8 @@
 (() => {
   'use strict';
+  if (location.pathname.endsWith('/index.html')) {
+    try { history.replaceState(null, '', '/' + location.search + location.hash); } catch (e) {}
+  }
   const LANG_KEY = 'eg_lang_pref';
   const THEME_KEY = 'eg_theme_pref';
 

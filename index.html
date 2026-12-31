@@ -174,8 +174,10 @@
   .area-strip{border-top:1px solid #dedde2;padding:16px 0 18px;margin-bottom:14px;font-size:12px;color:#515154;line-height:1.8}
   .area-strip strong{color:#1d1d1f}
   .service-index,.stepc .num,.network-center span{color:#5e467a!important}
-  .hero .proof{display:inline-flex!important;align-items:center;gap:8px;padding:8px 18px!important;border-radius:999px!important;background:#f3edf9!important;border:1px solid #dccbf4!important;color:#5b2eb1!important;font-size:13.5px!important;font-weight:650!important;box-shadow:0 4px 14px rgba(112,64,204,.08)!important}
-  .hero .proof::before{content:"";width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+  .hero .proof{display:inline-flex!important;align-items:center;gap:10px;padding:11px 28px!important;border-radius:999px!important;background:#f3edf9!important;border:1.5px solid #d4bff2!important;color:#5b2eb1!important;font-size:16px!important;font-weight:700!important;letter-spacing:.01em!important;box-shadow:0 6px 18px rgba(112,64,204,.10)!important}
+  .hero .proof::before{content:"";width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.20);flex-shrink:0}
+  .hero h1{font-size:clamp(36px,4.4vw,62px)!important;line-height:1.08!important;letter-spacing:-2px!important;max-width:960px!important}
+  @media(max-width:600px){.hero .proof{font-size:13px!important;padding:8px 18px!important}.hero h1{font-size:clamp(30px,8.2vw,42px)!important;letter-spacing:-1.2px!important}}
   [data-theme="dark"] .hero .proof{background:#1d1936!important;border-color:#3a2f63!important;color:#d7c0ff!important}
   .setup-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
   .setup-card{display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid #e6e5e9;border-radius:22px;padding:22px;transition:transform .2s,box-shadow .2s,border-color .2s}
@@ -207,7 +209,7 @@
 <link rel="stylesheet" href="portfolio.css?v=20270104">
 <link rel="stylesheet" href="experience.css?v=20270104">
 <link rel="stylesheet" href="welcome-modal.css?v=20270104">
-<script src="lang-auto.js?v=20270104" defer></script>
+<script src="lang-auto.js?v=20270107" defer></script>
 <script src="hero.js?v=20270102" defer></script>
 <script src="navigation.js?v=20270102" defer></script>
 <script src="portfolio.js?v=20270102" defer></script>
@@ -220,14 +222,13 @@
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="logo"><img class="header-avatar avatar-zoom-trigger" src="images/emre-profile.jpg?v=3" width="44" height="44" alt="Emre Güneş" title="Fotoğrafı büyüt"><span class="brand-name">emre<span>GÜNEŞ DIGITAL</span></span></a>
+    <a href="/" class="logo"><img class="header-avatar avatar-zoom-trigger" src="images/emre-profile.jpg?v=3" width="44" height="44" alt="Emre Güneş" title="Fotoğrafı büyüt"><span class="brand-name">emre<span>GÜNEŞ DIGITAL</span></span></a>
     <nav aria-label="Ana menü"><ul class="menu" id="site-menu">
       <li><a href="ozel-yazilim.html" data-tr="Yazılım" data-en="Software">Yazılım</a></li>
       <li><a href="dijital-reklam.html" data-tr="Reklam" data-en="Advertising">Reklam</a></li>
       <li><a href="web-tasarim.html" data-tr="Web Tasarım" data-en="Web Design">Web Tasarım</a></li>
       <li><a href="mobil-uygulama.html" data-tr="Mobil" data-en="Mobile">Mobil</a></li>
       <li><a href="#islerimiz" data-tr="Çalışmalar" data-en="Portfolio">Çalışmalar</a></li>
-      <li><a href="#rehberler" data-tr="Rehberler" data-en="Guides">Rehberler</a></li>
       <li><a href="cv.html" data-tr="CV" data-en="CV">CV</a></li>
       <li><a href="#iletisim" data-tr="İletişim" data-en="Contact">İletişim</a></li>
     </ul></nav>
@@ -247,8 +248,8 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <a href="#reklam" class="proof" data-tr="Yazılım Geliştirici ve Dijital Reklam Uzmanı" data-en="Software Developer &amp; Digital Advertising Specialist">Yazılım Geliştirici ve Dijital Reklam Uzmanı</a>
-          <h1 data-tr-html="İşletmenize müşteri getiren,<br><em>cironuzu katlayan reklam ve yazılım.</em>" data-en-html="Advertising &amp; software<br><em>that multiply your customers &amp; revenue.</em>">İşletmenize müşteri getiren,<br><em>cironuzu katlayan reklam ve yazılım.</em></h1>
-          <p class="lead" data-tr="Web sitesi, Google &amp; Instagram reklamları ve 7/24 yapay zeka otomasyonu — tek muhatap, ölçülebilir sonuç." data-en="Custom websites, Google &amp; Instagram ads, and 24/7 AI automation — one direct partner, measurable results.">Web sitesi, Google &amp; Instagram reklamları ve 7/24 yapay zeka otomasyonu — tek muhatap, ölçülebilir sonuç.</p>
+          <h1 data-tr-html="İşletmenize müşteri getiren,<br><em>cironuzu katlayan reklam ve yazılım sistemleri.</em>" data-en-html="Advertising &amp; software systems<br><em>that bring customers and grow revenue.</em>">İşletmenize müşteri getiren,<br><em>cironuzu katlayan reklam ve yazılım sistemleri.</em></h1>
+          <p class="lead" data-tr="Web sitesi, Google &amp; Instagram reklamları, Google Haritalar ve yapay zeka otomasyonu — işinizi büyütmek için gereken her şey tek yerde." data-en="Websites, Google &amp; Instagram ads, Google Maps, and AI automation — everything you need to grow your business in one place.">Web sitesi, Google &amp; Instagram reklamları, Google Haritalar ve yapay zeka otomasyonu — işinizi büyütmek için gereken her şey tek yerde.</p>
           <div class="hero-actions">
             <a href="teklif-formu.html" class="btn btn-primary" data-tr="Projenizi Konuşalım ↗" data-en="Let’s Talk About Your Project ↗">Projenizi Konuşalım ↗</a>
             <a href="#islerimiz" class="btn btn-ghost" data-tr="Çalışmaları Keşfedin" data-en="Explore Live Work">Çalışmaları Keşfedin</a>
@@ -440,48 +441,6 @@
         <article><span class="service-index">03</span><h3 data-tr="Haritalar &amp; Yerel SEO" data-en="Maps &amp; Local SEO">Haritalar &amp; Yerel SEO</h3><p data-tr="Güncel Google İşletme Profili ile Alanya ve çevresindeki aramalarda üst sıralarda yer alın." data-en="Verified, optimized Google Business Profiles built to rank for local searches.">Güncel Google İşletme Profili ile Alanya ve çevresindeki aramalarda üst sıralarda yer alın.</p></article>
         <article><span class="service-index">04</span><h3 data-tr="SEO &amp; Otomasyon" data-en="SEO &amp; Automation">SEO &amp; Otomasyon</h3><p data-tr="Teknik SEO, çok dilli sayfalar ve otomatik DM / WhatsApp karşılama sistemleri." data-en="Technical SEO, multilingual architecture, and automated DM / WhatsApp response workflows.">Teknik SEO, çok dilli sayfalar ve otomatik DM / WhatsApp karşılama sistemleri.</p></article>
       </div>
-
-      <div id="kurulumlar" style="margin-top:56px">
-        <div class="sec-head" style="margin-bottom:10px">
-          <div class="eyebrow" data-tr="Anahtar Teslim Teknik Kurulumlar" data-en="Turnkey Technical Setups">Anahtar Teslim Teknik Kurulumlar</div>
-          <h2 data-tr="Hangi kurulumu istiyorsanız seçin." data-en="Select the exact setup you need.">Hangi kurulumu istiyorsanız seçin.</h2>
-          <p data-tr="Seçtiğiniz kurulum otomatik işaretlenerek 1 dakikalık proje formunu açar; ardından özetiniz doğrudan WhatsApp’a hazır gelir." data-en="Clicking any setup opens the 60-second project brief pre-selected, then sends your summary straight to WhatsApp.">Seçtiğiniz kurulum otomatik işaretlenerek 1 dakikalık proje formunu açar; ardından özetiniz doğrudan WhatsApp’a hazır gelir.</p>
-        </div>
-        <div class="setup-grid">
-          <a class="setup-card" href="teklif-formu.html?services=haritalar&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><h3 data-tr="Google Haritalar &amp; Yerel SEO" data-en="Google Maps &amp; Local SEO">Google Haritalar &amp; Yerel SEO</h3><p data-tr="İşletme profili açma, doğrulama, askı çözümü, organik yorum sistemi ve yerel üst sıra kurulumu." data-en="Business profile setup, verification, suspension recovery, and local ranking optimization.">İşletme profili açma, doğrulama, askı çözümü, organik yorum sistemi ve yerel üst sıra kurulumu.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=web&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><h3 data-tr="İşletme Web Sitesi Kurulumu" data-en="Business Website Setup">İşletme Web Sitesi Kurulumu</h3><p data-tr="Alan adı, SSL, çok dilli yapı ve Google kaydıyla tek tuşla arama/WhatsApp getiren hızlı siteler." data-en="Fast, mobile-first websites for all sectors engineered for click-to-call and WhatsApp conversions.">Alan adı, SSL, çok dilli yapı ve Google kaydıyla tek tuşla arama/WhatsApp getiren hızlı siteler.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=reklam&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3 data-tr="Google Ads Kampanya Kurulumu" data-en="Google Ads Setup">Google Ads Kampanya Kurulumu</h3><p data-tr="Yüksek alım niyetli arama kampanyaları, negatif kelime filtresi ve günlük telefon araması takibi." data-en="High-intent search campaigns, keyword strategy, and conversion tracking built for daily calls.">Yüksek alım niyetli arama kampanyaları, negatif kelime filtresi ve günlük telefon araması takibi.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=reklam,isletme&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span><h3 data-tr="Meta Ads &amp; AI Reklam Videoları" data-en="Meta Ads &amp; AI Videos">Meta Ads &amp; AI Reklam Videoları</h3><p data-tr="Instagram/Facebook Business kurulumu, hedefli reklamlar ve yapay zeka tanıtım videoları." data-en="Targeted Instagram campaigns and AI promo videos built to stop scrolling and drive inquiries.">Instagram/Facebook Business kurulumu, hedefli reklamlar ve yapay zeka tanıtım videoları.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=isletme&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l1.8-5A8.5 8.5 0 1 1 21 11.5Z"/></svg></span><h3 data-tr="7/24 AI DM &amp; WhatsApp Botu" data-en="24/7 AI DM &amp; WhatsApp Bot">7/24 AI DM &amp; WhatsApp Botu</h3><p data-tr="Gece gündüz gelen müşteri sorularına anında yanıt veren, randevu ve numara toplayan yapay zeka asistanı." data-en="Automated customer replies, appointment scheduling, and instant lead capture around the clock.">Gece gündüz gelen müşteri sorularına anında yanıt veren, randevu ve numara toplayan yapay zeka asistanı.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=isletme,yazilim&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg></span><h3 data-tr="WhatsApp Sesli Not &amp; İş AI Botu" data-en="WhatsApp Voice Notes AI">WhatsApp Sesli Not &amp; İş AI Botu</h3><p data-tr="Sesli veya yazılı notlarınızı otomatik kaydeden, günlük iş ve müşteri takibinizi düzenleyen özel bot." data-en="Custom WhatsApp bots that log your spoken/text notes, track daily tasks, and organize operations.">Sesli veya yazılı notlarınızı otomatik kaydeden, günlük iş ve müşteri takibinizi düzenleyen özel bot.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=eticaret,reklam&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg></span><h3 data-tr="Turizm, Airbnb &amp; Booking Pazarlama" data-en="Hospitality &amp; Booking Digital">Turizm, Airbnb &amp; Booking Pazarlama</h3><p data-tr="Otel, villa, spa ve turizm işletmeleri için Airbnb, Booking.com, çok dilli site ve uluslararası reklam." data-en="Multilingual web &amp; digital visibility management across Airbnb, Booking.com &amp; Google Ads.">Otel, villa, spa ve turizm işletmeleri için Airbnb, Booking.com, çok dilli site ve uluslararası reklam.</p></div>
-            <span class="setup-cta" data-tr="Proje Talebi Oluştur →" data-en="Start Request →">Proje Talebi Oluştur →</span>
-          </a>
-          <a class="setup-card" href="teklif-formu.html?services=web,reklam,haritalar&amp;step=2">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span><h3 data-tr="15 Dk Ücretsiz Dijital Analiz" data-en="Free 15-Min Digital Review">15 Dk Ücretsiz Dijital Analiz</h3><p data-tr="Mevcut web siteniz, Google Haritalar ve Instagram hesabınızı inceleyip hızlı büyüme planı çıkarıyoruz." data-en="Quick 15-minute review of your website, Google Maps, and Instagram to spot immediate growth opportunities.">Mevcut web siteniz, Google Haritalar ve Instagram hesabınızı inceleyip hızlı büyüme planı çıkarıyoruz.</p></div>
-            <span class="setup-cta" data-tr="Ücretsiz Analiz İste →" data-en="Request Free Review →">Ücretsiz Analiz İste →</span>
-          </a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -597,30 +556,6 @@
     </div>
   </section>
 
-  <!-- GLOBAL ALL-SECTORS COVERAGE -->
-  <section id="sektorler" aria-labelledby="sectors-heading">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow" data-tr="Türkiye ve Dünya Geneli · Her Sektör" data-en="Worldwide · Every Industry">Türkiye ve Dünya Geneli · Her Sektör</div>
-        <h2 id="sectors-heading" data-tr="Dünyadaki tüm sektörlere yazılım, web ve reklam." data-en="Software, web, and advertising for every industry worldwide.">Dünyadaki tüm sektörlere yazılım, web ve reklam.</h2>
-        <p data-tr="İster Alanya’da yerel bir işletme, ister Avrupa’da uluslararası bir marka olun — sektörünüze özel web sitesi, çok dilli reklam ve yapay zeka otomasyonu kuruyoruz." data-en="Whether a local business in Alanya or an international brand abroad — tailored websites, multilingual ads, and AI automation for any vertical.">İster Alanya’da yerel bir işletme, ister Avrupa’da uluslararası bir marka olun — sektörünüze özel web sitesi, çok dilli reklam ve yapay zeka otomasyonu kuruyoruz.</p>
-      </div>
-      <div class="detail-grid">
-        <article class="detail-card"><h3 data-tr="İnşaat, Emlak &amp; Mimari" data-en="Construction, Real Estate &amp; Architecture">İnşaat, Emlak &amp; Mimari</h3><p data-tr="TR / EN / RU / DE çok dilli proje vitrinleri, yatırımcı odaklı Google &amp; Meta reklamları ve doğrudan WhatsApp randevu akışı." data-en="Multilingual property showcases, international investor ads on Google &amp; Meta, and instant WhatsApp lead flows.">TR / EN / RU / DE çok dilli proje vitrinleri, yatırımcı odaklı Google &amp; Meta reklamları ve doğrudan WhatsApp randevu akışı.</p></article>
-        <article class="detail-card"><h3 data-tr="Turizm, Otel, Spa &amp; Konaklama" data-en="Tourism, Hotels, Spa &amp; Hospitality">Turizm, Otel, Spa &amp; Konaklama</h3><p data-tr="Airbnb, Booking ve doğrudan rezervasyon siteleri; turist hedeflemeli Instagram AI videoları ve 7/24 çok dilli DM asistanı." data-en="Direct booking sites, Airbnb/Booking growth, tourist-targeted AI video ads, and 24/7 multilingual DM bots.">Airbnb, Booking ve doğrudan rezervasyon siteleri; turist hedeflemeli Instagram AI videoları ve 7/24 çok dilli DM asistanı.</p></article>
-        <article class="detail-card"><h3 data-tr="Sağlık, Klinik &amp; Güzellik" data-en="Clinics, Healthcare &amp; Beauty">Sağlık, Klinik &amp; Güzellik</h3><p data-tr="Diş kliniği, estetik, kuaför ve güzellik merkezleri için güven veren web tasarımı, Google Haritalar ve dönüşüm reklamları." data-en="High-trust websites, Google Maps ranking, and patient/client acquisition campaigns for clinics and beauty studios.">Diş kliniği, estetik, kuaför ve güzellik merkezleri için güven veren web tasarımı, Google Haritalar ve dönüşüm reklamları.</p></article>
-        <article class="detail-card"><h3 data-tr="E-Ticaret, Restoran &amp; Mağaza" data-en="E-Commerce, Restaurants &amp; Retail">E-Ticaret, Restoran &amp; Mağaza</h3><p data-tr="Hızlı ürün vitrini, QR menü, sipariş yönetim paneli, ödeme/kargo entegrasyonu ve satış odaklı sosyal medya kampanyaları." data-en="Fast storefronts, order management panels, payment integrations, and ROAS-focused social media campaigns.">Hızlı ürün vitrini, QR menü, sipariş yönetim paneli, ödeme/kargo entegrasyonu ve satış odaklı sosyal medya kampanyaları.</p></article>
-        <article class="detail-card"><h3 data-tr="Yerel Hizmetler &amp; Teknik Servis" data-en="Local Trades &amp; Field Services">Yerel Hizmetler &amp; Teknik Servis</h3><p data-tr="Klima, temizlik, çekici, çilingir, nakliyat ve tüm yerel hizmetler için Google Haritalar askı çözümü ve tek tıkla arama siteleri." data-en="Google Maps verification, suspension recovery, and instant call/WhatsApp landing pages for service businesses.">Klima, temizlik, çekici, çilingir, nakliyat ve tüm yerel hizmetler için Google Haritalar askı çözümü ve tek tıkla arama siteleri.</p></article>
-        <article class="detail-card"><h3 data-tr="Kurumsal Yazılım, Mobil &amp; AI" data-en="Custom Software, Mobile &amp; AI">Kurumsal Yazılım, Mobil &amp; AI</h3><p data-tr="Özel yönetim panelleri, WhatsApp not alma ve iş akışı otomasyonları, API bağlantıları ve Android/iOS mobil uygulamalar." data-en="Custom admin dashboards, WhatsApp &amp; workflow AI automation, REST API integrations, and Android/iOS apps.">Özel yönetim panelleri, WhatsApp not alma ve iş akışı otomasyonları, API bağlantıları ve Android/iOS mobil uygulamalar.</p></article>
-      </div>
-      <div class="content-links">
-        <a href="yonetim-paneli-demo.html" data-tr="Canlı yönetim paneli demosunu dene ↗" data-en="Try live admin panel demo ↗">Canlı yönetim paneli demosunu dene ↗</a>
-        <a href="proje-alanya-klima.html" data-tr="Alanya Klima proje incelemesi" data-en="Alanya Klima case study">Alanya Klima proje incelemesi</a>
-        <a href="proje-eliva-moss.html" data-tr="Eliva Moss proje incelemesi" data-en="Eliva Moss case study">Eliva Moss proje incelemesi</a>
-      </div>
-    </div>
-  </section>
-
   <!-- SOFTWARE & AI -->
   <section class="software-showcase" id="yazilim-projeleri" aria-labelledby="software-heading">
     <div class="wrap">
@@ -671,40 +606,6 @@
         <a href="cv.html" data-tr="Özgeçmiş (CV) sayfası" data-en="Full Resume / CV">Özgeçmiş (CV) sayfası</a>
         <a href="https://github.com/emregunessoftware" target="_blank" rel="noopener noreferrer" data-tr="GitHub profilini inceleyin" data-en="View GitHub profile">GitHub profilini inceleyin</a>
         <a href="https://www.linkedin.com/in/emre-g%C3%BCne%C5%9F-software/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- GUIDES / LOCAL SEO -->
-  <section class="software-showcase" id="rehberler" aria-labelledby="guide-heading">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow" data-tr="Alanya Dijital Büyüme Rehberleri" data-en="Digital Growth Guides">Alanya Dijital Büyüme Rehberleri</div>
-        <h2 id="guide-heading" data-tr="Karar vermeden önce okuyun." data-en="Practical guides before you start.">Karar vermeden önce okuyun.</h2>
-        <p data-tr="Alanya’da web sitesi, Instagram reklam maliyeti, Google Haritalar askı çözümü ve inşaat/emlak dijital pazarlama rehberleri." data-en="Clear, jargon-free guides on websites, ad budgets, Google Maps verification, and multilingual marketing.">Alanya’da web sitesi, Instagram reklam maliyeti, Google Haritalar askı çözümü ve inşaat/emlak dijital pazarlama rehberleri.</p>
-      </div>
-      <div class="software-preview-grid">
-        <article class="software-preview-card">
-          <h3><a href="alanya-isletme-reklam-musteri-bulma.html" data-tr="Alanya’da İşletmeye Müşteri Bulma Rehberi" data-en="How to Get Local Customers in Alanya">Alanya’da İşletmeye Müşteri Bulma Rehberi</a></h3>
-          <p data-tr="Google Haritalar, Instagram reklamları ve hızlı web sitesi üçlüsüyle her gün doğrudan telefon ve WhatsApp mesajı alma sistemi." data-en="Combining Google Maps, Instagram Ads, and fast websites to generate daily calls and WhatsApp inquiries.">Google Haritalar, Instagram reklamları ve hızlı web sitesi üçlüsüyle her gün doğrudan telefon ve WhatsApp mesajı alma sistemi.</p>
-          <a class="software-preview-link" href="alanya-isletme-reklam-musteri-bulma.html" data-tr="Rehberi okuyun" data-en="Read guide">Rehberi okuyun</a>
-        </article>
-        <article class="software-preview-card">
-          <h3><a href="instagram-reklam-maliyeti-ne-kadar.html" data-tr="Instagram Reklam Maliyeti Ne Kadar?" data-en="Instagram Advertising Costs Explained">Instagram Reklam Maliyeti Ne Kadar?</a></h3>
-          <p data-tr="Boşa bütçe yakmadan hedef kitle, günlük bütçe ve dönüşüm planlaması nasıl yapılır? Gerçek örneklerle net anlatım." data-en="How to plan daily ad budgets, audience targeting, and conversion tracking without wasting ad spend.">Boşa bütçe yakmadan hedef kitle, günlük bütçe ve dönüşüm planlaması nasıl yapılır? Gerçek örneklerle net anlatım.</p>
-          <a class="software-preview-link" href="instagram-reklam-maliyeti-ne-kadar.html" data-tr="Rehberi okuyun" data-en="Read guide">Rehberi okuyun</a>
-        </article>
-        <article class="software-preview-card">
-          <h3><a href="google-harita-dogrulama-aski-cozumu.html" data-tr="Google Harita Doğrulama ve Askı Çözümü" data-en="Google Maps Verification &amp; Suspension Fix">Google Harita Doğrulama ve Askı Çözümü</a></h3>
-          <p data-tr="Askıya alınan veya doğrulanmayan Google İşletme Profillerini güvenle geri açma ve yerel aramalarda yükselme adımları." data-en="Step-by-step recovery for suspended or unverified Google Business Profiles.">Askıya alınan veya doğrulanmayan Google İşletme Profillerini güvenle geri açma ve yerel aramalarda yükselme adımları.</p>
-          <a class="software-preview-link" href="google-harita-dogrulama-aski-cozumu.html" data-tr="Rehberi okuyun" data-en="Read guide">Rehberi okuyun</a>
-        </article>
-      </div>
-      <div class="content-links">
-        <a href="alanya-insaat-emlak-web-reklam.html" data-tr="İnşaat &amp; Emlak Web &amp; Reklam" data-en="Construction &amp; Real Estate">İnşaat &amp; Emlak Web &amp; Reklam</a>
-        <a href="alanya-web-sitesi-kurma.html" data-tr="Alanya Web Sitesi Kurma" data-en="Web Design in Alanya">Alanya Web Sitesi Kurma</a>
-        <a href="alanya-google-harita-ekleme.html" data-tr="Google Harita Ekleme" data-en="Add to Google Maps">Google Harita Ekleme</a>
-        <a href="alanya-digital-marketing-en-ru.html" data-tr="EN / RU Digital Marketing" data-en="EN / RU Digital Marketing">EN / RU Digital Marketing</a>
       </div>
     </div>
   </section>
@@ -779,24 +680,6 @@
     </div></div>
   </section>
 
-  <!-- WHY -->
-  <section id="neden">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="eyebrow" data-tr="Yaklaşımım" data-en="Why Work With Me">Yaklaşımım</div>
-        <h2 data-tr-html="İyi bir başlangıç.<br>Açık bir plan." data-en-html="Strong foundation.<br>Transparent plan.">İyi bir başlangıç.<br>Açık bir plan.</h2>
-      </div>
-      <div class="why-list">
-        <div class="why-item"><span class="chk">✓</span><div><h3 data-tr="Doğrudan müşteri odağı" data-en="Built for real inquiries">Doğrudan müşteri odağı</h3><p data-tr="Sadece güzel görünen değil, telefon ve WhatsApp araması getiren sistemler kurarım." data-en="Not just visuals — sites and campaigns engineered to generate calls and WhatsApp messages.">Sadece güzel görünen değil, telefon ve WhatsApp araması getiren sistemler kurarım.</p></div></div>
-        <div class="why-item"><span class="chk">✓</span><div><h3 data-tr="Şeffaf fiyatlandırma" data-en="Transparent pricing">Şeffaf fiyatlandırma</h3><p data-tr="Ücret, kapsam ve reklam bütçesi çalışma başlamadan net biçimde konuşulur." data-en="Scope, deliverables, and ad budgets are agreed clearly before any work begins.">Ücret, kapsam ve reklam bütçesi çalışma başlamadan net biçimde konuşulur.</p></div></div>
-        <div class="why-item"><span class="chk">✓</span><div><h3 data-tr="SEO ve yüksek hız" data-en="SEO &amp; 100/100 speed focus">SEO ve yüksek hız</h3><p data-tr="Google’ın sevdiği, mobilde saniyesinde açılan hafif ve temiz kod altyapısı." data-en="Lightweight, mobile-first code engineered for fast loading and search visibility.">Google’ın sevdiği, mobilde saniyesinde açılan hafif ve temiz kod altyapısı.</p></div></div>
-        <div class="why-item"><span class="chk">✓</span><div><h3 data-tr="Teslimat sonrası destek" data-en="Post-launch support">Teslimat sonrası destek</h3><p data-tr="Site yayına alındıktan sonra güncelleme, bakım ve reklam optimizasyonunda yanınızdayım." data-en="Ongoing updates, maintenance, and ad performance tuning after launch.">Site yayına alındıktan sonra güncelleme, bakım ve reklam optimizasyonunda yanınızdayım.</p></div></div>
-        <div class="why-item"><span class="chk">✓</span><div><h3 data-tr="Aracısız doğrudan iletişim" data-en="Direct 1-on-1 communication">Aracısız doğrudan iletişim</h3><p data-tr="Ajans bürokrasisi yok; projenizi geliştiren kişiyle doğrudan WhatsApp ve telefonla konuşursunuz." data-en="No agency layers — you speak directly with the engineer building your system.">Ajans bürokrasisi yok; projenizi geliştiren kişiyle doğrudan WhatsApp ve telefonla konuşursunuz.</p></div></div>
-        <div class="why-item"><span class="chk">✓</span><div><h3 data-tr="Çok dilli &amp; global" data-en="Multilingual &amp; global">Çok dilli &amp; global</h3><p data-tr="Türkçe, İngilizce, Rusça ve tüm uluslararası pazarlara hazır, işletmenizle birlikte büyüyen yapı." data-en="Ready for Turkish, English, Russian, and global markets as your business scales.">Türkçe, İngilizce, Rusça ve tüm uluslararası pazarlara hazır, işletmenizle birlikte büyüyen yapı.</p></div></div>
-      </div>
-    </div>
-  </section>
-
   <!-- CTA -->
   <section>
     <div class="wrap">
@@ -863,7 +746,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a href="#" class="logo"><span class="mark"><img src="images/emre-mark.svg" width="32" height="32" alt=""></span><span class="brand-name">emre<span>GÜNEŞ DIGITAL</span></span></a>
+        <a href="/" class="logo"><span class="mark"><img src="images/emre-mark.svg" width="32" height="32" alt=""></span><span class="brand-name">emre<span>GÜNEŞ DIGITAL</span></span></a>
         <p data-tr="Yazılım, web tasarım, yapay zeka ve dijital reklam çözümleri. İşletmenize doğrudan müşteri getiren sistemler." data-en="Software, web design, AI automation, and digital advertising built to drive measurable business growth.">Yazılım, web tasarım, yapay zeka ve dijital reklam çözümleri. İşletmenize doğrudan müşteri getiren sistemler.</p>
       </div>
       <div><h4 data-tr="Hizmetler &amp; Rehberler" data-en="Services &amp; Guides">Hizmetler &amp; Rehberler</h4><ul>
@@ -929,7 +812,7 @@
         <span data-tr="EMRE GÜNEŞ · YAZILIM GELİŞTİRİCİ VE DİJİTAL REKLAM UZMANI" data-en="EMRE GÜNEŞ · SOFTWARE DEVELOPER &amp; DIGITAL ADVERTISING SPECIALIST">EMRE GÜNEŞ · YAZILIM GELİŞTİRİCİ VE DİJİTAL REKLAM UZMANI</span>
       </div>
       <h2 class="welcome-title" id="welcome-modal-title" data-tr-html="İşletmenizi Dijitalde <em>Büyüteyim</em>" data-en-html="Let Me Grow Your Business <em>Digitally</em>">İşletmenizi Dijitalde <em>Büyüteyim</em></h2>
-      <p class="welcome-subtitle" id="welcome-modal-desc" data-tr="İşletmenize müşteri getiren, cironuzu katlayan web sitesi, Google &amp; Instagram reklamları ve yapay zeka sistemleri — tek muhatap, ölçülebilir sonuç." data-en="Websites, Google &amp; Instagram ads, and AI automation built to multiply your customers and revenue — one direct partner, measurable results.">İşletmenize müşteri getiren, cironuzu katlayan web sitesi, Google &amp; Instagram reklamları ve yapay zeka sistemleri — tek muhatap, ölçülebilir sonuç.</p>
+      <p class="welcome-subtitle" id="welcome-modal-desc" data-tr="Web sitesi, Google &amp; Instagram reklamları, Google Haritalar ve yapay zeka çözümleriyle işletmenize her gün yeni müşteriler kazandırıyorum." data-en="Websites, Google &amp; Instagram ads, Google Maps, and AI solutions bringing new customers to your business every day.">Web sitesi, Google &amp; Instagram reklamları, Google Haritalar ve yapay zeka çözümleriyle işletmenize her gün yeni müşteriler kazandırıyorum.</p>
     </div>
 
     <div class="welcome-services-title" data-tr="Çalışma Alanlarım" data-en="Core Services">Çalışma Alanlarım</div>
