@@ -90,6 +90,22 @@
     .other-links a { background:var(--card); border:1px solid var(--line); padding:8px 14px; border-radius:999px; color:var(--mint); }
     footer { border-top:1px solid var(--line); padding:26px 0 40px; text-align:center; font-size:.88rem; color:var(--muted); }
   </style>
+  <style id="emre-back-btn-css">
+    .emre-back-home {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 13px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      color: #f8fafc !important; font-weight: 700; font-size: 0.84rem;
+      white-space: nowrap; flex-shrink: 0; transition: background .18s ease;
+    }
+    .emre-back-home:hover { background: rgba(212, 175, 55, 0.22); }
+    .emre-nav-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    @media (max-width: 520px) {
+      .nav-btn { display: none !important; }
+      .brand { font-size: 0.96rem !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    }
+  </style>
 </head>
 <body>
   <header>
