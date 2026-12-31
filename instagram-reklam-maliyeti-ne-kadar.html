@@ -158,68 +158,109 @@
     </div>
   </footer>
 
-<!-- EMRE_MOBILE_BIG_CTA_BAR -->
+<!-- EMRE_MOBILE_EXECUTIVE_DOCK_V2 -->
 <style>
-  .emre-mobile-cta-bar {
-    display: none;
-  }
+  .emre-exec-dock { display: none; }
   @media (max-width: 820px) {
-    body { padding-bottom: 92px !important; }
-    .emre-mobile-cta-bar {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 99999;
-      padding: 10px 12px calc(12px + env(safe-area-inset-bottom, 0px));
-      background: rgba(9, 13, 22, 0.97);
-      border-top: 2px solid rgba(56, 189, 248, 0.45);
-      backdrop-filter: blur(12px);
-      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.65);
-    }
-    .emre-mobile-cta-bar a {
+    body { padding-bottom: 102px !important; }
+    .emre-exec-dock {
       display: flex;
-      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+      width: calc(100% - 24px);
+      max-width: 420px;
+      z-index: 99999;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(10, 14, 24, 0.88);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+    .emre-exec-btn {
+      flex: 1;
+      display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 60px;
-      border-radius: 14px;
+      gap: 9px;
+      height: 50px;
+      padding: 0 14px;
+      border-radius: 999px;
+      text-decoration: none !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+      transition: transform .18s ease, background .18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .emre-exec-btn:active { transform: scale(0.97); }
+    .emre-exec-call {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f8fafc !important;
+    }
+    .emre-exec-wa {
+      background: linear-gradient(135deg, #d4af37, #b58e24);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #090d16 !important;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.28);
+    }
+    .emre-exec-txt {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.12;
+      text-align: left;
+    }
+    .emre-exec-title {
+      font-size: 13.5px;
       font-weight: 800;
-      font-size: 16px;
-      line-height: 1.15;
-      text-decoration: none;
-      color: #ffffff !important;
       letter-spacing: -0.01em;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
     }
-    .emre-mobile-cta-bar a .sub-num {
-      font-size: 12.5px;
-      font-weight: 700;
-      opacity: 0.96;
-      margin-top: 3px;
+    .emre-exec-sub {
+      font-size: 10.5px;
+      font-weight: 600;
+      opacity: 0.84;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
     }
-    .emre-mobile-cta-call {
-      background: linear-gradient(135deg, #2563eb, #1d4ed8);
-      border: 1px solid rgba(147, 197, 253, 0.55);
-    }
-    .emre-mobile-cta-wa {
-      background: linear-gradient(135deg, #22c55e, #15803d);
-      border: 1px solid rgba(134, 239, 172, 0.55);
+    .emre-exec-ico {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
     }
   }
 </style>
-<div class="emre-mobile-cta-bar" role="region" aria-label="Hızlı İletişim">
-  <a class="emre-mobile-cta-call" href="tel:+905343503630">
-    <span>📞 Hemen Ara</span>
-    <span class="sub-num">0534 350 36 30</span>
+<nav class="emre-exec-dock" aria-label="Direct Contact">
+  <a class="emre-exec-btn emre-exec-call" href="tel:+905343503630">
+    <svg class="emre-exec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span class="emre-exec-txt">
+      <span class="emre-exec-title" data-dock-call>Direkt Ara</span>
+      <span class="emre-exec-sub">0534 350 36 30</span>
+    </span>
   </a>
-  <a class="emre-mobile-cta-wa" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20web%20siteniz%20%C3%BCzerinden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
-    <span>💬 WhatsApp</span>
-    <span class="sub-num">Hemen Mesaj At</span>
+  <a class="emre-exec-btn emre-exec-wa" href="https://wa.me/905343503630?text=Merhaba%20Emre%20Bey%2C%20web%20siteniz%20%C3%BCzerinden%20ula%C5%9F%C4%B1yorum.%20Proje%20g%C3%B6r%C3%BC%C5%9Fmesi%20yapmak%20istiyorum." target="_blank" rel="noopener">
+    <svg class="emre-exec-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.9 9.87zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span class="emre-exec-txt">
+      <span class="emre-exec-title">WhatsApp</span>
+      <span class="emre-exec-sub" data-dock-wa>Hızlı Görüşme</span>
+    </span>
   </a>
-</div>
+</nav>
+<script>
+  (function(){
+    function syncDockLang(){
+      var isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+      var c = document.querySelector('[data-dock-call]');
+      var w = document.querySelector('[data-dock-wa]');
+      if(c) c.textContent = isEn ? 'Direct Call' : 'Direkt Ara';
+      if(w) w.textContent = isEn ? 'VIP Inquiry' : 'Hızlı Görüşme';
+    }
+    syncDockLang();
+    new MutationObserver(syncDockLang).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+  })();
+</script>
 </body>
 </html>
