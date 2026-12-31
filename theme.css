@@ -229,88 +229,22 @@ section{padding:84px 0}
   .pcard{transition:none}
 }
 
-/* Static indigo folds keep the contrast rich without an animation or blur loop. */
-:root{
-  --night-surface:#0a0e27;
-  --night-title:#f8f7ff;
-  --night-copy:#c6cbe2;
-  --night-accent:#d6bdff;
-  --night-line:#919bce45;
-  --night-art:linear-gradient(90deg,#070a1eef 0%,#070a1ebd 42%,#070a1e55 100%),url("images/indigo-fold.svg");
-}
-.soft,#reklam,.form-section,.cta-band,.system-tile{
-  background-color:var(--night-surface);
-  background-image:var(--night-art);
-  background-size:cover;
-  background-position:center;
-  color:var(--night-copy);
-}
-.soft .sec-head h2,.soft .stepc h4,.soft .contact-info h3,.soft .contact-card h3,
-.cta-band h2,.system-tile h3{color:var(--night-title)}
-.soft .sec-head p,.soft .stepc p,.soft .contact-card p,.cta-band p,
-.system-tile .tile-copy p{color:var(--night-copy)}
-.soft .eyebrow,.soft .text-link,.system-tile .tile-kicker,.system-tile>.text-link{color:var(--night-accent)}
-.soft .text-link:hover,.system-tile>.text-link:hover{color:#f0e7ff}
-#reklam{background-position:70% top}
-.reach-panel{
-  background:#101631ed;
-  border:1px solid var(--night-line);
-  box-shadow:0 22px 60px #02051325;
-}
-.reach-copy .tile-kicker{color:var(--night-accent)}
-.reach-copy h3,.reach-grid h3{color:var(--night-title)}
-.reach-copy p,.reach-grid p{color:var(--night-copy)}
-.reach-grid p{font-size:14px}
-.reach-grid article{border-color:var(--night-line)}
-.service-index{color:#c5aff0}
-.journey-labels{color:#e0d0ff}
-.journey-labels i{color:#99a0c8}
-.channel-network{background:radial-gradient(ellipse,#4941b542,transparent 68%)}
-.network-ring{border-color:#9a9fe05e}
-.network-ring::before,.network-ring::after{background:#d1b7ff;border-color:#1b2041}
-.network-center{background:#f5f1ff;border-color:#d6ceee;box-shadow:0 8px 36px #aaa4ff1a}
-.network-center span{color:#65577e}
-.channel-node{background:#1a2144;border-color:#919bce55;color:#f0eafb;box-shadow:0 8px 22px #03071720}
-.channel-node svg{color:#c8a7ff}
-.system-tile{background-position:70% center;border:1px solid #737bb432}
-.system-tile .system-module{background:#20274c;border-color:#8996d044;color:#f0eaff}
-.system-tile .system-map::before{border-color:#a5a0df60}
-.system-tile .system-core{background:#f5f1ff;border-color:#ddd5ef;box-shadow:0 6px 30px #7774e12b}
-#surec{background-position:right 42%}
-.soft .stepc{border-color:var(--night-line)}
-.soft .stepc .num{color:#d2b6ff}
-.cta-band{background-position:75% center;border:1px solid #656da83b;box-shadow:0 18px 48px #151d4514}
-.soft .btn-primary,.cta-band .btn-primary{background:#ded1ff;border-color:#ded1ff;color:#25143e}
-.soft .btn-primary:hover,.cta-band .btn-primary:hover{background:#efe7ff;border-color:#efe7ff;color:#25143e}
-.cta-band .btn-light{background:#ffffff0c;border:1px solid #b3b8e158;color:#eee9ff}
-.cta-band .btn-light:hover{background:#ffffff19;color:#fff}
-#iletisim{background-position:70% center}
-.soft .contact-card{background:#141b3aed;border:1px solid var(--night-line);box-shadow:0 18px 42px #03071722}
-.soft .ci-row .ic{background:#22294c;color:#d6bdff;border:1px solid #929bd035}
-.soft .ci-row .t{color:#b1b9d6}
-.soft .ci-row .v{color:#f3f2ff}
-.soft a.ci-row:hover .v{color:#dac5ff}
-.form-section .trust{color:#d0d4e9}
-footer{background:#070b1d;color:#bec5dc;border-top:1px solid #7782b42e}
-footer .logo{color:#f7f6ff!important}
-footer h4{color:#f4f2fc}
-footer a:hover{color:#dfcaff}
-.foot-bottom{border-color:#7e89b833;color:#aeb8d3}
-@media(max-width:760px){
-  .soft,#reklam,.form-section,.cta-band{background-position:65% top}
-  .soft .stepc .num{background:#1b2243;border-color:#7d86ba80}
-  .soft .stepc:last-child{border-left-color:transparent}
-}
-@media(max-width:480px){
-  .soft,#reklam{background-size:auto 100%;background-repeat:no-repeat}
-  .reach-grid p{font-size:13px}
-  .reach-panel{background:#101631f5}
-}
-
-/* Native contact links: no chat widget, network requests or animation loop. */
-.ci-whatsapp .ic svg,
-.quick-contact svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-.soft .ci-whatsapp .ic{background:#133b32;color:#8be5b4;border-color:#8be5b43d}
+/* Cohesive bright Apple-white, soft pearl gray, and lavender visual system. */
+.soft,#reklam,.form-section{background:#f5f5f7;color:var(--body)}
+.cta-band{background:radial-gradient(ellipse at top,#e5d5f7 0%,transparent 72%),#f3edf9;border:1px solid #e5dcf3;box-shadow:0 16px 40px #2b174008;color:var(--body)}
+.cta-band h2{color:var(--ink)}
+.cta-band p{color:#5e5669}
+.cta-band .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.cta-band .btn-primary:hover{background:var(--accent-d);border-color:var(--accent-d);color:#fff}
+.cta-band .btn-light{background:#fff;border:1px solid #ddd4ec;color:var(--accent)}
+.cta-band .btn-light:hover{background:#faf7ff;color:var(--accent-d)}
+.soft .contact-card{background:#fff;border:1px solid #e6e5e9;box-shadow:0 14px 36px #2b174008}
+.soft .ci-whatsapp .ic{background:#e8f7ee;color:#126b3c;border:1px solid #cbead7}
+footer{background:#f5f5f7;color:#515154;border-top:1px solid #e6e5e9}
+footer .logo{color:#1d1d1f!important}
+footer h4{color:#1d1d1f}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-color:#dedde2;color:#6e6e73}
 .quick-contact{position:fixed;right:24px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:45;display:flex;gap:6px;padding:6px;border:1px solid #e5e3ec;border-radius:24px;background:#fffffff8;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 10px 36px #080b2226;transition:transform .2s,opacity .2s}
 .quick-contact a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:17px;font-size:13px;font-weight:600;white-space:nowrap;touch-action:manipulation;text-decoration:none;transition:background-color .2s,transform .2s,box-shadow .2s}
 .quick-contact a:hover{transform:translateY(-1px)}
