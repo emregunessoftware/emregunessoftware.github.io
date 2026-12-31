@@ -1442,5 +1442,69 @@
     ecoSchedule();
     if (new URLSearchParams(window.location.search).get('lang') === 'tr') applyLang('tr');
   </script>
+
+<!-- EMRE_MOBILE_BIG_CTA_BAR -->
+<style>
+  .emre-mobile-cta-bar {
+    display: none;
+  }
+  @media (max-width: 820px) {
+    body { padding-bottom: 92px !important; }
+    .emre-mobile-cta-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 99999;
+      padding: 10px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+      background: rgba(9, 13, 22, 0.97);
+      border-top: 2px solid rgba(56, 189, 248, 0.45);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.65);
+    }
+    .emre-mobile-cta-bar a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 60px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.15;
+      text-decoration: none;
+      color: #ffffff !important;
+      letter-spacing: -0.01em;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+    .emre-mobile-cta-bar a .sub-num {
+      font-size: 12.5px;
+      font-weight: 700;
+      opacity: 0.96;
+      margin-top: 3px;
+    }
+    .emre-mobile-cta-call {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border: 1px solid rgba(147, 197, 253, 0.55);
+    }
+    .emre-mobile-cta-wa {
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      border: 1px solid rgba(134, 239, 172, 0.55);
+    }
+  }
+</style>
+<div class="emre-mobile-cta-bar" role="region" aria-label="Hızlı İletişim">
+  <a class="emre-mobile-cta-call" href="tel:+905343503630">
+    <span>📞 Hemen Ara</span>
+    <span class="sub-num">0534 350 36 30</span>
+  </a>
+  <a class="emre-mobile-cta-wa" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20web%20siteniz%20%C3%BCzerinden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+    <span>💬 WhatsApp</span>
+    <span class="sub-num">Hemen Mesaj At</span>
+  </a>
+</div>
 </body>
 </html>
