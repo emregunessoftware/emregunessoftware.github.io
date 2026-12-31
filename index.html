@@ -197,20 +197,18 @@
   }
 </style>
 <link rel="icon" href="images/emre-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="hero.css">
-<link rel="stylesheet" href="theme.css?v=20270101">
-<link rel="stylesheet" href="content-pages.css">
-<link rel="stylesheet" href="portfolio.css">
-<link rel="stylesheet" href="experience.css">
-<link rel="stylesheet" href="micro-slats.css">
-<link rel="stylesheet" href="welcome-modal.css">
-<script src="lang-auto.js" defer></script>
-<script src="hero.js" defer></script>
-<script src="micro-slats.js" defer></script>
-<script src="navigation.js" defer></script>
-<script src="portfolio.js" defer></script>
-<script src="experience.js" defer></script>
-<script src="welcome-modal.js" defer></script>
+<link rel="stylesheet" href="hero.css?v=20270102">
+<link rel="stylesheet" href="theme.css?v=20270102">
+<link rel="stylesheet" href="content-pages.css?v=20270102">
+<link rel="stylesheet" href="portfolio.css?v=20270102">
+<link rel="stylesheet" href="experience.css?v=20270102">
+<link rel="stylesheet" href="welcome-modal.css?v=20270102">
+<script src="lang-auto.js?v=20270102" defer></script>
+<script src="hero.js?v=20270102" defer></script>
+<script src="navigation.js?v=20270102" defer></script>
+<script src="portfolio.js?v=20270102" defer></script>
+<script src="experience.js?v=20270102" defer></script>
+<script src="welcome-modal.js?v=20270102" defer></script>
 <noscript><style>.work-toolbar,.work-footer,.work-select{display:none}.work-track{flex-wrap:wrap;overflow:visible;justify-content:center}.work-card{max-width:100%}</style></noscript>
 </head>
 <body>
@@ -229,7 +227,8 @@
       <li><a href="#iletisim" data-tr="İletişim" data-en="Contact">İletişim</a></li>
     </ul></nav>
     <div class="nav-cta">
-      <div class="language-switch" role="group" aria-label="Dil seçimi"><a href="?lang=tr" data-language="tr" lang="tr" hreflang="tr" aria-current="true">TR</a><a href="?lang=en" data-language="en" lang="en" hreflang="en" aria-current="false">EN</a></div>
+      <button type="button" id="lang-toggle-btn" class="lang-pill-btn" data-next-lang="en" aria-label="Switch to English">🇬🇧 English</button>
+      <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-pressed="false" aria-label="Koyu tema / Dark mode">🌙</button>
       <a href="teklif-formu.html" class="btn btn-primary" data-tr="Proje Talebi" data-en="Start a Project">Proje Talebi</a>
       <button class="burger" type="button" aria-label="Menüyü aç" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
@@ -243,7 +242,7 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <span class="proof" data-tr="Yazılım Geliştirici &amp; Dijital Reklam Uzmanı" data-en="Software Developer &amp; Digital Advertising Specialist">Yazılım Geliştirici &amp; Dijital Reklam Uzmanı</span>
-          <h1 data-tr-html="Markanızı büyüten.<br><em>İşinize özel sistemler.</em>" data-en-html="Software, ads &amp; AI.<br><em>Built for your growth.</em>">Markanızı büyüten.<br><em>İşinize özel sistemler.</em></h1>
+          <h1 data-tr-html="Markanızı büyüten,<br><em>işinize özel sistemler.</em>" data-en-html="Software, ads &amp; AI<br><em>built for your growth.</em>">Markanızı büyüten,<br><em>işinize özel sistemler.</em></h1>
           <p class="lead" data-tr-html="İşletmenize her gün doğrudan müşteri getiren web sitesi, mobil uygulama,<br>dijital reklam ve yapay zeka çözümleri." data-en-html="Commercial websites, mobile apps, Google &amp; Meta advertising,<br>and AI automation built to bring real customers every day.">İşletmenize her gün doğrudan müşteri getiren web sitesi, mobil uygulama,<br>dijital reklam ve yapay zeka çözümleri.</p>
           <div class="hero-actions">
             <a href="teklif-formu.html" class="btn btn-primary" data-tr="Projenizi Konuşalım ↗" data-en="Let’s Talk About Your Project ↗">Projenizi Konuşalım ↗</a>
@@ -264,7 +263,7 @@
             <article class="device device-maps" data-channel="maps" aria-label="Google Haritalar örnek ekranı"><div class="phone-hardware"><div class="phone-status"><span>9:41</span><i class="dynamic-island"></i><span class="status-signals">▮▮▮ ▰</span></div><div class="phone-content screen-maps"><img width="600" height="1148" class="real-maps-screen" src="images/hero-maps-gunes-klima.webp" alt="Güneş Klima Google Haritalar işletme profili" decoding="async" draggable="false"></div><div class="home-indicator"></div></div></article>
             <article class="device device-app" data-channel="app" aria-label="Tiny Arcade Google Play mobil oyunu"><div class="phone-hardware"><div class="phone-status"><span>9:41</span><i class="dynamic-island"></i><span class="status-signals">▮▮▮ ▰</span></div><div class="phone-content screen-maps"><img width="600" height="1146" class="real-maps-screen" src="images/hero-mobile-tinyarcade.jpg" alt="Tiny Arcade 3MB 13 Oyun Google Play gerçek ekran görüntüsü" loading="eager" decoding="async" draggable="false" fetchpriority="low"></div><div class="home-indicator"></div></div></article>
             <article class="device device-web" data-channel="web" aria-label="Web Sitesi örnek ekranı"><div class="phone-hardware"><div class="phone-status"><span>9:41</span><i class="dynamic-island"></i><span class="status-signals">▮▮▮ ▰</span></div><div class="phone-content screen-web"><div class="mobile-url">⌑ &nbsp; alanyaklimatemizligi.com <span>↻</span></div><img width="600" height="1146" class="real-web-screen" src="images/hero-web-klima-mobile.webp" alt="Alanya Klima Temizliği mobil ekran görüntüsü" loading="eager" decoding="async" draggable="false" fetchpriority="low"></div><div class="home-indicator"></div></div></article>
-            <div class="ecosystem-stamp" aria-hidden="true"><span>✦</span> TASARIM + YAZILIM + REKLAM</div>
+            <div class="ecosystem-stamp" aria-hidden="true"><span>✦</span> <b data-tr="TASARIM + YAZILIM + REKLAM" data-en="DESIGN + SOFTWARE + ADS" style="font-weight:500">TASARIM + YAZILIM + REKLAM</b></div>
           </div>
           <div class="service-selector" role="group" aria-label="Dijital hizmetleri keşfedin"><button type="button" data-service="web" aria-pressed="false" data-tr="Web" data-en="Web">Web</button><button type="button" data-service="app" aria-pressed="false" data-tr="Mobil" data-en="Mobile">Mobil</button><button type="button" data-service="instagram" aria-pressed="true" data-tr="Instagram" data-en="Instagram">Instagram</button><button type="button" data-service="whatsapp" aria-pressed="false" data-tr="WhatsApp" data-en="WhatsApp">WhatsApp</button><button type="button" data-service="maps" aria-pressed="false" data-tr="Haritalar" data-en="Maps">Haritalar</button></div>
           <div class="service-caption"><span class="service-line"></span><p id="service-description" aria-live="polite">Instagram’da görünür olun, reklamlarla doğru kitleye ulaşın.</p></div>
@@ -280,7 +279,7 @@
       <div class="qsb-header">
         <span class="qsb-pill" data-tr="Fikrinizi Paylaşın" data-en="Share Your Goal">Fikrinizi Paylaşın</span>
         <h2 class="qsb-title" data-tr="İşletmenizin reklamına veya web sitesine mi ihtiyacı var?" data-en="Choose your focus area and let’s plan it together">İşletmenizin reklamına veya web sitesine mi ihtiyacı var?</h2>
-        <p class="qsb-subtitle" data-tr="İlgilendiğiniz alanı seçip doğrudan WhatsApp üzerinden ön görüşme başlatabilirsiniz." data-en="Select a service below to start a direct consultation on WhatsApp.">İlgilendiğiniz alanı seçip doğrudan WhatsApp üzerinden ön görüşme başlatabilirsiniz.</p>
+        <p class="qsb-subtitle" data-tr="İlgilendiğiniz alanı seçip 1 dakikada proje talebi oluşturabilirsiniz." data-en="Select a service below to create your project brief in 60 seconds.">İlgilendiğiniz alanı seçip 1 dakikada proje talebi oluşturabilirsiniz.</p>
       </div>
       <div class="qsb-grid">
         <a class="qsb-card" href="teklif-formu.html?services=reklam&amp;step=2">
@@ -357,7 +356,7 @@
           <div class="tile-copy">
             <span class="tile-kicker" data-tr="Web &amp; Mobil" data-en="Web &amp; Mobile">Web &amp; Mobil</span>
             <h3 data-tr-html="Her ekranda.<br>Aynı özen." data-en-html="Every screen.<br>Same precision.">Her ekranda.<br>Aynı özen.</h3>
-            <p data-tr="Hızlı web siteleri, çok dilli kurumsal vitrinler ve mobil uygulamalar. Kolay kullanılan, doğrudan aratan deneyimler." data-en="Fast websites, multilingual storefronts, and mobile experiences designed to convert visitors into calls.">Hızlı web siteleri, çok dilli kurumsal vitrinler ve mobil uygulamalar. Kolay kullanılan, doğrudan aratan deneyimler.</p>
+            <p data-tr="Hızlı web siteleri, çok dilli kurumsal vitrinler ve mobil uygulamalar. Kolay kullanılan, doğrudan müşteri araması getiren deneyimler." data-en="Fast websites, multilingual storefronts, and mobile experiences designed to convert visitors into calls.">Hızlı web siteleri, çok dilli kurumsal vitrinler ve mobil uygulamalar. Kolay kullanılan, doğrudan müşteri araması getiren deneyimler.</p>
           </div>
           <button type="button" class="web-product">
             <span class="product-browser">
@@ -469,7 +468,7 @@
             <span class="setup-cta" data-tr="Kapsamı Konuşalım ↗" data-en="Discuss Scope ↗">Kapsamı Konuşalım ↗</span>
           </a>
           <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20turizm%20ve%20konaklama%20dijital%20pazarlama%20%28Airbnb%2FBooking%2FAds%29%20hakk%C4%B1nda%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme%20yapmak%20istiyorum." target="_blank" rel="noopener noreferrer">
-            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg></span><h3 data-tr="Turizm, Airbnb &amp; Booking Dijital" data-en="Hospitality &amp; Booking Digital">Turizm, Airbnb &amp; Booking Dijital</h3><p data-tr="Otel, villa, spa ve turizm işletmeleri için Airbnb, Booking.com, çok dilli site ve uluslararası reklam." data-en="Multilingual web &amp; digital visibility management across Airbnb, Booking.com &amp; Google Ads.">Otel, villa, spa ve turizm işletmeleri için Airbnb, Booking.com, çok dilli site ve uluslararası reklam.</p></div>
+            <div><span class="setup-ic"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg></span><h3 data-tr="Turizm, Airbnb &amp; Booking Pazarlama" data-en="Hospitality &amp; Booking Digital">Turizm, Airbnb &amp; Booking Pazarlama</h3><p data-tr="Otel, villa, spa ve turizm işletmeleri için Airbnb, Booking.com, çok dilli site ve uluslararası reklam." data-en="Multilingual web &amp; digital visibility management across Airbnb, Booking.com &amp; Google Ads.">Otel, villa, spa ve turizm işletmeleri için Airbnb, Booking.com, çok dilli site ve uluslararası reklam.</p></div>
             <span class="setup-cta" data-tr="Kapsamı Konuşalım ↗" data-en="Discuss Scope ↗">Kapsamı Konuşalım ↗</span>
           </a>
           <a class="setup-card" href="https://wa.me/905343503630?text=Merhaba%20Emre%2C%20i%C5%9Fletmem%20i%C3%A7in%20%C3%BCcretsiz%20dijital%20%C3%B6n%20analiz%20konu%C5%9Fmak%20istiyorum." target="_blank" rel="noopener noreferrer">
@@ -571,7 +570,7 @@
       <article class="work-card work-alanya" data-category="web" aria-labelledby="work-title-alanya">
         <button type="button" class="work-select" aria-pressed="false" aria-label="Alanya Ev Temizlik projesini öne çıkar"></button>
         <div class="work-media">
-          <div class="work-browser"><div class="work-chrome" aria-hidden="true"><span class="work-dots"><i></i><i></i><i></i></span><span class="work-domain">alanyaevtemizlik.com.tr/en</span><svg class="work-lock" viewBox="0 0 12 12"><rect x="2" y="5" width="8" height="6" rx="1"/><path d="M4 5V3a2 2 0 0 1 4 0v2"/></svg></div><img src="images/projects/alanya-compact.webp" srcset="images/projects/alanya-compact.webp 720w, images/projects/alanya-desktop.webp 1280w" sizes="(max-width: 700px) calc(100vw - 94px), 500px" width="1280" height="860" loading="lazy" decoding="async" fetchpriority="low" draggable="false" alt="Alanya Ev Temizlik sitesinin gerçek ekran görüntüsü"></div>
+          <div class="work-browser"><div class="work-chrome" aria-hidden="true"><span class="work-dots"><i></i><i></i><i></i></span><span class="work-domain">alanyaevtemizlik.com.tr</span><svg class="work-lock" viewBox="0 0 12 12"><rect x="2" y="5" width="8" height="6" rx="1"/><path d="M4 5V3a2 2 0 0 1 4 0v2"/></svg></div><img src="images/projects/alanya-compact.webp" srcset="images/projects/alanya-compact.webp 720w, images/projects/alanya-desktop.webp 1280w" sizes="(max-width: 700px) calc(100vw - 94px), 500px" width="1280" height="860" loading="lazy" decoding="async" fetchpriority="low" draggable="false" alt="Alanya Ev Temizlik sitesinin gerçek ekran görüntüsü"></div>
         </div>
         <div class="work-content">
           <div class="work-meta"><span class="work-category" data-tr="Çok dilli hizmet sitesi" data-en="Multilingual service site">Çok dilli hizmet sitesi</span><span class="work-number" aria-hidden="true">06 / 06</span></div>
@@ -629,7 +628,7 @@
         <article class="software-preview-card">
           <p class="software-kind" data-tr="Google Play · Yayında" data-en="Google Play · Live">Google Play · Yayında</p>
           <h3><a href="https://play.google.com/store/apps/details?id=com.temel.tinyarcade" target="_blank" rel="noopener noreferrer">Tiny Arcade — 3MB 13 Games</a></h3>
-          <p data-tr="Sadece 3 MB boyutta 13 farklı mini oyunu tek pakette sunan, ultra hafif ve yüksek performanslı Android mobil oyunu." data-en="13 arcade mini-games packed into an ultra-lightweight 3 MB Android app engineered for instant play.">Sadece 3 MB boyutta 13 farklı mini oyunu tek pakette sunan, ultra hafif ve yüksek performanslı Android mobil oyunu.</p>
+          <p data-tr="Sadece 3 MB boyutunda 13 farklı mini oyunu tek pakette sunan, ultra hafif ve yüksek performanslı Android mobil oyunu." data-en="13 arcade mini-games packed into an ultra-lightweight 3 MB Android app engineered for instant play.">Sadece 3 MB boyutunda 13 farklı mini oyunu tek pakette sunan, ultra hafif ve yüksek performanslı Android mobil oyunu.</p>
           <a class="software-preview-link" href="https://play.google.com/store/apps/details?id=com.temel.tinyarcade" target="_blank" rel="noopener noreferrer" data-tr="Google Play’de aç ↗" data-en="Open on Google Play ↗">Google Play’de aç ↗</a>
         </article>
         <article class="software-preview-card">
@@ -652,7 +651,7 @@
         </article>
         <article class="software-preview-card">
           <p class="software-kind" data-tr="Yapay Zeka · İşletme Otomasyonu" data-en="AI · Business Automation">Yapay Zeka · İşletme Otomasyonu</p>
-          <h3><a href="teklif-formu.html?services=isletme" data-tr="AI Reklam Videosu &amp; 7/24 DM/WhatsApp Bot" data-en="AI Ad Videos &amp; 24/7 DM/WhatsApp Bot">AI Reklam Videosu &amp; 7/24 DM/WhatsApp Bot</a></h3>
+          <h3><a href="teklif-formu.html?services=isletme" data-tr="AI Reklam Videosu &amp; 7/24 DM/WhatsApp Botu" data-en="AI Ad Videos &amp; 24/7 DM/WhatsApp Bot">AI Reklam Videosu &amp; 7/24 DM/WhatsApp Botu</a></h3>
           <p data-tr="İşletmelere özel yapay zeka reklam videoları, WhatsApp otomatik not alma ve 7/24 müşteri mesaj karşılama otomasyonu." data-en="AI-generated ad creatives, WhatsApp note automation, and 24/7 instant customer lead qualification.">İşletmelere özel yapay zeka reklam videoları, WhatsApp otomatik not alma ve 7/24 müşteri mesaj karşılama otomasyonu.</p>
           <a class="software-preview-link" href="teklif-formu.html?services=isletme" data-tr="Otomasyon talep et" data-en="Request automation">Otomasyon talep et</a>
         </article>
@@ -867,7 +866,7 @@
         <li>Alanya, Antalya · Türkiye</li>
       </ul></div>
     </div>
-    <div class="area-strip"><strong data-tr="Hizmet Bölgeleri:" data-en="Service Areas:">Hizmet Bölgeleri:</strong> Alanya Merkez · Mahmutlar · Oba · Kestel · Tosmur · Konaklı · Avsallar · Gazipaşa · Antalya · İstanbul · Türkiye Geneli &amp; Global Remote</div>
+    <div class="area-strip"><strong data-tr="Hizmet Bölgeleri:" data-en="Service Areas:">Hizmet Bölgeleri:</strong> <span data-tr="Alanya Merkez · Mahmutlar · Oba · Kestel · Tosmur · Konaklı · Avsallar · Gazipaşa · Antalya · İstanbul · Türkiye Geneli &amp; Global Remote" data-en="Alanya · Mahmutlar · Oba · Kestel · Antalya · Istanbul · Nationwide Türkiye &amp; Worldwide Remote">Alanya Merkez · Mahmutlar · Oba · Kestel · Tosmur · Konaklı · Avsallar · Gazipaşa · Antalya · İstanbul · Türkiye Geneli &amp; Global Remote</span></div>
     <div class="foot-bottom">
       <span>© 2027 Emre Güneş Digital. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></span>
       <span data-tr="Yazılım · Tasarım · Yapay Zeka · Dijital Reklam" data-en="Software · Design · AI · Digital Advertising">Yazılım · Tasarım · Yapay Zeka · Dijital Reklam</span>

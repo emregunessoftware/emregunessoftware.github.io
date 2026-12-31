@@ -29,14 +29,17 @@
   };
 
   function showStep(n) {
+    if (!steps.length) return;
     cur = Math.max(1, Math.min(steps.length, n));
     steps.forEach(s => s.classList.toggle('active', Number(s.dataset.step) === cur));
-    bar.style.width = (cur / steps.length * 100) + '%';
-    progress.setAttribute('aria-valuenow', String(cur));
-    prevBtn.style.visibility = cur === 1 ? 'hidden' : 'visible';
-    nextBtn.textContent = cur === steps.length
-      ? (isEn() ? 'Prepare Request ✓' : 'Talebi Hazırla ✓')
-      : (isEn() ? 'Continue →' : 'Devam →');
+    if (bar) bar.style.width = (cur / steps.length * 100) + '%';
+    if (progress) progress.setAttribute('aria-valuenow', String(cur));
+    if (prevBtn) prevBtn.style.visibility = cur === 1 ? 'hidden' : 'visible';
+    if (nextBtn) {
+      nextBtn.textContent = cur === steps.length
+        ? (isEn() ? 'Prepare Request ✓' : 'Talebi Hazırla ✓')
+        : (isEn() ? 'Continue →' : 'Devam →');
+    }
     const h2 = steps[cur - 1]?.querySelector('h2');
     if (h2) h2.focus({ preventScroll: true });
   }
@@ -70,16 +73,17 @@
 
   function validateStep(n) {
     const step = steps[n - 1];
+    if (!step) return true;
     const err = step.querySelector('.err');
     let ok = true;
     if (n === 1) ok = Boolean(data.musteri_tipi);
     if (n === 2) ok = data.hizmetler.length > 0;
     if (n === 3) ok = Boolean(data.butce && data.zaman);
     if (n === 5) {
-      data.ad = document.getElementById('ad').value.trim();
-      data.email = document.getElementById('email').value.trim();
-      data.telefon = document.getElementById('telefon').value.trim();
-      data.sirket = document.getElementById('sirket').value.trim();
+      data.ad = (document.getElementById('ad')?.value || '').trim();
+      data.email = (document.getElementById('email')?.value || '').trim();
+      data.telefon = (document.getElementById('telefon')?.value || '').trim();
+      data.sirket = (document.getElementById('sirket')?.value || '').trim();
       ok = data.ad.length >= 2 && data.telefon.length >= 7;
     }
     if (err) err.style.display = ok ? 'none' : 'block';

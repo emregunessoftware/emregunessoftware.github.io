@@ -9,6 +9,7 @@
   const current = document.getElementById('work-current');
   const total = document.getElementById('work-total');
   const status = document.getElementById('work-status');
+  const countLabel = document.querySelector('.work-count-label');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let visible = cards;
   let active = 0;
@@ -75,6 +76,13 @@
     select(null);
     cards.forEach(card => { card.hidden = category !== 'all' && card.dataset.category !== category; });
     visible = cards.filter(card => !card.hidden);
+    if (countLabel) {
+      const isEn = document.documentElement.lang === 'en';
+      const n = String(visible.length).padStart(2, '0');
+      countLabel.textContent = isEn
+        ? `${n} live projects · Different industries, same craft.`
+        : `${n} canlı proje · Farklı sektörler, aynı özen.`;
+    }
     track.scrollTo({left: 0, behavior: 'instant'});
     updateNavigation();
     statusSource = {filter: button.textContent.trim()};
