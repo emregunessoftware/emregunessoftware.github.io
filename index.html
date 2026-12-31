@@ -44,6 +44,26 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Emre Güneş Digital",
+    "url": "https://emregunesdigital.com.tr/",
+    "image": "https://emregunesdigital.com.tr/images/emre-profile.jpg",
+    "telephone": "+905343503630",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Alanya",
+      "addressRegion": "Antalya",
+      "postalCode": "07450",
+      "addressCountry": "TR"
+    },
+    "areaServed": ["Alanya", "Mahmutlar", "Oba", "Kestel", "Tosmur", "Konaklı", "Avsallar", "Gazipaşa", "Antalya", "Türkiye"],
+    "openingHours": "Mo-Sa 09:00-20:00"
+  }
+  </script>
   <link rel="icon" type="image/jpeg" href="images/emre-profile.jpg?v=3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -613,7 +633,9 @@
   <!-- EMRE_EXECUTIVE_MOBILE_POLISH_V2 -->
   <style>
     /* High-contrast executive refinements (Lighthouse Accessibility 100) */
-    .impact-box .old { color: #364fc7 !important; }
+    .impact-box .old { color: #1e3a8a !important; opacity: 1 !important; }
+    footer, footer a { color: #334155 !important; opacity: 1 !important; }
+    [data-theme="dark"] footer, [data-theme="dark"] footer a { color: #cbd5e1 !important; }
     [data-theme="dark"] .impact-box .old { color: #93c5fd !important; }
     .pchrome .url { color: #475569 !important; }
     [data-theme="dark"] .pchrome .url { color: #cbd5e1 !important; }
@@ -700,7 +722,7 @@
       </ul>
       <div class="nav-cta">
         <button id="themeBtn" class="theme-btn" onclick="toggleTheme()" aria-label="Toggle Light/Dark">🌙 <span>Dark</span></button>
-        <button id="langBtn" class="lang-btn" onclick="toggleLang()" aria-label="Change language"><span class="lang-full">TR · Türkçe</span><span class="lang-short">TR</span></button>
+        <button id="langBtn" class="lang-btn" onclick="toggleLang()"><span class="lang-full">TR · Türkçe</span><span class="lang-short">TR</span></button>
         <a href="#contact" class="btn btn-primary desktop-only" style="padding:8px 16px;font-size:13.5px;" data-i18n="m_cta">Contact</a>
         <button class="burger" aria-label="Menu" onclick="document.getElementById('mobNav').classList.toggle('open')"><span></span><span></span><span></span></button>
       </div>
@@ -1202,6 +1224,30 @@
     </div>
   </section>
 
+
+    <!-- ALANYA_EXECUTIVE_LOCAL_SECTION -->
+    <section id="alanya-bolge" style="padding:56px 0;border-top:1px solid var(--line);background:var(--soft);">
+      <div class="wrap">
+        <div style="max-width:780px;margin-bottom:24px;">
+          <div style="font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#8a6500;margin-bottom:8px;" data-i18n="al_eye">ALANYA &amp; ANTALYA · YEREL BÜYÜME AĞI</div>
+          <h2 style="font-size:clamp(24px,3vw,34px);letter-spacing:-0.8px;margin-bottom:10px;" data-i18n="al_h">Alanya'daki Müteahhitler, Oteller ve Büyük İşletmeler İçin Birebir Dijital Çözümler</h2>
+          <p style="font-size:15px;color:var(--body);" data-i18n="al_p">Alanya Merkez'den Mahmutlar, Oba, Kestel, Konaklı, Avsallar ve Antalya'ya kadar inşaat, gayrimenkul, turizm, klinik ve hizmet işletmelerine yüz yüze destekle hızlı web siteleri, Google Haritalar ve yerli-yabancı alıcı getiren reklam sistemleri kuruyorum.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;">
+          <span style="padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);">Alanya Merkez</span>
+          <span style="padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);">Mahmutlar</span>
+          <span style="padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);">Oba &amp; Cikcilli</span>
+          <span style="padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);">Kestel &amp; Tosmur</span>
+          <span style="padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);">Konaklı &amp; Avsallar</span>
+          <span style="padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;color:var(--ink);">Gazipaşa &amp; Antalya</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="alanya-insaat-emlak-web-reklam.html" class="btn btn-primary" data-i18n="al_btn1">İnşaat &amp; Emlak Çözümleri →</a>
+          <a href="alanya-google-harita-ekleme.html" class="btn btn-ghost" data-i18n="al_btn2">Alanya Google Harita</a>
+          <a href="alanya-digital-marketing-en-ru.html" class="btn btn-ghost" data-i18n="al_btn3">EN / RU Alanya Services</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -1217,6 +1263,7 @@
         <a href="instagram-reklam-maliyeti-ne-kadar.html">Instagram Reklam Maliyeti</a> ·
         <a href="alanya-web-sitesi-kurma.html">Web Sitesi Kurma</a> ·
         <a href="alanya-isletme-reklam-musteri-bulma.html">Alanya Müşteri Bulma</a> ·
+        <a href="alanya-insaat-emlak-web-reklam.html">Alanya İnşaat &amp; Emlak</a> ·
         <a href="alanya-digital-marketing-en-ru.html">EN / RU Alanya Services</a>
       </div>
       <p class="foot-note" data-i18n="foot_note">
@@ -1433,7 +1480,8 @@
         ab_p2: "Actively participating in 2027 European scientific software conferences, startup summits, and EU youth mobility programs.",
         edu1: "Software & Technology Studies · Active Student · Alanya, Türkiye", edu2: "Software Engineering (Prior Coursework, 2023–2026 · Transferred to ALKÜ)",
         cta_h: "Ready to scale your digital presence or collaborate in 2027?", cta_p: "Reach out directly for Google Ads & Maps, Instagram advertising with AI video & chat, tourism & hospitality digital guidance, or 2027 European tech collaborations.",
-        cta_cv2: "📄 1-Page CV", foot_l: "© 2026 Emre Güneş · Software Developer & Digital Growth Portfolio",
+        cta_cv2: "📄 1-Page CV", al_eye: "ALANYA & ANTALYA · LOCAL EXECUTIVE NETWORK", al_h: "Direct Digital Systems for Contractors, Hotels & Growing Businesses in Alanya", al_p: "Serving Alanya Center, Mahmutlar, Oba, Kestel, Konakli, Avsallar, and Antalya with fast multilingual websites, Google Maps visibility, and local/international buyer advertising.", al_btn1: "Construction & Real Estate →", al_btn2: "Google Maps Setup", al_btn3: "EN / RU Alanya Services",
+        foot_l: "© 2027 Emre Güneş · Software Developer & Digital Growth Portfolio",
         foot_note: "*Note: Growth benchmarks (e.g., 20–30+ daily inquiries or up to 5x–10x revenue potential) reflect past project scenarios and target growth models; actual performance varies by sector, region, and ad budget. This website is the personal software & digital project portfolio of Emre Güneş; project scope is planned individually via direct consultation."
       },
       tr: {
@@ -1487,7 +1535,8 @@
         ab_p2: "2027 yılında Avrupa'daki bilimsel yazılım konferansları, girişimcilik zirveleri ve AB gençlik programlarında aktif yer alıyorum.",
         edu1: "Yazılım & Teknoloji Eğitimi · Aktif Öğrenci · Alanya, Türkiye", edu2: "Yazılım Mühendisliği (Önceki Dönemler, 2023–2026 · ALKÜ'ye Geçiş)",
         cta_h: "Tanışmak, dijital büyüme planlamak veya 2027'de birlikte üretmek ister misiniz?", cta_p: "Google Ads & Haritalar, yapay zeka video ve sohbetli Instagram reklamları, turizm/konaklama dijital rehberliği veya Avrupa teknoloji iş birlikleri için doğrudan ulaşın.",
-        cta_cv2: "📄 Tek Sayfa CV", foot_l: "© 2026 Emre Güneş · Yazılım Geliştirici & Dijital Büyüme Portfolyosu",
+        cta_cv2: "📄 Tek Sayfa CV", al_eye: "ALANYA & ANTALYA · YEREL BÜYÜME AĞI", al_h: "Alanya'daki Müteahhitler, Oteller ve Büyük İşletmeler İçin Birebir Dijital Çözümler", al_p: "Alanya Merkez'den Mahmutlar, Oba, Kestel, Konaklı, Avsallar ve Antalya'ya kadar inşaat, gayrimenkul, turizm, klinik ve hizmet işletmelerine yüz yüze destekle hızlı web siteleri, Google Haritalar ve yerli-yabancı alıcı getiren reklam sistemleri kuruyorum.", al_btn1: "İnşaat & Emlak Çözümleri →", al_btn2: "Alanya Google Harita", al_btn3: "EN / RU Alanya Hizmetleri",
+        foot_l: "© 2027 Emre Güneş · Yazılım Geliştirici & Dijital Büyüme Portfolyosu",
         foot_note: "*Not: Paylaşılan büyüme örnekleri (20–30+ günlük talep, 5–10x ciro potansiyeli vb.) geçmiş proje senaryolarına ve hedef büyüme modellerine dayanır; gerçek sonuçlar sektör, bölge ve reklam bütçesine göre değişiklik gösterir. Bu site Emre Güneş'in kişisel yazılım ve dijital proje portfolyosudur; çalışma kapsamı karşılıklı ön görüşmeyle planlanır."
       }
     };
