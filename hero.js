@@ -21,14 +21,14 @@
   const sourcesTR = {
     instagram: ['https://www.instagram.com/instagram/', '@instagram · Resmî profilin gerçek ekranı ↗'],
     web: ['https://alanyaklimatemizligi.com', 'Alanya Klima Temizliği · Gerçek proje ekranı ↗'],
-    app: ['https://play.google.com/store/apps/details?id=trendyol.com&hl=tr', 'Mobil Uygulama · Örnek arayüz görünümü ↗'],
+    app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3MB · 13 Oyun) · Google Play’de Yayında ↗'],
     whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Doğrudan müşteri iletişim akışı ↗'],
     maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Google Haritalar işletme profili ↗']
   };
   const sourcesEN = {
     instagram: ['https://www.instagram.com/instagram/', '@instagram · Real official profile preview ↗'],
     web: ['https://alanyaklimatemizligi.com', 'Alanya Klima · Live commercial web project ↗'],
-    app: ['https://play.google.com/store/apps/details?id=trendyol.com&hl=en', 'Mobile App · Interface showcase preview ↗'],
+    app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3MB · 13 Games) · Live on Google Play ↗'],
     whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Direct customer messaging flow ↗'],
     maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Live Google Maps business profile ↗']
   };
