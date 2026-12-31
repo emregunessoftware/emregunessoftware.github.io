@@ -1,0 +1,349 @@
+/* Cohesive, high-contrast Obsidian + Lavender Dark Mode — loaded LAST */
+html[data-theme="dark"] {
+  --ink: #f5f5f7;
+  --body: #cfd5e3;
+  --muted: #9aa4b8;
+  --line: #262e42;
+  --bg: #0b0f1c;
+  --soft: #111626;
+  --accent: #a67ef9;
+  --accent-d: #8b5cf6;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background: #0b0f1c !important;
+  color: #cfd5e3 !important;
+}
+
+html[data-theme="dark"] header {
+  background: rgba(11, 15, 28, 0.92) !important;
+  border-bottom: 1px solid #222a3d !important;
+}
+
+html[data-theme="dark"] .logo,
+html[data-theme="dark"] .brand-name,
+html[data-theme="dark"] .brand-name > span,
+html[data-theme="dark"] .menu a {
+  color: #f0f2f7 !important;
+}
+
+html[data-theme="dark"] .menu a:hover {
+  color: #c7a6ff !important;
+}
+
+html[data-theme="dark"] .menu.is-open {
+  background: rgba(11, 15, 28, 0.98) !important;
+  border-bottom-color: #262e42 !important;
+}
+
+html[data-theme="dark"] .burger span {
+  background: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] .lang-pill-btn,
+html[data-theme="dark"] .theme-toggle-btn,
+html[data-theme="dark"] .back-home-pill {
+  background: #171e33 !important;
+  border: 1px solid #2e3854 !important;
+  color: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] .lang-pill-btn:hover,
+html[data-theme="dark"] .theme-toggle-btn:hover,
+html[data-theme="dark"] .back-home-pill:hover {
+  background: #232c47 !important;
+  border-color: #a67ef9 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .hero {
+  background: radial-gradient(ellipse 80% 50% at 50% 65%, rgba(124, 77, 255, 0.18), transparent 78%), #0b0f1c !important;
+  border-bottom-color: #1f273b !important;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .sec-head h2,
+html[data-theme="dark"] .qsb-title,
+html[data-theme="dark"] .qsb-name,
+html[data-theme="dark"] .work-heading h2,
+html[data-theme="dark"] .work-card h3,
+html[data-theme="dark"] .software-preview-card h3,
+html[data-theme="dark"] .software-preview-card h3 a,
+html[data-theme="dark"] .detail-card h3,
+html[data-theme="dark"] .detail-card h3 a,
+html[data-theme="dark"] .setup-card h3,
+html[data-theme="dark"] .why-item h3,
+html[data-theme="dark"] .stepc h3,
+html[data-theme="dark"] .contact-card h3,
+html[data-theme="dark"] .about-identity-body strong,
+html[data-theme="dark"] .faq-list summary,
+html[data-theme="dark"] details summary,
+html[data-theme="dark"] .hero .stat .n,
+html[data-theme="dark"] .ci-row .v,
+html[data-theme="dark"] .work-position b,
+html[data-theme="dark"] .edu-item strong,
+html[data-theme="dark"] .area-strip strong {
+  color: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] p,
+html[data-theme="dark"] .hero p.lead,
+html[data-theme="dark"] .sec-head p,
+html[data-theme="dark"] .qsb-subtitle,
+html[data-theme="dark"] .qsb-desc,
+html[data-theme="dark"] .tile-copy p,
+html[data-theme="dark"] .compact-tile p,
+html[data-theme="dark"] .reach-copy p,
+html[data-theme="dark"] .reach-grid p,
+html[data-theme="dark"] .setup-card p,
+html[data-theme="dark"] .work-intro,
+html[data-theme="dark"] .work-card p,
+html[data-theme="dark"] .work-guidance,
+html[data-theme="dark"] .work-invitation span,
+html[data-theme="dark"] .work-count-label,
+html[data-theme="dark"] .software-preview-card p,
+html[data-theme="dark"] .detail-card p,
+html[data-theme="dark"] .stepc p,
+html[data-theme="dark"] .why-item p,
+html[data-theme="dark"] .faq-list p,
+html[data-theme="dark"] details p,
+html[data-theme="dark"] .about-identity-body small,
+html[data-theme="dark"] .edu-item small,
+html[data-theme="dark"] .service-caption p,
+html[data-theme="dark"] .ci-row .t,
+html[data-theme="dark"] .hero .stat .l,
+html[data-theme="dark"] .area-strip {
+  color: #c2c9d8 !important;
+}
+
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .tile-kicker,
+html[data-theme="dark"] .work-kicker,
+html[data-theme="dark"] .software-kind,
+html[data-theme="dark"] .service-index,
+html[data-theme="dark"] .stepc .num,
+html[data-theme="dark"] .text-link,
+html[data-theme="dark"] .setup-cta,
+html[data-theme="dark"] .qsb-cta,
+html[data-theme="dark"] .software-preview-link,
+html[data-theme="dark"] .work-invitation a,
+html[data-theme="dark"] .work-link,
+html[data-theme="dark"] .work-category,
+html[data-theme="dark"] .btn-ghost,
+html[data-theme="dark"] .about-tel,
+html[data-theme="dark"] .demo-note a {
+  color: #c7a6ff !important;
+}
+
+html[data-theme="dark"] .soft,
+html[data-theme="dark"] #reklam,
+html[data-theme="dark"] #islerimiz,
+html[data-theme="dark"] .work-section,
+html[data-theme="dark"] .quick-services-bar,
+html[data-theme="dark"] .software-showcase,
+html[data-theme="dark"] .form-section,
+html[data-theme="dark"] .page-head,
+html[data-theme="dark"] .detail-hero {
+  background: #101524 !important;
+  border-color: #222a3d !important;
+}
+
+html[data-theme="dark"] #hizmetler,
+html[data-theme="dark"] #sektorler,
+html[data-theme="dark"] #hakkimizda,
+html[data-theme="dark"] #neden,
+html[data-theme="dark"] #sss {
+  background: #0b0f1c !important;
+}
+
+html[data-theme="dark"] .qsb-card,
+html[data-theme="dark"] .service-tile,
+html[data-theme="dark"] .compact-tile,
+html[data-theme="dark"] .reach-panel,
+html[data-theme="dark"] .setup-card,
+html[data-theme="dark"] .work-card,
+html[data-theme="dark"] .software-preview-card,
+html[data-theme="dark"] .detail-card,
+html[data-theme="dark"] .why-item,
+html[data-theme="dark"] .contact-card,
+html[data-theme="dark"] .about-identity,
+html[data-theme="dark"] .faq-list details,
+html[data-theme="dark"] .edu-item,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .demo-panel,
+html[data-theme="dark"] .steps li {
+  background: #151c30 !important;
+  border: 1px solid #26304a !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+html[data-theme="dark"] .web-tile {
+  background: linear-gradient(145deg, #151c30 45%, #1d1936) !important;
+}
+
+html[data-theme="dark"] .system-tile {
+  background: radial-gradient(ellipse at 100% 0, rgba(139, 92, 246, 0.22), transparent 65%), #151c30 !important;
+}
+
+html[data-theme="dark"] .system-module,
+html[data-theme="dark"] .system-core,
+html[data-theme="dark"] .channel-node,
+html[data-theme="dark"] .network-center,
+html[data-theme="dark"] .showcase-autoplay,
+html[data-theme="dark"] .work-arrow,
+html[data-theme="dark"] .work-filters button,
+html[data-theme="dark"] .work-detail,
+html[data-theme="dark"] .work-tags span,
+html[data-theme="dark"] .service-reading a,
+html[data-theme="dark"] .content-links a,
+html[data-theme="dark"] .qsb-pill,
+html[data-theme="dark"] .qsb-icon,
+html[data-theme="dark"] .compact-icon,
+html[data-theme="dark"] .setup-ic,
+html[data-theme="dark"] .why-item .chk,
+html[data-theme="dark"] .ci-row .ic,
+html[data-theme="dark"] .skills-row span,
+html[data-theme="dark"] .areas span,
+html[data-theme="dark"] .badge {
+  background: #1d243b !important;
+  border-color: #303b5c !important;
+  color: #d7c0ff !important;
+}
+
+html[data-theme="dark"] .work-filters button[aria-pressed="true"],
+html[data-theme="dark"] .service-selector button[aria-pressed="true"] {
+  background: #7c4dff !important;
+  color: #ffffff !important;
+  border-color: #7c4dff !important;
+}
+
+html[data-theme="dark"] .service-selector {
+  background: #161d31 !important;
+  border-color: #29334f !important;
+}
+
+html[data-theme="dark"] .service-selector button {
+  color: #c2c9d8 !important;
+}
+
+html[data-theme="dark"] .work-media {
+  background: #1b233a !important;
+}
+
+html[data-theme="dark"] .work-heading h2 span {
+  color: #9aa4b8 !important;
+}
+
+html[data-theme="dark"] .hero .stats,
+html[data-theme="dark"] .hero .stat + .stat,
+html[data-theme="dark"] .reach-grid article,
+html[data-theme="dark"] .stepc,
+html[data-theme="dark"] .work-footer,
+html[data-theme="dark"] .work-invitation {
+  border-color: #26304a !important;
+}
+
+html[data-theme="dark"] .cta-band,
+html[data-theme="dark"] .cta-box {
+  background: radial-gradient(ellipse at top, rgba(124, 77, 255, 0.28) 0%, transparent 72%), #151c30 !important;
+  border: 1px solid #30395c !important;
+}
+
+html[data-theme="dark"] .cta-band .btn-light {
+  background: #1f2740 !important;
+  border-color: #394466 !important;
+  color: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] .ci-whatsapp .ic {
+  background: #11362a !important;
+  color: #7ae3ad !important;
+  border-color: #1f5c45 !important;
+}
+
+html[data-theme="dark"] footer {
+  background: #080b15 !important;
+  color: #a6b0c4 !important;
+  border-top: 1px solid #1d2438 !important;
+}
+
+html[data-theme="dark"] footer h4,
+html[data-theme="dark"] footer .logo {
+  color: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] .area-strip,
+html[data-theme="dark"] .foot-bottom {
+  border-color: #1d2438 !important;
+}
+
+html[data-theme="dark"] .quick-contact {
+  background: rgba(16, 21, 36, 0.96) !important;
+  border-color: #2a3450 !important;
+}
+
+html[data-theme="dark"] .quick-contact-whatsapp {
+  background: #12382b !important;
+  color: #8be5b4 !important;
+}
+
+html[data-theme="dark"] .quick-contact-call {
+  background: #231d3d !important;
+  color: #d7c0ff !important;
+}
+
+html[data-theme="dark"] .welcome-dialog-inner,
+html[data-theme="dark"] .project-dialog,
+html[data-theme="dark"] .photo-lightbox-card {
+  background: #13192b !important;
+  color: #cfd5e3 !important;
+  border: 1px solid #2b3552 !important;
+}
+
+html[data-theme="dark"] .welcome-service-card {
+  background: #1a2238 !important;
+  border-color: #2d3857 !important;
+}
+
+html[data-theme="dark"] .welcome-title,
+html[data-theme="dark"] .welcome-service-name,
+html[data-theme="dark"] .photo-lightbox-cap {
+  color: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] .welcome-subtitle,
+html[data-theme="dark"] .welcome-service-desc,
+html[data-theme="dark"] .photo-lightbox-sub {
+  color: #b8c1d4 !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  background: #0f1424 !important;
+  color: #f5f5f7 !important;
+  border-color: #2e3854 !important;
+}
+
+html[data-theme="dark"] .opt {
+  background: #111626 !important;
+  border-color: #2b3552 !important;
+}
+
+html[data-theme="dark"] .opt.sel {
+  background: #221b3d !important;
+  border-color: #a67ef9 !important;
+}
+
+html[data-theme="dark"] .opt .t {
+  color: #f5f5f7 !important;
+}
+
+html[data-theme="dark"] .opt .d {
+  color: #a6b0c4 !important;
+}
