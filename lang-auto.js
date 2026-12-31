@@ -34,7 +34,7 @@
     const langBtn = document.getElementById('lang-toggle-btn');
     if (langBtn) {
       langBtn.textContent = lang === 'en' ? 'TR · Türkçe' : 'EN · English';
-      langBtn.setAttribute('aria-label', lang === 'en' ? 'Türkçe diline geç' : 'Switch to English');
+      langBtn.removeAttribute('aria-label');
       langBtn.dataset.nextLang = lang === 'en' ? 'tr' : 'en';
     }
     document.title = lang === 'en'
