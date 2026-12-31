@@ -79,5 +79,19 @@
         applyTheme(cur, true);
       });
     }
+
+    // Zoomable profile photo lightbox
+    const lightbox = document.getElementById('photo-lightbox');
+    if (lightbox) {
+      const closeBtn = lightbox.querySelector('.photo-lightbox-close');
+      const openBox = () => lightbox.classList.add('is-open');
+      const closeBox = () => lightbox.classList.remove('is-open');
+      document.querySelectorAll('.avatar-zoom-trigger').forEach(el => {
+        el.addEventListener('click', e => { e.preventDefault(); openBox(); });
+      });
+      if (closeBtn) closeBtn.addEventListener('click', closeBox);
+      lightbox.addEventListener('click', e => { if (e.target === lightbox) closeBox(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBox(); });
+    }
   });
 })();
