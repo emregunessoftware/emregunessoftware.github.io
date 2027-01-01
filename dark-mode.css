@@ -172,7 +172,6 @@ html[data-theme="dark"] .detail-card,
 html[data-theme="dark"] .why-item,
 html[data-theme="dark"] .contact-card,
 html[data-theme="dark"] .about-identity,
-html[data-theme="dark"] .faq-list details,
 html[data-theme="dark"] .edu-item,
 html[data-theme="dark"] .card,
 html[data-theme="dark"] .demo-panel,
@@ -180,6 +179,38 @@ html[data-theme="dark"] .steps li {
   background: #151c30 !important;
   border: 1px solid #26304a !important;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+html[data-theme="dark"] .faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+html[data-theme="dark"] .faq-list details {
+  background: #151c30 !important;
+  border: 1px solid #26304a !important;
+  border-radius: 16px !important;
+  padding: 0 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22) !important;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+html[data-theme="dark"] .faq-list details:hover,
+html[data-theme="dark"] .faq-list details[open] {
+  border-color: #3f4d78 !important;
+  background: #192138 !important;
+}
+
+html[data-theme="dark"] .faq-list summary {
+  padding: 20px 26px !important;
+  margin: 0 !important;
+}
+
+html[data-theme="dark"] .faq-list details p {
+  padding: 0 26px 22px !important;
+  margin: 0 !important;
+  line-height: 1.7;
 }
 
 html[data-theme="dark"] .web-tile {
