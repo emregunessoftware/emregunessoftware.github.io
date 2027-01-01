@@ -18,14 +18,29 @@
   let suppressClick = false;
   let statusSource = null;
 
+  const getLang = () => ['tr', 'en', 'ru'].includes(document.documentElement.lang) ? document.documentElement.lang : 'en';
+
   const announce = () => {
     if (!statusSource || !status) return;
-    const isEn = document.documentElement.lang === 'en';
-    status.textContent = statusSource.card
-      ? statusSource.card + (isEn ? ' selected.' : ' seçildi.')
-      : statusSource.filter + ': ' + visible.length + (isEn ? ' projects.' : ' proje.');
+    const l = getLang();
+    if (statusSource.card) {
+      status.textContent = statusSource.card + (l === 'ru' ? ' — выбрано.' : l === 'en' ? ' selected.' : ' seçildi.');
+    } else {
+      status.textContent = statusSource.filter + ': ' + visible.length + (l === 'ru' ? ' проектов.' : l === 'en' ? ' projects.' : ' proje.');
+    }
   };
-  document.addEventListener('languagechange', announce);
+  document.addEventListener('languagechange', () => {
+    announce();
+    if (countLabel) {
+      const l = getLang();
+      const n = String(visible.length).padStart(2, '0');
+      countLabel.textContent = l === 'ru'
+        ? `${n} живых проектов · Разные сферы, единый стандарт качества.`
+        : l === 'en'
+          ? `${n} live projects · Different industries, same craft.`
+          : `${n} canlı proje · Farklı sektörler, aynı özen.`;
+    }
+  });
 
   const nearest = () => {
     if (!visible.length) return 0;
@@ -77,11 +92,13 @@
     cards.forEach(card => { card.hidden = category !== 'all' && card.dataset.category !== category; });
     visible = cards.filter(card => !card.hidden);
     if (countLabel) {
-      const isEn = document.documentElement.lang === 'en';
+      const l = getLang();
       const n = String(visible.length).padStart(2, '0');
-      countLabel.textContent = isEn
-        ? `${n} live projects · Different industries, same craft.`
-        : `${n} canlı proje · Farklı sektörler, aynı özen.`;
+      countLabel.textContent = l === 'ru'
+        ? `${n} живых проектов · Разные сферы, единый стандарт качества.`
+        : l === 'en'
+          ? `${n} live projects · Different industries, same craft.`
+          : `${n} canlı proje · Farklı sektörler, aynı özen.`;
     }
     track.scrollTo({left: 0, behavior: 'instant'});
     updateNavigation();

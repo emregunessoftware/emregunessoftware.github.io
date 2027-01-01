@@ -4,33 +4,51 @@
   const devices = [...visual.querySelectorAll('[data-channel]')];
   const buttons = [...visual.querySelectorAll('[data-service]')];
   const order = ['web', 'app', 'instagram', 'whatsapp', 'maps'];
-  const descriptionsTR = {
-    web: 'İşletmenizin dijital merkezi. Hızlı, şık ve size özel bir web sitesi.',
-    app: 'Markanız müşterinizin cebinde. Size özel mobil deneyimler.',
-    instagram: 'Instagram’da görünür olun, reklamlarla doğru kitleye ulaşın.',
-    whatsapp: 'İlgiyi görüşmeye dönüştürün. Müşteriniz size kolayca ulaşsın.',
-    maps: 'Haritada yerinizi alın. Yakınınızdaki müşteriler sizi bulsun.'
+  const descriptions = {
+    tr: {
+      web: 'İşletmenizin dijital merkezi. Hızlı, şık ve size özel bir web sitesi.',
+      app: 'Markanız müşterinizin cebinde. Size özel mobil deneyimler.',
+      instagram: 'Instagram’da görünür olun, reklamlarla doğru kitleye ulaşın.',
+      whatsapp: 'İlgiyi görüşmeye dönüştürün. Müşteriniz size kolayca ulaşsın.',
+      maps: 'Haritada yerinizi alın. Yakınınızdaki müşteriler sizi bulsun.'
+    },
+    en: {
+      web: 'Your business digital hub. Fast, clean, custom-built websites.',
+      app: 'Your brand in your customer’s pocket. Custom mobile apps & games.',
+      instagram: 'Stand out on Instagram and reach the right audience with targeted ads.',
+      whatsapp: 'Turn interest into direct conversations via WhatsApp automation.',
+      maps: 'Rank on Google Maps so nearby customers find and call you first.'
+    },
+    ru: {
+      web: 'Цифровой центр вашего бизнеса. Быстрый, современный сайт под ключ.',
+      app: 'Ваш бренд в телефоне клиента. Мобильные приложения и игры.',
+      instagram: 'Выделяйтесь в Instagram и привлекайте целевых клиентов рекламой.',
+      whatsapp: 'Превращайте интерес в заявки напрямую через WhatsApp и автоматизацию.',
+      maps: 'Выходите в топ Google Карт, чтобы клиенты рядом находили вас первыми.'
+    }
   };
-  const descriptionsEN = {
-    web: 'Your business digital hub. Fast, clean, custom-built websites.',
-    app: 'Your brand in your customer’s pocket. Custom mobile apps & games.',
-    instagram: 'Stand out on Instagram and reach the right audience with targeted ads.',
-    whatsapp: 'Turn interest into direct conversations via WhatsApp automation.',
-    maps: 'Rank on Google Maps so nearby customers find and call you first.'
-  };
-  const sourcesTR = {
-    instagram: ['https://www.instagram.com/instagram/', '@instagram · Resmî profilin gerçek ekranı ↗'],
-    web: ['https://alanyaklimatemizligi.com', 'Alanya Klima Temizliği · Gerçek proje ekranı ↗'],
-    app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3MB · 13 Oyun) · Google Play’de Yayında ↗'],
-    whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Doğrudan müşteri iletişim akışı ↗'],
-    maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Google Haritalar işletme profili ↗']
-  };
-  const sourcesEN = {
-    instagram: ['https://www.instagram.com/instagram/', '@instagram · Real official profile preview ↗'],
-    web: ['https://alanyaklimatemizligi.com', 'Alanya Klima · Live commercial web project ↗'],
-    app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3MB · 13 Games) · Live on Google Play ↗'],
-    whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Direct customer messaging flow ↗'],
-    maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Live Google Maps business profile ↗']
+  const sources = {
+    tr: {
+      instagram: ['https://www.instagram.com/instagram/', '@instagram · Resmî profilin gerçek ekranı ↗'],
+      web: ['https://alanyaklimatemizligi.com', 'Alanya Klima Temizliği · Gerçek proje ekranı ↗'],
+      app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3MB · 13 Oyun) · Google Play’de Yayında ↗'],
+      whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Doğrudan müşteri iletişim akışı ↗'],
+      maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Google Haritalar işletme profili ↗']
+    },
+    en: {
+      instagram: ['https://www.instagram.com/instagram/', '@instagram · Real official profile preview ↗'],
+      web: ['https://alanyaklimatemizligi.com', 'Alanya Klima · Live commercial web project ↗'],
+      app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3MB · 13 Games) · Live on Google Play ↗'],
+      whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Direct customer messaging flow ↗'],
+      maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Live Google Maps business profile ↗']
+    },
+    ru: {
+      instagram: ['https://www.instagram.com/instagram/', '@instagram · Реальный пример профиля ↗'],
+      web: ['https://alanyaklimatemizligi.com', 'Alanya Klima · Действующий коммерческий сайт ↗'],
+      app: ['https://play.google.com/store/apps/details?id=com.temel.tinyarcade', 'Tiny Arcade (3 МБ · 13 игр) · В Google Play ↗'],
+      whatsapp: ['https://wa.me/905343503630', 'WhatsApp · Прямой поток заявок от клиентов ↗'],
+      maps: ['https://share.google/tDwCWmuGkTOJjURBa', 'Güneş Klima · Профиль бизнеса в Google Картах ↗']
+    }
   };
 
   const caption = visual.querySelector('#service-description');
@@ -46,7 +64,7 @@
   const INTERVAL = 2500;
   const INTERACTION_PAUSE = INTERVAL * 2;
 
-  const isEn = () => document.documentElement.lang === 'en';
+  const getLang = () => ['tr', 'en', 'ru'].includes(document.documentElement.lang) ? document.documentElement.lang : 'en';
 
   function schedule() {
     clearTimeout(timer);
@@ -59,9 +77,13 @@
     }, delay);
   }
   function updatePlayback() {
+    const l = getLang();
     autoplayButton.textContent = enabled ? 'Ⅱ' : '▷';
     autoplayButton.setAttribute('aria-pressed', String(enabled));
-    autoplayButton.setAttribute('aria-label', isEn() ? (enabled ? 'Pause autoplay' : 'Start autoplay') : (enabled ? 'Otomatik geçişi duraklat' : 'Otomatik geçişi başlat'));
+    const lbl = l === 'ru'
+      ? (enabled ? 'Пауза автопоказа' : 'Запустить автопоказ')
+      : (l === 'en' ? (enabled ? 'Pause autoplay' : 'Start autoplay') : (enabled ? 'Otomatik geçişi duraklat' : 'Otomatik geçişi başlat'));
+    autoplayButton.setAttribute('aria-label', lbl);
     schedule();
   }
   let current = 'instagram';
@@ -86,8 +108,9 @@
       const delta = selected.getBoundingClientRect().left - rail.getBoundingClientRect().left - (rail.clientWidth - selected.offsetWidth) / 2;
       rail.scrollTo({left: rail.scrollLeft + delta, behavior: manual && !motion.matches ? 'smooth' : 'instant'});
     }
-    const descs = isEn() ? descriptionsEN : descriptionsTR;
-    const srcs = isEn() ? sourcesEN : sourcesTR;
+    const l = getLang();
+    const descs = descriptions[l] || descriptions.en;
+    const srcs = sources[l] || sources.en;
     caption.setAttribute('aria-live', manual ? 'polite' : 'off');
     caption.textContent = descs[key];
     note.replaceChildren();

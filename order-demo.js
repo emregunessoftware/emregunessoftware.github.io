@@ -6,18 +6,27 @@
   const feedback = document.getElementById('demo-feedback');
   const search = document.getElementById('demo-search');
   const filter = document.getElementById('demo-filter');
-  const isEn = () => document.documentElement.lang === 'en';
-  const statusLabels = () => isEn()
-    ? { new: 'New', active: 'In Progress', done: 'Completed' }
-    : { new: 'Yeni', active: 'İşlemde', done: 'Tamamlandı' };
+  const getLang = () => ['tr', 'en', 'ru'].includes(document.documentElement.lang) ? document.documentElement.lang : 'en';
+  const statusLabels = () => {
+    const l = getLang();
+    if (l === 'ru') return { new: 'Новый', active: 'В работе', done: 'Завершён' };
+    if (l === 'en') return { new: 'New', active: 'In Progress', done: 'Completed' };
+    return { new: 'Yeni', active: 'İşlemde', done: 'Tamamlandı' };
+  };
   const seed = () => [
     { id: 1001, customer: 'A', amount: 7500, status: 'new' },
     { id: 1002, customer: 'B', amount: 14500, status: 'active' },
     { id: 1003, customer: 'C', amount: 4250, status: 'done' }
   ];
-  let orders = seed(), nextId = 1004, messageTR = '', messageEN = '';
-  const money = amount => new Intl.NumberFormat(isEn() ? 'en-US' : 'tr-TR', { style: 'currency', currency: 'TRY' }).format(amount);
-  const customer = code => (isEn() ? 'Sample Client ' : 'Örnek İşletme ') + code;
+  let orders = seed(), nextId = 1004, msg = { tr: '', en: '', ru: '' };
+  const money = amount => {
+    const l = getLang();
+    return new Intl.NumberFormat(l === 'ru' ? 'ru-RU' : l === 'en' ? 'en-US' : 'tr-TR', { style: 'currency', currency: 'TRY' }).format(amount);
+  };
+  const customer = code => {
+    const l = getLang();
+    return (l === 'ru' ? 'Клиент ' : l === 'en' ? 'Sample Client ' : 'Örnek İşletme ') + code;
+  };
 
   function render() {
     document.getElementById('demo-total').textContent = orders.length;
@@ -26,6 +35,7 @@
     const q = search.value.trim().toLowerCase();
     const visible = orders.filter(o => (filter.value === 'all' || filter.value === o.status) && (`DEMO-${o.id} ${customer(o.customer)}`).toLowerCase().includes(q));
     const labels = statusLabels();
+    const l = getLang();
     rows.replaceChildren();
     visible.forEach(order => {
       const row = document.createElement('tr');
@@ -38,15 +48,20 @@
         const opt = document.createElement('option'); opt.value = val; opt.textContent = lbl; select.append(opt);
       });
       select.value = order.status;
-      select.addEventListener('change', () => { order.status = select.value; messageTR = 'Sipariş durumu güncellendi.'; messageEN = 'Order status updated.'; render(); });
+      select.addEventListener('change', () => {
+        order.status = select.value;
+        msg = { tr: 'Sipariş durumu güncellendi.', en: 'Order status updated.', ru: 'Статус заказа обновлён.' };
+        render();
+      });
       cell.append(select); row.append(cell); rows.append(row);
     });
     if (!visible.length) {
       const cell = document.createElement('td'), row = document.createElement('tr');
-      cell.colSpan = 4; cell.textContent = isEn() ? 'No matching orders.' : 'Bu filtreye uygun örnek sipariş yok.';
+      cell.colSpan = 4;
+      cell.textContent = l === 'ru' ? 'Подходящих заказов нет.' : l === 'en' ? 'No matching orders.' : 'Bu filtreye uygun örnek sipariş yok.';
       row.append(cell); rows.append(row);
     }
-    feedback.textContent = isEn() ? messageEN : messageTR;
+    feedback.textContent = msg[l] || '';
   }
 
   form.addEventListener('submit', e => {
@@ -56,12 +71,12 @@
     if (!Number.isFinite(amount) || amount <= 0 || amount > 1000000) return;
     orders.unshift({ id: nextId++, customer: selected, amount: Math.round(amount * 100) / 100, status: 'new' });
     search.value = ''; filter.value = 'all';
-    messageTR = 'Örnek sipariş eklendi.'; messageEN = 'Sample order added.';
+    msg = { tr: 'Örnek sipariş eklendi.', en: 'Sample order added.', ru: 'Тестовый заказ добавлен.' };
     render();
   });
   document.getElementById('demo-reset').addEventListener('click', () => {
     orders = seed(); nextId = 1004; form.reset(); search.value = ''; filter.value = 'all';
-    messageTR = 'Örnek veriler sıfırlandı.'; messageEN = 'Sample data reset.';
+    msg = { tr: 'Örnek veriler sıfırlandı.', en: 'Sample data reset.', ru: 'Демо-данные сброшены.' };
     render();
   });
   search.addEventListener('input', render);

@@ -5,16 +5,18 @@
   }
   const LANG_KEY = 'eg_lang_pref';
   const THEME_KEY = 'eg_theme_pref';
+  const VALID_LANGS = ['tr', 'en', 'ru'];
 
   function detectLang() {
     const params = new URLSearchParams(location.search);
     const q = (params.get('lang') || '').toLowerCase();
-    if (q === 'en' || q === 'tr') return q;
+    if (VALID_LANGS.includes(q)) return q;
     try {
       const saved = localStorage.getItem(LANG_KEY);
-      if (saved === 'en' || saved === 'tr') return saved;
+      if (VALID_LANGS.includes(saved)) return saved;
     } catch (e) {}
     const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(l => String(l).toLowerCase());
+    if (langs.some(l => l.startsWith('ru') || l.startsWith('uk') || l.startsWith('be') || l.startsWith('kk'))) return 'ru';
     if (langs.some(l => l.startsWith('tr'))) return 'tr';
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
@@ -24,25 +26,54 @@
   }
 
   function applyLang(lang, persist = false) {
+    if (!VALID_LANGS.includes(lang)) lang = 'en';
     document.documentElement.lang = lang;
     if (persist) {
       try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
     }
     document.querySelectorAll('[data-tr][data-en]').forEach(el => {
-      el.textContent = lang === 'en' ? el.dataset.en : el.dataset.tr;
+      if (lang === 'ru' && el.dataset.ru !== undefined) {
+        el.textContent = el.dataset.ru;
+      } else if (lang === 'en') {
+        el.textContent = el.dataset.en;
+      } else {
+        el.textContent = el.dataset.tr;
+      }
     });
     document.querySelectorAll('[data-tr-html][data-en-html]').forEach(el => {
-      el.innerHTML = lang === 'en' ? el.dataset.enHtml : el.dataset.trHtml;
+      if (lang === 'ru' && el.dataset.ruHtml !== undefined) {
+        el.innerHTML = el.dataset.ruHtml;
+      } else if (lang === 'en') {
+        el.innerHTML = el.dataset.enHtml;
+      } else {
+        el.innerHTML = el.dataset.trHtml;
+      }
     });
+
+    // Update WhatsApp prefilled message for Russian / English / Turkish visitors
+    const waMsg = lang === 'ru'
+      ? 'Здравствуйте, Эмре! Пишу с вашего сайта emregunesdigital.com.tr.'
+      : (lang === 'en'
+        ? 'Hello Emre, I am reaching out from your website emregunesdigital.com.tr.'
+        : 'Merhaba Emre Bey, web sitenizden ulaşıyorum.');
+    document.querySelectorAll('a[href^="https://wa.me/905343503630?text="]').forEach(a => {
+      a.href = 'https://wa.me/905343503630?text=' + encodeURIComponent(waMsg);
+    });
+
     const langBtn = document.getElementById('lang-toggle-btn');
     if (langBtn) {
-      langBtn.textContent = lang === 'en' ? 'TR · Türkçe' : 'EN · English';
+      const nextMap = { tr: 'en', en: 'ru', ru: 'tr' };
+      const labelMap = { tr: 'EN · RU', en: 'RU · Русский', ru: 'TR · Türkçe' };
+      langBtn.textContent = labelMap[lang];
       langBtn.removeAttribute('aria-label');
-      langBtn.dataset.nextLang = lang === 'en' ? 'tr' : 'en';
+      langBtn.dataset.nextLang = nextMap[lang];
     }
-    document.title = lang === 'en'
-      ? 'Emre Güneş Digital | Software Developer & Digital Advertising Specialist'
-      : 'Emre Güneş Digital | Yazılım Geliştirici & Dijital Reklam Uzmanı';
+    const titleMap = {
+      tr: 'Emre Güneş Digital | Yazılım Geliştirici & Dijital Reklam Uzmanı',
+      en: 'Emre Güneş Digital | Software Developer & Digital Advertising Specialist',
+      ru: 'Emre Güneş Digital | Разработка сайтов, IT-решения, AI и реклама в Аланье и по всему миру'
+    };
+    document.title = titleMap[lang];
     document.dispatchEvent(new Event('languagechange'));
   }
 
@@ -67,7 +98,11 @@
       if (t === 'dark' || t === 'light') savedTheme = t;
     } catch (e) {}
     applyTheme(savedTheme, false);
-    applyLang(detectLang(), false);
+
+    const params = new URLSearchParams(location.search);
+    const qLang = (params.get('lang') || '').toLowerCase();
+    const initialLang = detectLang();
+    applyLang(initialLang, VALID_LANGS.includes(qLang));
 
     const langBtn = document.getElementById('lang-toggle-btn');
     if (langBtn) {
