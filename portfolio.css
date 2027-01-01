@@ -39,8 +39,8 @@
 .work-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #efebf2;margin-top:22px;padding-top:17px}
 .work-tags{display:flex;gap:6px;flex-wrap:wrap}.work-tags span{font-size:10px;line-height:1.4;color:#807387;background:#f5f2f8;border-radius:20px;padding:5px 9px}
 .work-link{position:relative;z-index:3;font-size:12px;font-weight:550;color:#34233f;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;min-height:40px;padding:0 2px}
-.work-link span{display:grid;place-items:center;width:25px;height:25px;background:#f2edf7;border-radius:50%;font-size:15px;transition:background .2s,transform .2s}
-.work-link:hover{color:#7842b4}.work-link:hover span{background:#e7d8f5;transform:translate(1px,-1px)}
+.work-link span[aria-hidden="true"]{display:grid;place-items:center;width:25px;height:25px;background:#f2edf7;border-radius:50%;font-size:15px;transition:background .2s,transform .2s;flex-shrink:0}
+.work-link:hover{color:#7842b4}.work-link:hover span[aria-hidden="true"]{background:#e7d8f5;transform:translate(1px,-1px)}
 .work-presentation-note{font-size:11px;color:#8f839d}
 .work-footer{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .work-position{display:flex;align-items:center;gap:12px;font-size:12px;font-variant-numeric:tabular-nums;color:#776982}.work-position b{font-size:14px;font-weight:600;color:#34223f}.work-position i{width:42px;height:1px;background:#d8cfdf}
