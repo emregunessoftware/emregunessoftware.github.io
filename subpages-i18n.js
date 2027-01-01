@@ -5,9 +5,9 @@
 
   const META_DESC = {
     'index.html': {
-      tr: 'İşletmeniz için hızlı web siteleri, Google Ads, Instagram reklam yönetimi, Google Haritalar ve özel yazılım çözümleri. Türkiye, Avrupa ve dünya genelinde uzaktan hizmet.',
-      en: 'Fast websites, Google Ads, Instagram ad management, Google Maps optimization, and custom software solutions for businesses in Türkiye, Europe, and worldwide.',
-      ru: 'Быстрые сайты, реклама в Google Ads и Instagram, настройка Google Карт и индивидуальное ПО для бизнеса в Турции, Европе и по всему миру.'
+      tr: 'Türkiye, Avrupa ve dünya genelinde işletmenize her gün doğrudan müşteri getiren, cironuzu katlayan web sitesi, mobil uygulama, Google & Instagram reklamları ve yapay zeka sistemleri.',
+      en: 'Advertising & software systems that bring customers and grow revenue: websites, mobile apps, Google & Instagram ads, Google Maps, and AI automation worldwide.',
+      ru: 'Реклама и IT-системы, которые приводят клиентов и увеличивают выручку: сайты, мобильные приложения, Google и Instagram реклама, Google Карты и ИИ-автоматизация.'
     },
     'teklif-formu.html': {
       tr: 'Web sitesi, Google ve Instagram reklamları, Google Haritalar ve yazılım projeleriniz için 3 adımda ön görüşme talebi oluşturun.',
