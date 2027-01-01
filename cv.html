@@ -107,11 +107,18 @@
       font-size: 8.25pt;
       color: #475569;
       margin-top: 6px;
-      line-height: 1.38;
-      white-space: nowrap;
+      line-height: 1.45;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 700px) {
+      .page-shell { padding: 14px 10px 32px; }
+      .page { padding: 16px 14px; min-height: auto; border-radius: 10px; }
+      header.cv-head { flex-wrap: wrap; gap: 10px; }
+      h1 { font-size: 20pt; }
     }
     .contact .sep { color: #cbd5e1; margin: 0 6px; }
-    .contact a { color: #0f172a; text-decoration: none; font-weight: 500; }
+    .contact a { color: #0f172a; text-decoration: none; font-weight: 500; display: inline-block; }
     .contact a:hover { color: #1e3a8a; text-decoration: underline; }
 
     section { margin-bottom: 11px; }
@@ -151,7 +158,8 @@
       font-weight: 500;
       font-size: 8.35pt;
       color: #64748b;
-      white-space: nowrap;
+      white-space: normal;
+      overflow-wrap: anywhere;
     }
     .item-sub {
       display: flex;
@@ -245,6 +253,21 @@
       .skill-cat { min-width: auto; }
     }
 
+
+    @media screen and (max-width: 760px) {
+      .toolbar-wrap { padding: 10px 12px; }
+      .page-shell { padding: 14px 10px 32px; }
+      .page { max-width: 100%; width: 100%; min-height: auto; padding: 18px 14px; border-radius: 8px; }
+      header.cv-head { flex-direction: column-reverse; align-items: flex-start; gap: 10px; }
+      header.cv-head > div { min-width: 0; max-width: 100%; }
+      h1 { font-size: 20pt; overflow-wrap: anywhere; }
+      .item-header, .item-sub, .skill-group { flex-direction: column; align-items: flex-start; gap: 3px; }
+      .item-date { white-space: normal; }
+      .pills { flex-wrap: wrap; }
+      .pill { max-width: 100%; overflow-wrap: anywhere; }
+      .btn { padding: 7px 10px; font-size: 12px; }
+    }
+
     @media print {
       body { background: #fff; font-size: 8.95pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .toolbar-wrap { display: none !important; }
@@ -264,8 +287,9 @@
       </div>
       <div class="tb-right">
         <div class="lang-pill" role="group" aria-label="CV Language">
-          <button id="btnEn" class="active" onclick="setLang('en')">EN</button>
-          <button id="btnTr" onclick="setLang('tr')">TR</button>
+          <button id="btnTr" onclick="setLang('tr', true)">TR</button>
+          <button id="btnEn" class="active" onclick="setLang('en', true)">EN</button>
+          <button id="btnRu" onclick="setLang('ru', true)">RU</button>
         </div>
         <button onclick="window.print()" class="btn btn-primary" data-i18n="tb_pdf">Print / Save as PDF</button>
       </div>
@@ -459,13 +483,56 @@
         sk3_p: "<span class='pill'>Otomatik DM &amp; WhatsApp Sohbeti</span><span class='pill'>Yapay Zeka Video Üretimi</span><span class='pill'>Takip &amp; Analiz Panelleri</span>",
         h_lang: "Diller",
         lang_line: "<strong>Türkçe:</strong> Anadil &nbsp;·&nbsp; <strong>İngilizce:</strong> Orta–İleri (B1–B2, Profesyonel Çalışma Seviyesi)"
+      },
+      ru: {
+        title: "Emre Güneş — Резюме (Разработчик ПО и специалист по цифровой рекламе)",
+        tb_back: "← Назад в портфолио", tb_pdf: "Печать / Сохранить PDF",
+        sub: "Разработчик ПО и специалист по цифровой рекламе",
+        h_profile: "О себе",
+        p_profile: "Разработчик программного обеспечения и специалист по цифровой рекламе, создающий системы привлечения клиентов для бизнеса. Разрабатываю быстрые коммерческие сайты, настраиваю кампании Google Ads и Google Карты, запускаю рекламу в Instagram (Meta) с ИИ-видео и автоответчиками, консультирую туристические объекты по цифровым платформам, а также участвую в командных проектах мобильных игр в Google Play и ИИ-прототипах.",
+        h_exp: "Цифровая реклама и системы привлечения клиентов",
+        exp1_role: "Разработчик ПО и специалист по цифровой рекламе", exp1_date: "2024 – Настоящее время",
+        exp1_sub: "Независимая студия веб-разработки и цифровой рекламы",
+        p1_t: "1. Коммерческие сайты + Google Ads и Google Карты",
+        p1_d: "Создаю быстрые сайты услуг, интегрированные с Google Ads и профилями Google Карт, чтобы локальные компании получали стабильный поток обращений и звонков.",
+        p2_t: "2. Реклама в Instagram (Meta), ИИ-видео и автоматизация DM/WhatsApp",
+        p2_d: "Настраиваю таргетированную рекламу в Meta, подготавливаю промо-видео с помощью ИИ и подключаю сценарии быстрых ответов в DM и WhatsApp для сферы услуг, спа и локального бизнеса.",
+        p3_t: "3. Туризм, гостеприимство и многоканальное продвижение (Airbnb, Booking.com, Google Ads)",
+        p3_d: "Настраиваю многоязычные сайты, рекламную стратегию в Google Ads и даю рекомендации по видимости на международных платформах (Airbnb, Booking.com).",
+        h_proj: "ПО, мобильные и командные проекты",
+        pr1: "<strong>Мобильные игры в Google Play и приложения на Flutter (командная работа):</strong> участие в разработке интерфейса, тестировании и публикации игр <em>Tiny Arcade — 3MB 13 Games</em>, <em>Blue's River: Swim &amp; Grow</em> и приложений <em>PortföyCep</em>, <em>English Study Guide A1–B1</em>.",
+        pr2: "<strong>Прототипы ИИ и системного ПО (Python и JavaScript):</strong> участие в создании прототипов <em>Radyolog-AI</em> (помощник на Python для анализа изображений), <em>Emergency Mesh Server</em> (сервер устойчивого обмена сообщениями на JavaScript) и панелей аналитики рекламы.",
+        pr3: "<strong>Коммерческие веб-проекты:</strong> совместная разработка и запуск более 10 действующих сайтов для спа-центров, стоматологических клиник, сервисов кондиционирования, клининга, автопомощи и недвижимости.",
+        h_edu: "Образование и международные сообщества",
+        edu1_school: "Университет Аланьи им. Алааддина Кейкубата (ALKÜ)", edu1_deg: "Обучение в сфере программного обеспечения и технологий (бакалавриат) · Участие в европейских технологических конференциях и молодёжных программах", edu1_date: "Действующий студент",
+        edu2_school: "Восточно-Средиземноморский университет (EMU)", edu2_deg: "Программная инженерия (предыдущее обучение, перевод в ALKÜ)", edu2_date: "2023 – 2026",
+        h_skills: "Навыки и технологии",
+        sk1_c: "ПО и мобильная разработка",
+        sk1_p: "<span class='pill'>HTML / CSS / JavaScript</span><span class='pill'>Python</span><span class='pill'>Flutter / Dart (в команде)</span><span class='pill'>Git &amp; GitHub</span><span class='pill'>ИИ-инструменты разработки</span>",
+        sk2_c: "Цифровая реклама",
+        sk2_p: "<span class='pill'>Google Ads</span><span class='pill'>Google Карты и локальное SEO</span><span class='pill'>Instagram (Meta) Ads</span><span class='pill'>Airbnb &amp; Booking</span>",
+        sk3_c: "ИИ и автоматизация",
+        sk3_p: "<span class='pill'>Автоматизация DM и WhatsApp</span><span class='pill'>Производство ИИ-видео</span><span class='pill'>Панели аналитики</span>",
+        h_lang: "Языки",
+        lang_line: "<strong>Турецкий:</strong> родной &nbsp;·&nbsp; <strong>Английский:</strong> средний–выше среднего (B1–B2, рабочий уровень)"
       }
     };
-    function setLang(l) {
+    function setLang(l, updateUrl) {
+      if (!cvDict[l]) l = 'en';
       document.documentElement.lang = l;
       document.title = cvDict[l].title;
-      document.getElementById('btnEn').classList.toggle('active', l === 'en');
-      document.getElementById('btnTr').classList.toggle('active', l === 'tr');
+      try { localStorage.setItem('eg_lang_pref', l); } catch (e) {}
+      ['tr', 'en', 'ru'].forEach(code => {
+        const b = document.getElementById('btn' + code.charAt(0).toUpperCase() + code.slice(1));
+        if (!b) return;
+        const active = l === code;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+        if (active) b.setAttribute('aria-current', 'true');
+        else b.removeAttribute('aria-current');
+      });
+      const backLink = document.querySelector('.tb-left a[href]');
+      if (backLink) backLink.setAttribute('href', '/?lang=' + l);
       const d = cvDict[l];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const k = el.getAttribute('data-i18n');
@@ -475,8 +542,36 @@
         const k = el.getAttribute('data-i18n-html');
         if (d[k]) el.innerHTML = d[k];
       });
+      if (updateUrl) {
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set('lang', l);
+          history.replaceState(null, '', u.pathname + u.search + u.hash);
+        } catch (e) {}
+      }
     }
-    if (new URLSearchParams(window.location.search).get('lang') === 'tr') setLang('tr');
+    (function initCvLang() {
+      const q = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+      if (cvDict[q]) { setLang(q, false); return; }
+      try {
+        const saved = localStorage.getItem('eg_lang_pref');
+        if (cvDict[saved]) { setLang(saved, false); return; }
+      } catch (e) {}
+      const raw = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+      for (const item of raw) {
+        const code = String(item || '').toLowerCase().split('-')[0];
+        if (cvDict[code]) { setLang(code, false); return; }
+      }
+      setLang('en', false);
+    })();
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) {
+        const q = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+        const saved = (() => { try { return localStorage.getItem('eg_lang_pref'); } catch (err) { return null; } })();
+        if (cvDict[q]) setLang(q, false);
+        else if (cvDict[saved]) setLang(saved, false);
+      }
+    });
     function openCvPhoto() {
       let ov = document.getElementById('cvPhotoModal');
       if (!ov) {

@@ -10,10 +10,12 @@
     const closeBtn = dialog.querySelector('.welcome-close-btn');
     const continueBtn = document.getElementById('welcome-continue-btn');
     let isClosing = false;
+    let lastFocus = null;
 
     function openModal() {
       if (dialog.open) return;
       isClosing = false;
+      lastFocus = document.activeElement;
       dialog.classList.remove('is-closing');
       try {
         dialog.showModal();
@@ -35,6 +37,9 @@
         try { dialog.close(); } catch (e) { dialog.removeAttribute('open'); }
         dialog.classList.remove('is-closing');
         isClosing = false;
+        if (lastFocus && typeof lastFocus.focus === 'function') {
+          lastFocus.focus({ preventScroll: true });
+        }
       }, prefersReducedMotion ? 0 : 280);
     }
 
@@ -46,12 +51,11 @@
     window.openWelcomeModal = openModal;
     window.closeWelcomeModal = closeModal;
 
+    // Do not auto-block the initial hero screen; open only when explicitly requested via URL or trigger
     const urlParams = new URLSearchParams(window.location.search);
     const forceShow = urlParams.has('welcome') || urlParams.has('popup') || urlParams.has('modal');
-    let hasSeen = false;
-    try { hasSeen = sessionStorage.getItem(STORAGE_KEY) === '1'; } catch (err) {}
-    if (!hasSeen || forceShow) {
-      setTimeout(openModal, 450);
+    if (forceShow) {
+      setTimeout(openModal, 250);
     }
   }
 

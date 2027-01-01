@@ -440,6 +440,26 @@ html[data-theme="dark"] .quick-contact-call {
   color: #d7c0ff !important;
 }
 
+/* WCAG AA Dark Mode Contrast Fixes */
+html[data-theme="dark"] .quick-contact-quote,
+html[data-theme="dark"] .btn-primary,
+html[data-theme="dark"] .form-btn.next {
+  background: #6432c8 !important;
+  color: #ffffff !important;
+}
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .kicker,
+html[data-theme="dark"] .channel-step,
+html[data-theme="dark"] .ad-journey,
+html[data-theme="dark"] .welcome-services-title,
+html[data-theme="dark"] .welcome-contact-label,
+html[data-theme="dark"] .trust {
+  color: #d5c5ff !important;
+}
+html[data-theme="dark"] .welcome-btn-wa {
+  color: #092b1b !important;
+}
+
 html[data-theme="dark"] .welcome-dialog-inner,
 html[data-theme="dark"] .project-dialog,
 html[data-theme="dark"] .photo-lightbox-card {
@@ -488,5 +508,123 @@ html[data-theme="dark"] .opt .t {
 }
 
 html[data-theme="dark"] .opt .d {
-  color: #a6b0c4 !important;
+  color: #b4bdd0 !important;
+}
+
+/* WCAG AA Dark-Mode Contrast Hardening (>= 4.5:1 normal text) */
+html[data-theme="dark"] .btn-primary,
+html[data-theme="dark"] .form-btn.next,
+html[data-theme="dark"] .quick-contact-quote,
+html[data-theme="dark"] .welcome-btn-quote {
+  background: #6732c7 !important;
+  color: #ffffff !important;
+  border-color: #7c4dff !important;
+}
+html[data-theme="dark"] .btn-primary:hover,
+html[data-theme="dark"] .form-btn.next:hover,
+html[data-theme="dark"] .quick-contact-quote:hover {
+  background: #5725b0 !important;
+}
+html[data-theme="dark"] .kicker,
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .tile-kicker,
+html[data-theme="dark"] .work-kicker,
+html[data-theme="dark"] .software-kind,
+html[data-theme="dark"] .journey-labels span,
+html[data-theme="dark"] .reach-grid small,
+html[data-theme="dark"] .reach-grid .step-tag,
+html[data-theme="dark"] .welcome-services-title,
+html[data-theme="dark"] .welcome-contact-label,
+html[data-theme="dark"] .trust,
+html[data-theme="dark"] .handoff-note,
+html[data-theme="dark"] .fl,
+html[data-theme="dark"] .sub {
+  color: #d5c5ff !important;
+}
+html[data-theme="dark"] .err {
+  color: #fca5a5 !important;
+}
+html[data-theme="dark"] .form-btn.back {
+  background: #171e33 !important;
+  color: #e2e8f0 !important;
+  border-color: #364263 !important;
+}
+html[data-theme="dark"] .quote-summary {
+  background: #0f1424 !important;
+  color: #e2e8f0 !important;
+  border-color: #2e3854 !important;
+}
+html[data-theme="dark"] .welcome-btn-wa {
+  background: #25d366 !important;
+  color: #092b1b !important;
+}
+html[data-theme="dark"] .lang-segmented {
+  background: #171e33 !important;
+  border-color: #2e3854 !important;
+}
+html[data-theme="dark"] .lang-seg-btn {
+  color: #cbd5e1 !important;
+}
+html[data-theme="dark"] .lang-seg-btn:hover {
+  color: #ffffff !important;
+  background: #232c47 !important;
+}
+html[data-theme="dark"] .lang-seg-btn.is-active {
+  background: #6732c7 !important;
+  color: #ffffff !important;
+}
+/* 2nd audit WCAG AA dark-mode fixes (all 77 axe-core items) */
+html[data-theme="dark"] .detail-breadcrumb,
+html[data-theme="dark"] .detail-breadcrumb a,
+html[data-theme="dark"] .detail-breadcrumb span {
+  color: #c8cde0 !important;
+}
+html[data-theme="dark"] .detail-tags span {
+  background: #222b45 !important;
+  border: 1px solid #364266 !important;
+  color: #e2d4ff !important;
+}
+html[data-theme="dark"] .detail-card li,
+html[data-theme="dark"] .detail-card ul li,
+html[data-theme="dark"] .detail-process li,
+html[data-theme="dark"] .detail-visual figcaption,
+html[data-theme="dark"] .detail-scope-note {
+  color: #cfd5e3 !important;
+}
+html[data-theme="dark"] .detail-card > span,
+html[data-theme="dark"] .detail-related span,
+html[data-theme="dark"] .ad-channels span,
+html[data-theme="dark"] .ad-journey span {
+  color: #d5c5ff !important;
+}
+html[data-theme="dark"] #work-total,
+html[data-theme="dark"] .work-position,
+html[data-theme="dark"] .work-count {
+  color: #c8cde0 !important;
+}
+html[data-theme="dark"] .demo-stats span,
+html[data-theme="dark"] .demo-table caption,
+html[data-theme="dark"] .demo-panel [role="status"],
+html[data-theme="dark"] .guide-byline {
+  color: #c8cde0 !important;
+}
+html[data-theme="dark"] .demo-stats strong {
+  color: #e2d4ff !important;
+}
+html[data-theme="dark"] .other-links a {
+  background: #1d243b !important;
+  border-color: #364266 !important;
+  color: #d5c5ff !important;
+}
+html[data-theme="dark"] .detail-related,
+html[data-theme="dark"] .demo-stats > div,
+html[data-theme="dark"] .demo-table caption,
+html[data-theme="dark"] .software-notes,
+html[data-theme="dark"] .software-tech li {
+  background: #151c30 !important;
+  border-color: #26304a !important;
+}
+html[data-theme="dark"] .detail-related:hover {
+  background: #1b233a !important;
+  border-color: #4b3d7a !important;
 }
