@@ -40,7 +40,7 @@
 <body>
 <div class="wrap">
   <h1>🚀 EMRE ↔ TEMEL 2027 Ortak Komuta &amp; Canlı Senkron Paneli</h1>
-  <div class="sub">Son derleme: 2027-01-01 18:08 · Repo: <code>emregunessoftware/emre-2027-ortak-sistem</code> (Private) · Sıfır şifre / sıfır hassas PII</div>
+  <div class="sub">Son derleme: 2027-01-01 18:09 · Repo: <code>emregunessoftware/emre-2027-ortak-sistem</code> (Private) · Sıfır şifre / sıfır hassas PII</div>
 
   <div class="grid2" id="summaryCards"></div>
 
@@ -61,6 +61,14 @@ const TEMEL = {"portals": [{"id": "P01", "name": "KDIE 'Growing Together' 8 Haft
 let tab = 'diff';
 
 const isPos = s => /Olumlu|KABUL|BİLET ALINDI/i.test(s || '');
+const stdStatus = s => {
+  const v = String(s || '');
+  if (/BİLET ALINDI|KABUL/i.test(v)) return { label: 'Kabul / Bilet Alındı', cls: 'b-ok' };
+  if (/Olumlu/i.test(v)) return { label: 'Olumlu Dönüş', cls: 'b-ok' };
+  if (/Elendi|HIBE_YOK|Red|Spam|Bütçe Yok/i.test(v)) return { label: 'Elendi / Hibe Yok', cls: 'b-miss' };
+  if (/Taşındı/i.test(v)) return { label: 'Portala Taşındı', cls: 'b-wait' };
+  return { label: 'Gönderildi', cls: 'b-wait' };
+};
 const norm = s => String(s||'').toLowerCase().replace(/[^a-z0-9çğıöşü]+/g,' ').trim();
 const getName = x => x.name || x.program || x.institution || x.target || x.title || '';
 
@@ -116,11 +124,11 @@ function render() {
       <div class="grid2">
         <div>
           <h3 style="margin-bottom:10px;color:var(--green)">🔥 Temel'de Olup Emre'de Eksik Olanlar (${emreMissing.length})</h3>
-          ${emreMissing.length ? emreMissing.map(r=>`<div class="item"><b>[${r.kind} ${r.id}] ${r.name}</b> <span class="badge ${isPos(r.status)?'b-ok':'b-wait'}">${r.status}</span><br><span style="color:var(--muted)">${r.extra}</span></div>`).join('') : '<div class="item" style="color:var(--muted)">Temel kendi JSON dosyasını <code>temel/temel_2027_master_temiz.json</code> içine push ettiğinde burada otomatik görünecek.</div>'}
+          ${emreMissing.length ? emreMissing.map(r=>`<div class="item"><b>[${r.kind} ${r.id}] ${r.name}</b> <span class="badge ${stdStatus(r.status).cls}">${stdStatus(r.status).label}</span><br><span style="color:var(--muted)">${r.extra}</span></div>`).join('') : '<div class="item" style="color:var(--muted)">Temel kendi JSON dosyasını <code>temel/temel_2027_master_temiz.json</code> içine push ettiğinde burada otomatik görünecek.</div>'}
         </div>
         <div>
           <h3 style="margin-bottom:10px;color:var(--amber)">📌 Emre'de Olup Temel'de Eksik Olanlar (${temelMissing.length})</h3>
-          ${temelMissing.slice(0,80).map(r=>`<div class="item"><b>[${r.kind} ${r.id}] ${r.name}</b> <span class="badge ${isPos(r.status)?'b-ok':'b-wait'}">${r.status}</span><br><span style="color:var(--muted)">${r.extra}</span></div>`).join('')}
+          ${temelMissing.slice(0,80).map(r=>`<div class="item"><b>[${r.kind} ${r.id}] ${r.name}</b> <span class="badge ${stdStatus(r.status).cls}">${stdStatus(r.status).label}</span><br><span style="color:var(--muted)">${r.extra}</span></div>`).join('')}
         </div>
       </div>`;
     return;
@@ -136,7 +144,7 @@ function render() {
 
   const list = (tab === 'emre' ? eRows : tRows).filter(r => !q || (r.name+r.extra+r.status+r.notes).toLowerCase().includes(q));
   box.innerHTML = `<table><thead><tr><th>Tür/ID</th><th>Hedef / Kurum</th><th>Detay / Mail</th><th>Durum</th><th>Not / Cevap</th></tr></thead><tbody>
-    ${list.map(r=>`<tr><td>${r.kind} ${r.id}</td><td><b>${r.name}</b></td><td>${r.extra}</td><td><span class="badge ${isPos(r.status)?'b-ok':'b-wait'}">${r.status}</span></td><td>${r.notes}</td></tr>`).join('')}
+    ${list.map(r=>`<tr><td>${r.kind} ${r.id}</td><td><b>${r.name}</b></td><td>${r.extra}</td><td><span class="badge ${stdStatus(r.status).cls}">${stdStatus(r.status).label}</span></td><td>${r.notes}</td></tr>`).join('')}
   </tbody></table>`;
 }
 
