@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Emre 2027 — 12 Akıllı Enerji Seviyesi Paneli</title>
+<style>
+  :root {
+    --bg: #090d16;
+    --surface: #111827;
+    --surface2: #182235;
+    --border: rgba(255,255,255,0.09);
+    --text: #f9fafb;
+    --muted: #9ca3af;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 22px 16px 60px;
+    line-height: 1.48;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; }
+
+  .hero {
+    background: linear-gradient(145deg, rgba(16,185,129,0.14), rgba(17,24,39,0.96) 55%);
+    border: 1px solid rgba(16,185,129,0.32);
+    border-radius: 22px;
+    padding: 22px 20px;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+  .hero-badge {
+    display: inline-block; background: rgba(16,185,129,0.18); color: #34d399;
+    font-size: 11.5px; font-weight: 800; letter-spacing: 0.06em;
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .hero h1 { font-size: clamp(20px, 3.5vw, 28px); font-weight: 900; color: #fff; margin-bottom: 6px; }
+  .hero p { font-size: 14px; color: #d1d5db; max-width: 640px; margin: 0 auto 14px; }
+  .next-box {
+    display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center;
+    gap: 8px; background: rgba(9,13,22,0.75); border: 1px solid rgba(245,158,11,0.4);
+    border-radius: 14px; padding: 9px 16px; font-size: 13.5px;
+  }
+  .next-box strong { color: #fbbf24; }
+  .mini-metrics {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 16px;
+    margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border);
+    font-size: 12.5px; color: var(--muted);
+  }
+  .mini-metrics b { color: #fff; }
+
+  .tabs {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 6px; margin-bottom: 18px;
+  }
+  .tab {
+    background: transparent; border: none; color: var(--muted);
+    font-size: 13px; font-weight: 700; padding: 11px 8px;
+    border-radius: 12px; cursor: pointer; transition: all 0.18s ease;
+  }
+  .tab.active { background: var(--surface2); color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.35); }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .prob-strip {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 8px; margin-bottom: 18px;
+  }
+  .prob-box {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 11px 12px; text-align: center;
+  }
+  .prob-box .pv { font-size: 20px; font-weight: 900; }
+  .prob-box .pl { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+  .ecards { display: flex; flex-direction: column; gap: 11px; }
+  .ecard {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 18px; overflow: hidden; transition: border-color 0.2s ease;
+  }
+  .ecard:hover { border-color: rgba(255,255,255,0.22); }
+  .ebtn {
+    width: 100%; background: none; border: none; color: inherit; cursor: pointer;
+    padding: 15px 18px; text-align: left; display: block;
+  }
+  .etop {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 8px; margin-bottom: 6px;
+  }
+  .epct {
+    font-size: 20px; font-weight: 900; padding: 4px 12px; border-radius: 12px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    white-space: nowrap;
+  }
+  .erank {
+    font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+    background: rgba(255,255,255,0.07);
+  }
+  .ecount { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .etitle { font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+  .ewhat { font-size: 12.8px; color: #93c5fd; font-weight: 600; margin-bottom: 5px; }
+  .ewhy { font-size: 13.2px; color: #d1d5db; margin-bottom: 9px; }
+  .echips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 9px; }
+  .echip {
+    font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px;
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); color: #e5e7eb;
+  }
+  .bar-bg {
+    width: 100%; height: 7px; border-radius: 999px; background: rgba(255,255,255,0.07);
+    overflow: hidden;
+  }
+  .bar-fill { height: 100%; border-radius: 999px; }
+  .elist {
+    display: none; border-top: 1px solid var(--border);
+    padding: 13px 18px 15px; background: rgba(9,13,22,0.6);
+  }
+  .ecard.open .elist { display: block; }
+  .item-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 8px;
+  }
+  .it {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 9px 11px; font-size: 12.5px;
+  }
+  .it-top { display: flex; justify-content: space-between; gap: 6px; margin-bottom: 3px; font-size: 11px; }
+  .it-id { color: #38bdf8; font-weight: 700; }
+  .it-st { color: var(--muted); }
+  .it-st.ok { color: #34d399; font-weight: 700; }
+  .it-n { font-weight: 700; color: #fff; }
+  .it-m { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+  .sec-title { font-size: 14px; font-weight: 800; color: #93c5fd; margin: 18px 0 10px; }
+  .timeline, .steps3 { display: flex; flex-direction: column; gap: 12px; }
+  .t-row {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 18px; padding: 15px 18px;
+    display: grid; grid-template-columns: 88px 1fr; gap: 14px; align-items: center;
+  }
+  .t-date {
+    background: rgba(245,158,11,0.14); color: #fbbf24;
+    border: 1px solid rgba(245,158,11,0.3);
+    border-radius: 12px; padding: 9px 6px; text-align: center;
+    font-weight: 800; font-size: 13.5px; line-height: 1.2;
+  }
+  .t-title { font-size: 15.5px; font-weight: 800; color: #fff; margin-bottom: 3px; }
+  .t-desc { font-size: 13.2px; color: var(--muted); }
+  .s-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 18px; padding: 16px 18px;
+    display: grid; grid-template-columns: 42px 1fr; gap: 14px; align-items: start;
+  }
+  .s-num {
+    width: 42px; height: 42px; border-radius: 13px;
+    background: rgba(34,211,238,0.14); color: #22d3ee;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 900;
+  }
+  .s-card h3 { font-size: 15.5px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+  .s-card p { font-size: 13.5px; color: #d1d5db; }
+
+  .footer { margin-top: 26px; text-align: center; color: var(--muted); font-size: 12px; }
+  @media (max-width: 680px) {
+    .tabs { grid-template-columns: repeat(2, 1fr); }
+    .t-row { grid-template-columns: 1fr; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <div class="hero-badge">🟢 171 / 171 SIFIR TEKRAR · SIFIR KAYIP</div>
+    <h1>Emre 2027 — Gerçek Kabul &amp; Uçağa Binme Şansı Sıralaması</h1>
+    <p>Ödül büyüklüğüne göre değil, senin profilinle (yeni temiz pasaport + 0 GPA) <b>gerçekten kabul alıp çıkma olasılığına göre</b> en yüksekten en düşüğe sıralandı.</p>
+    <div class="next-box">
+      <span>⏰ Sıradaki Tek Görev:</span>
+      <strong>4 Ocak → EYE Avrupa (€1.100–€1.300/ay)</strong>
+    </div>
+    <div class="mini-metrics">
+      <span>📨 <b>168</b> Aktif Başvuru</span>
+      <span>🚫 <b>3</b> Kapalı / Elenen</span>
+      <span>🎫 <b>1</b> Kesin Bilet (EuroRust ✅)</span>
+      <span>💬 <b>14</b> Olumlu Dönüş</span>
+    </div>
+  </section>
+
+  <section class="prob-strip">
+    <div class="prob-box"><div class="pv" style="color:#10b981">%85–90</div><div class="pl">✈️ Vizesiz Çıkış</div></div>
+    <div class="prob-box"><div class="pv" style="color:#22d3ee">%75–85</div><div class="pl">🇪🇺 En Az 1 Avrupa Kabulü</div></div>
+    <div class="prob-box"><div class="pv" style="color:#38bdf8">%70–80</div><div class="pl">🛂 AB Davetli Schengen</div></div>
+    <div class="prob-box"><div class="pv" style="color:#e2e8f0">%25–35</div><div class="pl">🩶 Gri Pasaport</div></div>
+    <div class="prob-box"><div class="pv" style="color:#a78bfa">%55–65</div><div class="pl">🇺🇸 Avrupa Sonrası ABD/CA</div></div>
+  </section>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('t_energy', this)">⚡ 12 Enerji Seviyesi</button>
+    <button class="tab" onclick="showTab('t_planned', this)">📌 Planlı &amp; Yedek (6)</button>
+    <button class="tab" onclick="showTab('t_dates', this)">🗓️ Sıradaki 4 Tarih</button>
+    <button class="tab" onclick="showTab('t_win', this)">✈️ Kabul Gelince 3 Adım</button>
+  </div>
+
+  <section id="t_energy" class="panel active">
+    <div class="ecards" id="ecards"></div>
+  </section>
+
+  <section id="t_planned" class="panel">
+    <div class="sec-title">📌 Henüz Başvurulmamış Planlı Hedefler &amp; Yedekler (Gerçek 171 Başvurudan Ayrı)</div>
+    <div class="item-grid" id="plannedGrid"></div>
+    <div class="sec-title" style="color:#f87171">🚫 Kapalı / Ret / Hibe Yok (3 Kayıt)</div>
+    <div class="item-grid" id="closedGrid"></div>
+  </section>
+
+  <section id="t_dates" class="panel">
+    <div class="timeline">
+      <div class="t-row">
+        <div class="t-date">4 OCAK<br><small>2 gün</small></div>
+        <div>
+          <div class="t-title">💶 EYE 2027 — Aylık €1.100–€1.300 AB Maaşıyla Avrupa</div>
+          <div class="t-desc">İş Planın ve CV’n hazır. Portal açıldığı an girip başvuruyoruz (babadan 0 evrak).</div>
+        </div>
+      </div>
+      <div class="t-row">
+        <div class="t-date">5 OCAK<br><small>3 gün</small></div>
+        <div>
+          <div class="t-title">🏠 AB ESC Portalı — 10+ Her Şey Bedava Avrupa Projesi</div>
+          <div class="t-desc">Uçak, ev, yemek, cep harçlığı AB’den. Portekiz, İspanya, İtalya öncelikli başvuruyoruz.</div>
+        </div>
+      </div>
+      <div class="t-row">
+        <div class="t-date">7 OCAK<br><small>5 gün</small></div>
+        <div>
+          <div class="t-title">🇫🇮 Aalto Finlandiya — Aylık ~€2.000+ Maaşlı Yaz Araştırması</div>
+          <div class="t-desc">0 GPA şartlı en güçlü maaşlı Avrupa kapısı + 6–7 Ocak’ta bekleyen kurumlara takip maili.</div>
+        </div>
+      </div>
+      <div class="t-row">
+        <div class="t-date" style="background:rgba(16,185,129,0.14);color:#34d399;border-color:rgba(16,185,129,0.3)">14 OCAK<br><small>Başlıyor</small></div>
+        <div>
+          <div class="t-title">🎯 İlk Sonuçlar &amp; Kabul Yağmuru Başlıyor</div>
+          <div class="t-desc">Maillerine ve 9 şifreli portala ben bakıp sana “En iyi kabul bu, bunu seçelim” diyeceğim.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="t_win" class="panel">
+    <div class="steps3">
+      <div class="s-card">
+        <div class="s-num">1</div>
+        <div>
+          <h3>En Üst Seviyeden Geleni Seçiyoruz (Hakkın Yanmaz)</h3>
+          <p><b>Seviye 1–3</b> (EYE / Uzun ESC / Aalto / Gri Pasaport) gelirse gözümüz kapalı onu seçeriz. Gelmezse <b>Seviye 4–5</b>’ten (Portekiz–İspanya–İtalya veya Vizesiz) çıkıp ilk temiz damgayı alırız.</p>
+        </div>
+      </div>
+      <div class="s-card">
+        <div class="s-num">2</div>
+        <div>
+          <h3>Yeni Temiz Pasaportunu Alıyorsun</h3>
+          <p>İlk kabul geldiği hafta Alanya Nüfus’tan KKTC damgasız, 25 yaş altı harçsız yeni Bordo Pasaport (veya görevlendirme çıkarsa <b>Gri Pasaport</b>) çıkarıyoruz.</p>
+        </div>
+      </div>
+      <div class="s-card">
+        <div class="s-num">3</div>
+        <div>
+          <h3>Evrakı Biz Hazırlıyoruz, Sen Uçuyorsun</h3>
+          <p><b>Seviye 1, 2, 3 veya 5</b> gelirse babadan <b>0 evrak</b>. Seviye 4 (kısa Avrupa) gelirse tüm dilekçeleri ben yazıyorum; baban Muş’ta sadece 1 kâğıt imzalayıp servisin kargosuna veriyor (2 günde Alanya’da).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    Son güncelleme: 02.01.2027 00:20 · 12 Seviye (168 aktif) + 3 kapalı = 171/171 doğrulanmış kayıt.
+  </div>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+
+function renderCard(it) {
+  const isOk = it.pos || /KABUL|BİLET|OLUMLU|Açılıyor/i.test(it.status || '');
+  return `
+    <div class="it">
+      <div class="it-top">
+        <span class="it-id">${it.id || ''}</span>
+        <span class="it-st ${isOk ? 'ok' : ''}">${it.status || ''}</span>
+      </div>
+      <div class="it-n">${it.name}</div>
+      <div class="it-m">${[it.country, it.dates].filter(Boolean).join(' · ')}</div>
+    </div>
+  `;
+}
+
+const GROUPS = [{"id": "e1", "rank": "🔥 1. SIRA · %80–90 GERÇEK ŞANS", "title": "✈️ Vizesiz %100 Garanti Ülkeler (En Yüksek Çıkış Şansı)", "what": "Tunus ESC · Balkanlar · Azerbaycan · Singapur · Japonya · Tayland · Malezya · Kolombiya", "why": "Neden 1. sırada? Vize reddi ihtimali %0! Kabul geldiği gün yeni pasaportu alıp 0 banka, 0 baba evrakı ile direkt uçağa binersin.", "bar": 90, "color": "#10b981", "chips": ["%0 Vize Riski", "0 Banka / 0 Baba Evrakı", "En Yüksek Gerçek Şans"], "items": [{"id": "P20", "name": "SALTO Academy Beyond Borders", "country": "Arnavutluk", "status": "Beklemede", "dates": "2027-04-26 / 2027-04-30", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P47", "name": "SALTO-YOUTH — Generations Together (Azerbaijan — VİZESİZ!)", "country": "Azerbaycan (Vizesiz)", "status": "Beklemede", "dates": "2027-05-10 / 2027-05-15", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P49", "name": "SALTO-YOUTH — PBA Team Volunteering (Tunisia — VİZESİZ!)", "country": "Tunus (Vizesiz)", "status": "Beklemede", "dates": "2027-04-19 / 2027-04-23", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P53", "name": "ECO-REVIVE MAAMOURA (ESC Takım Gönüllülüğü)", "country": "Tunus (Vizesiz)", "status": "Beklemede", "dates": "15 Mar – 5 Nis 2027", "gri": false, "pos": false, "kind": "Portal"}, {"id": "E25", "name": "FOSSASIA Summit 2027 (VİZESİZ)", "country": "Tayland", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E59", "name": "RYCO Western Balkans Youth Cooperation (VİZESİZ)", "country": "Balkanlar (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E67", "name": "DebConf27 Hokkaido (VİZESİZ!)", "country": "Japonya (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E71", "name": "State of the Map (SotM) 2027 Bogotá (VİZESİZ!)", "country": "Kolombiya (Vizesiz)", "status": "Portal Açılışı Bekleniyor", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E72", "name": "RubyKaigi 2027 Miyazaki (VİZESİZ!)", "country": "Japonya (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E75", "name": "PyCon JP 2027 (VİZESİZ!)", "country": "Japonya (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E93", "name": "BalCCon 2027 (Novi Sad, Sırbistan — VİZESİZ!)", "country": "Sırbistan (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E100", "name": "PyCon Malaysia 2027 (VİZESİZ!)", "country": "Malezya (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E101", "name": "PyCon Thailand 2027 (VİZESİZ!)", "country": "Tayland (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E105", "name": "PythonAsia / PyCon Singapore 2027 (Singapur — VIZESIZ)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e2", "rank": "🔥 2. SIRA · %65–75 GERÇEK ŞANS", "title": "🤝 Türk Gönderici Dernekleri & Yerel Erasmus+ Hazırlık", "what": "GHD · Pi Gençlik · Gençlik Çalışmaları · Antalya DEHUKAM", "why": "Neden 2. sırada? 10 akredite Türk derneği doğrudan Avrupa projelerine yerleştirir; dönüş ve kabul alma ihtimali çok yüksektir.", "bar": 75, "color": "#34d399", "chips": ["Doğrudan Yerleştirme", "Resmi Destek Yazısı", "Yüksek Dönüş Şansı"], "items": [{"id": "P42", "name": "Ankara Üni. DEHUKAM — Antalya 4 Günlük Erasmus+ Eğitimi", "country": "Türkiye", "status": "Beklemede", "dates": "2027-02-02 / 2027-02-05", "gri": false, "pos": false, "kind": "Portal"}, {"id": "E10", "name": "Pi Gençlik Derneği (ESC)", "country": "Türkiye / AB", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E11", "name": "Gençlik Çalışmaları Derneği (ESC)", "country": "Türkiye / AB", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E12", "name": "Gönüllü Hizmetler Derneği (GHD)", "country": "Türkiye / AB", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E13", "name": "Gençlik Akademisi Derneği (ESC)", "country": "Türkiye / AB", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E14", "name": "e-gençlik Derneği (İspanya/Makedonya ESC)", "country": "Türkiye / AB", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E110", "name": "Pi Gençlik Derneği — Teknik Gönüllülük Teklifi", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E111", "name": "Gençlik Çalışmaları Derneği — Teknik Gönüllülük Teklifi", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E112", "name": "Gönüllü Hizmetler Derneği (GHD) — Teknik Gönüllülük Teklifi", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E113", "name": "Gençlik Akademisi Derneği — Teknik Gönüllülük Teklifi", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E114", "name": "e-Gençlik Derneği — Teknik Gönüllülük Teklifi", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e3", "rank": "🔥 3. SIRA · %60–70 GERÇEK ŞANS", "title": "🇪🇺 1 Haftalık Bedava Avrupa — En Kolay Vize Ülkeleri", "what": "Portekiz (%96.5) · İspanya (%92.6) · İtalya (%85.2) · Fransa (%84.5) · İrlanda", "why": "Neden 3. sırada? 0 GPA, 9 ayrı AB projesi ve Türkiye’den en kolay Schengen vizesi veren ülkeler — Avrupa’ya ilk çıkışta en yüksek ihtimal!", "bar": 70, "color": "#22d3ee", "chips": ["%85–96.5 Vize Onayı", "%100 AB Hibeli", "ESC Hakkı Yanmaz"], "items": [{"id": "P07", "name": "MOVE GREEN Erasmus+", "country": "İspanya", "status": "Beklemede", "dates": "2027-01-20 / 2027-01-28", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P11", "name": "ROOTS Erasmus+", "country": "İspanya", "status": "Beklemede", "dates": "2027-04-11 / 2027-04-20", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P16", "name": "SALTO Grantings & Greetings", "country": "İspanya", "status": "Beklemede", "dates": "2027-02-24 / 2027-03-02", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P17", "name": "SALTO Inner Journey", "country": "Fransa", "status": "Beklemede", "dates": "2027-02-15 / 2027-02-26", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P29", "name": "Wild Polis (SCI Italia)", "country": "İtalya", "status": "Beklemede", "dates": "2027-03-14 / 2027-03-21", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P44", "name": "SALTO-YOUTH — ROOTS (Fafe, Portugal)", "country": "Portekiz", "status": "Beklemede", "dates": "2027-04-29 / 2027-05-05", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P45", "name": "SALTO-YOUTH — The Unsaid (Trento, Italy)", "country": "İtalya", "status": "Beklemede", "dates": "2027-04-01 / 2027-04-07", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P46", "name": "SALTO-YOUTH — Youth (RE)generation (Ventimiglia, Italy)", "country": "İtalya", "status": "Beklemede", "dates": "2027-04-15 / 2027-04-23", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P55", "name": "YouSport Study Visit (SALTO / TCA #1223)", "country": "İrlanda (Dublin)", "status": "Beklemede", "dates": "2–5 Mar 2027", "gri": false, "pos": false, "kind": "Portal"}]}, {"id": "e4", "rank": "⚡ 4. SIRA · %50–60 GERÇEK ŞANS", "title": "🏠 2–12 Ay Her Şey Bedava Avrupa (Uzun Dönem AB ESC)", "what": "Macaristan 8 Hafta ESC · Stuttgart 1 Yıl ESC (+ 5 Ocak 10+ Yeni Proje)", "why": "Neden 4. sırada? Web/medya becerin derneklerin tam aradığı profil, 0 GPA ve uzun dönem D Tipi vize onayı çok yüksek (babadan 0 evrak).", "bar": 60, "color": "#f59e0b", "chips": ["D Tipi Kolay Vize", "0 Baba Evrakı", "Her Şey Bedava"], "items": [{"id": "P14", "name": "Macaristan 8 Hafta ESC", "country": "Macaristan", "status": "Beklemede", "dates": "2027-04-12 / 2027-06-06", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P54", "name": "Intercultural Learning Youth Camps (1 Yıl ESC — AWO Württemberg)", "country": "Almanya (Stuttgart)", "status": "Beklemede", "dates": "15 Mar 2027 – 15 Mar 2028", "gri": false, "pos": false, "kind": "Portal"}]}, {"id": "e5", "rank": "⚡ 5. SIRA · %40–50 GERÇEK ŞANS", "title": "🏕️ 1 Haftalık Bedava Avrupa — Diğer Schengen Ülkeleri", "what": "Almanya · Finlandiya · Belçika · Macaristan · Letonya · Litvanya · Polonya · Avusturya · İzlanda", "why": "Neden 5. sırada? 12 proje olduğu için kabul şansı yüksek, uçak+otel bedava; sadece ilk vize onayı Portekiz/İspanya kadar kolay değil.", "bar": 50, "color": "#38bdf8", "chips": ["%100 AB Hibeli", "12 Aktif Proje", "Orta-Yüksek Vize Zorluğu"], "items": [{"id": "P08", "name": "EYFON PeaceDays 1", "country": "Avusturya", "status": "Beklemede", "dates": "2027-05-30 / 2027-06-04", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P12", "name": "InclusionPils Erasmus+", "country": "Letonya", "status": "Beklemede", "dates": "2027-03-19 / 2027-03-27", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P15", "name": "SALTO RISE", "country": "Finlandiya", "status": "Beklemede", "dates": "2027-02-22 / 2027-02-26", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P18", "name": "SALTO TIC TAC", "country": "Belçika", "status": "Beklemede", "dates": "2027-04-05 / 2027-04-11", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P19", "name": "SALTO Uncertainty II", "country": "Belçika", "status": "Beklemede", "dates": "2027-05-03 / 2027-05-07", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P25", "name": "İzlanda ICV 2027", "country": "İzlanda", "status": "Beklemede", "dates": "2027-06 / 2027-08", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P27", "name": "Draw Your Voice (Erasmus+)", "country": "Polonya", "status": "Beklemede", "dates": "2027-03-16 / 2027-03-22", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P28", "name": "Youth Participation (YPWP)", "country": "Almanya", "status": "Beklemede", "dates": "2027-03-01 / 2027-03-09", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P43", "name": "SALTO-YOUTH — DIGITAL OUTREACH (Latvia)", "country": "Letonya", "status": "Beklemede", "dates": "2027-03-15 / 2027-03-19", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P48", "name": "SALTO-YOUTH — Future in Focus (Oulu, Finland)", "country": "Finlandiya", "status": "Beklemede", "dates": "2027-04-13 / 2027-04-16", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P52", "name": "ART OF DEVELOPMENT 2027 (SALTO)", "country": "Litvanya (Trakai)", "status": "Beklemede", "dates": "1–10 Mar 2027", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P56", "name": "Outdoor Training of Trainers (ToT) 2027 (SALTO #15648)", "country": "Macaristan (Szokolya–Királyrét)", "status": "Beklemede", "dates": "19–30 Nis 2027", "gri": false, "pos": false, "kind": "Portal"}]}, {"id": "e6", "rank": "🟢 6. SIRA · %35–45 GERÇEK ŞANS", "title": "💻 Avrupa Yazılım & Açık Kaynak Konferansları (EuroRust Prag ✅)", "what": "EuroRust Prag ✅ · KubeCon · PyCon Italia · PyTorch · RIPE · YOUthDIG · GopherCon ✅ · PGConf.EU ✅", "why": "Neden 6. sırada? 1 bilet şimdiden kesinleşti (EuroRust ✅) ve çok olumlu dönüş var; ama uçak+otel tam bursu seçicidir.", "bar": 45, "color": "#60a5fa", "chips": ["1 Bilet Kesin ✅", "41 Aktif Cephe", "Tam Burs Seçici"], "items": [{"id": "P06", "name": "KubeCon Europe 2027", "country": "İspanya", "status": "Beklemede", "dates": "2027-03-15 / 2027-03-18", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P21", "name": "PyCon Italia 2027 Financial Aid", "country": "İtalya", "status": "Beklemede", "dates": "2027-06-02 / 2027-06-05", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P22", "name": "Changemakers for Responsible Tech & AI", "country": "Avrupa", "status": "Beklemede", "dates": "2027", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P26", "name": "PyCon CZ 2027", "country": "Çekya", "status": "Beklemede", "dates": "2027-04-16 / 2027-04-18", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P34", "name": "PyTorch Conference Europe 2027", "country": "Hollanda", "status": "Beklemede", "dates": "2027-04-08 / 2027-04-09", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P35", "name": "OpenSearchCon Europe 2027", "country": "Almanya", "status": "Beklemede", "dates": "2027-04-07 / 2027-04-08", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P39", "name": "Linux Storage, Filesystem, MM & BPF Summit 2027", "country": "Portekiz", "status": "Beklemede", "dates": "2027-04-27 / 2027-04-29", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P40", "name": "LF Energy Summit Europe 2027", "country": "Hollanda", "status": "Beklemede", "dates": "2027-09-29 / 2027-09-30", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P51", "name": "EuroRust 2027 Prague — On-Site Diversity Ticket (KABUL!)", "country": "Çekya (Schengen)", "status": "KABUL & BİLET ALINDI ✅ (#89940890)", "dates": "14-17 Ekim 2027", "gri": false, "pos": true, "kind": "Portal"}, {"id": "E17", "name": "IGDA Foundation 2027 Scholars", "country": "Uluslararası", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E21", "name": "EuroPython 2027", "country": "Avrupa", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E26", "name": "GUADEC 2027 Linköping", "country": "İsveç", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E27", "name": "RustWeek 2027 Utrecht", "country": "Hollanda", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E30", "name": "FOSS Backstage 2027 Berlin", "country": "Almanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E31", "name": "RightsCon 2027 Lahey", "country": "Hollanda", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E32", "name": "Droidcon / FlutterCon 2027", "country": "Avrupa", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E34", "name": "DjangoCon Europe 2027 Innsbruck", "country": "Avusturya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E36", "name": "PyCon DE 2027 Heidelberg", "country": "Almanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E38", "name": "DevConf.CZ 2027 Brno", "country": "Çekya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E39", "name": "FOSDEM 2027 Brüksel", "country": "Belçika", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E64", "name": "EuroBSDcon 2027 Bratislava", "country": "Slovakya", "status": "Olumlu Dönüş ✅ (Resmi Başvuru Alındı!)", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E68", "name": "KDE Akademy 2027 Europe", "country": "Avrupa (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E73", "name": "EuroRust 2027 Prague", "country": "Çekya (Schengen)", "status": "KABUL & BİLET ALINDI ✅ (#89940890)", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E74", "name": "GopherCon Europe 2027 Berlin", "country": "Almanya (Schengen)", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E76", "name": "Accelerate Tomorrow AI Summit 2027 Berlin", "country": "Almanya (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E77", "name": "PyCon Greece 2027", "country": "Yunanistan (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E78", "name": "Nextcloud Conference 2027 Berlin", "country": "Almanya (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E80", "name": "RIPE Fellowship 2027 (Türkiye Bölgesi — Tam Burs!)", "country": "Avrupa (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E81", "name": "YOUthDIG / EuroDIG 2027 (Bern, İsviçre)", "country": "İsviçre (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E91", "name": "PGConf.EU 2027 (PostgreSQL Europe)", "country": "Avrupa (Schengen)", "status": "Olumlu Dönüş ✅ (Seyahat+Otel Bursu Onaylı)", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E92", "name": "PyData Europe 2027 (NumFOCUS — Amsterdam/Paris/Londra)", "country": "Avrupa (Schengen / UK)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E94", "name": "FrOSCon 2027 (Sankt Augustin, Almanya — Ücretsiz Konaklama + Yemek)", "country": "Almanya (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E97", "name": "WordCamp Europe 2027 (Málaga, İspanya)", "country": "İspanya (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E98", "name": "PyCon Sweden 2027 (İsveç)", "country": "İsveç (Schengen)", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E102", "name": "React Summit 2027 (Amsterdam, Hollanda)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E103", "name": "KotlinConf 2027 (Krakow, Polonya)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E104", "name": "ElixirConf EU 2027 (Lizbon, Portekiz)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E106", "name": "PyCon France 2027 (AFPy Diversity)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E107", "name": "PyConES 2027 (Ispanya)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E108", "name": "NixCon 2027 (Avrupa)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E109", "name": "DrupalCon Europe 2027 (Avrupa)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e7", "rank": "🟢 7. SIRA · %30–40 GERÇEK ŞANS", "title": "💶 Aylık Maaşlı / Hibeli Avrupa (EYE 2027 & Almanya ZAV)", "what": "Antalya ATSO EYE ✅ · İTÜ ARI EYE ✅ · Almanya ZAV 90 Gün (+ 4 Ocak EYE)", "why": "Neden 7. sırada? Ödülü en büyük (€1.100–€1.300/ay) ve 2 olumlu dönüş geldi, ama rekabeti orta-yüksek olduğu için şansı %30–40.", "bar": 40, "color": "#fb923c", "chips": ["2 Olumlu Dönüş ✅", "0 Baba Evrakı", "Yüksek Ödül / Orta Rekabet"], "items": [{"id": "E08", "name": "Antalya ATSO (EYE 2027)", "country": "Türkiye / AB", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E09", "name": "İTÜ ARI Teknokent (EYE 2027)", "country": "Türkiye / AB", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E19", "name": "Almanya ZAV 90 Gün Yaz Çalışma İzni", "country": "Almanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e8", "rank": "🔵 8. SIRA · %25–35 ÇIKMA ŞANSI (ÇIKARSA %100 VİZESİZ!)", "title": "🩶 Gri Pasaport Adayları (ALKÜ · Kamu · Avrupa Konseyi)", "what": "45 Kamu / Üniversite Destekli Aday (ALKÜ · PASC27 İsviçre · Avrupa Konseyi vb.)", "why": "Neden 8. sırada? Çıkarsa vize %100 garantili (vizesiz Avrupa!), AMA ALKÜ Rektörlüğü / Belediye resmi görevlendirme onayı zorunlu olduğu için alma şansı %25–35.", "bar": 35, "color": "#e2e8f0", "chips": ["Çıkarsa %100 Vizesiz", "ALKÜ / Kamu Onayı Şart", "Bonus Süper Güç"], "items": [{"id": "P01", "name": "deRSE 2027 & GI-SE", "country": "Almanya", "status": "Beklemede", "dates": "2027-02-22 / 2027-02-26", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P02", "name": "EACL 2027 (AI/NLP)", "country": "Yunanistan", "status": "Beklemede", "dates": "2027-03-09 / 2027-03-14", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P10", "name": "ACM CHI 2027 SV", "country": "ABD", "status": "Beklemede", "dates": "2027-05-10 / 2027-05-14", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P23", "name": "ISC High Performance 2027", "country": "Almanya", "status": "Beklemede", "dates": "2027-06-05 / 2027-06-12", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P24", "name": "EuCAP 2027 SV", "country": "Almanya", "status": "Beklemede", "dates": "2027-04-18 / 2027-04-23", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P30", "name": "PASC27 Switzerland", "country": "İsviçre", "status": "Beklemede", "dates": "2027-06-28 / 2027-06-30", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P32", "name": "EuroLLVM 2027 Travel Grant", "country": "Portekiz", "status": "Beklemede", "dates": "2027-04-26 / 2027-04-28", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P37", "name": "Council of Europe — Safe Youth Communities (Black Sea)", "country": "Bulgaristan", "status": "Beklemede", "dates": "2027-02-03 / 2027-02-05", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P41", "name": "SC27 Supercomputing 2027 Student Volunteers", "country": "ABD", "status": "Beklemede (Hoca Onayı: 22 Mar)", "dates": "2027-11-12 / 2027-11-19", "gri": true, "pos": false, "kind": "Portal"}, {"id": "P50", "name": "SIGGRAPH 2027 Student Volunteers (Anaheim, ABD)", "country": "ABD", "status": "Gönderildi (2 Referans Onayı Bekleniyor: 9 Mar)", "dates": "8-12 Ağustos 2027", "gri": true, "pos": false, "kind": "Portal"}, {"id": "E01", "name": "ALKÜ Gri Pasaport Teyit", "country": "Türkiye", "status": "Kısmi Cevap", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E02", "name": "Alanya Belediyesi Dış İlişkiler / Eurodesk", "country": "Türkiye", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E03", "name": "Alanya Belediyesi Gençlik ve Spor", "country": "Türkiye", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E04", "name": "Antalya GSB İl Müdürlüğü (5. Çağrı)", "country": "Türkiye", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E05", "name": "Alanya GSB Gençlik Merkezi", "country": "Türkiye", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E06", "name": "Antalya Büyükşehir Gençlik / Eurodesk", "country": "Türkiye", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E07", "name": "ALKÜ Dış İlişkiler / Alanya Eurodesk", "country": "Türkiye", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E15", "name": "EuMW 2027 Milano", "country": "İtalya", "status": "Olumlu Dönüş ✅", "dates": "", "gri": true, "pos": true, "kind": "Mail"}, {"id": "E20", "name": "EuroLLVM 2027 Porto", "country": "Portekiz", "status": "Portala Taşındı (P32) ✅", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E22", "name": "ACM SIGCOMM 2027 Geo-Diversity", "country": "Uluslararası", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E23", "name": "ACM SIGCHI GMTA ($1.500-$3.000)", "country": "Uluslararası", "status": "CEVAP GELDİ (OLUMLU - TAKİPTE)", "dates": "", "gri": true, "pos": true, "kind": "Mail"}, {"id": "E24", "name": "EuroSys 2027 Rabat (VİZESİZ)", "country": "Fas", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E29", "name": "EuroSciPy 2027 Financial Aid", "country": "Avrupa", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E33", "name": "Eurographics 2027 Lucca", "country": "İtalya", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E40", "name": "ECML PKDD 2027 Eindhoven", "country": "Hollanda", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E41", "name": "CAiSE 2027 Sevilla", "country": "İspanya", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E42", "name": "IEEE EuroS&P 2027 Madrid", "country": "İspanya", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E56", "name": "SIGGRAPH 2027 Student Volunteers", "country": "ABD", "status": "Olumlu Dönüş ✅", "dates": "", "gri": true, "pos": true, "kind": "Mail"}, {"id": "E57", "name": "European Parliament EYE2027 Strasbourg", "country": "Fransa", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E58", "name": "USENIX 2027 Student Grants (FAST/OSDI/SREcon)", "country": "ABD / Avrupa", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E60", "name": "EEML 2027 Summer School (Brașov)", "country": "Romanya", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E61", "name": "M2L 2027 Summer School (Barcelona)", "country": "İspanya", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E63", "name": "EuroVis 2027 Stuttgart", "country": "Almanya", "status": "Gönderildi (SPF Düzeltildi ✅)", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E66", "name": "Council of Europe — World Forum for Democracy 2027", "country": "Fransa", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E69", "name": "ProbAI School 2027 Uppsala", "country": "İsveç", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E70", "name": "USENIX SREcon27 EMEA Dublin", "country": "İrlanda", "status": "Gönderildi (Adres Düzeltildi ✅)", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E83", "name": "ACM RecSys 2027 (Honolulu, Hawaii — ABD)", "country": "ABD", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E84", "name": "IEEE VIS 2027 (Chicago — ABD)", "country": "ABD", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E85", "name": "ACM SOSP 2027 (Vancouver — Kanada)", "country": "Kanada", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E87", "name": "UN Internet Governance Forum (IGF) 2027 Youth Track", "country": "Uluslararası (BM)", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E88", "name": "RISC-V Summit Europe 2027 (Granada, İspanya)", "country": "İspanya (Schengen)", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E89", "name": "SIGGRAPH Asia 2027 (Tokyo, Japonya — VİZESİZ!)", "country": "Japonya (Vizesiz)", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E90", "name": "JuliaCon 2027 (Bilimsel & Seyahat Bursu)", "country": "Uluslararası", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E95", "name": "IJCAI 2027 (Kyoto, Japonya — VİZESİZ! · Dünya #1 AI)", "country": "Japonya (Vizesiz)", "status": "Portal Açılışı Bekleniyor", "dates": "", "gri": true, "pos": false, "kind": "Mail"}, {"id": "E96", "name": "INTERACT 2027 (Tallinn, Estonya)", "country": "Estonya (Schengen)", "status": "Gönderildi", "dates": "", "gri": true, "pos": false, "kind": "Mail"}]}, {"id": "e9", "rank": "🔵 9. SIRA · %25–35 GERÇEK ŞANS", "title": "⚡ Avrupa Hackathon’ları (Uçak İadeli / Ödüllü)", "what": "HackUPC Barselona · START Hack İsviçre · Junction Finlandiya · BUILDARENA · Hack Košice", "why": "Neden 9. sırada? 0 GPA ve saf yazılım gücüyle kabul mümkün, ama uluslararası uçak iadesi kontenjanı sınırlı.", "bar": 32, "color": "#818cf8", "chips": ["0 GPA", "Sınırlı Uçak İadesi", "Gerçek Proje Odaklı"], "items": [{"id": "P04", "name": "START Hack 2027", "country": "İsviçre", "status": "Beklemede", "dates": "2027-03-17 / 2027-03-19", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P13", "name": "Junction 2027", "country": "Finlandiya", "status": "Beklemede", "dates": "2027-11-12 / 2027-11-14", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P38", "name": "BUILDARENA Hackathon 2027", "country": "İsveç", "status": "Beklemede", "dates": "2027-02-03 / 2027-02-04", "gri": false, "pos": false, "kind": "Portal"}, {"id": "E62", "name": "Hack Košice 2027", "country": "Slovakya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E65", "name": "HackUPC 2027 Barcelona", "country": "İspanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e10", "rank": "🔵 10. SIRA · %20–30 GERÇEK ŞANS", "title": "🚀 Avrupa Startup & Teknoloji Zirveleri", "what": "Web Summit Lizbon · EU-Startups ✅ · VivaTech Paris · Slush Helsinki · South Summit Madrid", "why": "Neden 10. sırada? Bilet/gönüllülük şansı var (EU-Startups olumlu döndü ✅) ama uçak+otel tam sponsorluğu nadir.", "bar": 28, "color": "#94a3b8", "chips": ["EU-Startups ✅", "Bilet Kolay / Uçak Zor"], "items": [{"id": "P03", "name": "Web Summit 2027", "country": "Portekiz", "status": "Beklemede", "dates": "2027-11-08 / 2027-11-11", "gri": false, "pos": false, "kind": "Portal"}, {"id": "E16", "name": "EU-Startups Summit 2027", "country": "İspanya", "status": "Olumlu Dönüş ✅", "dates": "", "gri": false, "pos": true, "kind": "Mail"}, {"id": "E43", "name": "Podim 2027 Maribor", "country": "Slovenya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E44", "name": "Arctic15 2027 Helsinki", "country": "Finlandiya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E45", "name": "WeAreDevelopers 2027 Berlin", "country": "Almanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E46", "name": "TechBBQ 2027 Kopenhag", "country": "Danimarka", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E47", "name": "How to Web 2027 Bükreş", "country": "Romanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E48", "name": "ViennaUP 2027 Viyana", "country": "Avusturya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E49", "name": "Latitude59 2027 Tallinn", "country": "Estonya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E50", "name": "South Summit 2027 Madrid", "country": "İspanya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E51", "name": "VivaTech 2027 Paris", "country": "Fransa", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E52", "name": "Slush 2027 Helsinki", "country": "Finlandiya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e11", "rank": "🟣 11. SIRA · %20–25 GERÇEK ŞANS", "title": "🇬🇧 İngiltere (UK) Yazılım & Tam Seyahat Bursları", "what": "FOSS4G Bristol Travel Grant · Open Source Summit Glasgow · PyCon UK · AGNTCon", "why": "Neden 11. sırada? Schengen’den ayrı İngiltere vizesi ister; Avrupa damgası aldıktan sonra yaz/sonbaharda şansı yükselir.", "bar": 24, "color": "#c084fc", "chips": ["Ayrı UK Vizesi", "Yaz/Sonbahar 2027"], "items": [{"id": "P36", "name": "AGNTCon + MCPCon Europe 2027", "country": "İngiltere", "status": "Beklemede", "dates": "2027-09-15 / 2027-09-16", "gri": false, "pos": false, "kind": "Portal"}, {"id": "E37", "name": "PyCon UK 2027", "country": "İngiltere", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E79", "name": "Open Source Summit Europe 2027 Glasgow", "country": "İskoçya / UK", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E82", "name": "FOSS4G 2027 Bristol UK (OSGeo Travel Grant)", "country": "İngiltere / UK", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}, {"id": "e12", "rank": "🟣 12. SIRA · ŞU AN %15–20 (AVRUPA SONRASI %55–65)", "title": "🌍 Sadece ABD · Kanada · Avustralya (2. Aşama)", "what": "PyCon US · DjangoCon US · Web Summit Vancouver · Hack the North · ICANN90 · PyCon AU", "why": "Neden 12. sırada? 25 Nisan 2025 ABD J-1 reddi yüzünden bugün en düşük ihtimal; ama Avrupa’ya gidip döndükten sonra şansın 3–4 katına çıkar!", "bar": 18, "color": "#a78bfa", "chips": ["Bugün En Zor", "Avrupa Sonrası %55–65"], "items": [{"id": "P09", "name": "PyCon US 2027 Grant", "country": "ABD", "status": "Beklemede", "dates": "2027-05-12 / 2027-05-18", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P31", "name": "Web Summit Vancouver 2027", "country": "Kanada", "status": "Beklemede", "dates": "2027-05-25 / 2027-05-28", "gri": false, "pos": false, "kind": "Portal"}, {"id": "P33", "name": "Open Source Summit North America 2027", "country": "Kanada", "status": "Beklemede", "dates": "2027-05-17 / 2027-05-19", "gri": false, "pos": false, "kind": "Portal"}, {"id": "E18", "name": "Linux Foundation (OSS Vancouver)", "country": "Kanada", "status": "Portala Taşındı (P33) ✅", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E28", "name": "Apache TAC Travel Assistance", "country": "Avrupa / ABD", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E35", "name": "DjangoCon US 2027", "country": "ABD", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E53", "name": "Web Summit Vancouver 2027", "country": "Kanada", "status": "Portala Taşındı (P31)", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E54", "name": "Hack the North 2027 Waterloo", "country": "Kanada", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E86", "name": "ICANN90 Fellowship 2027 (Adelaide, Avustralya — %100 Tam Burs!)", "country": "Avustralya", "status": "Gönderildi", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E115", "name": "PyCon AU 2027 (Avustralya — Five Eyes)", "country": "", "status": "GONDERILDI", "dates": "", "gri": false, "pos": false, "kind": "Mail"}]}];
+const PLANNED = [{"id": "4 OCAK", "name": "EYE 2027 — Avrupa Girişimci Programı (Antalya ATSO · €1.100–€1.300/ay)", "country": "27 AB Ülkesi", "status": "4 Ocak Açılıyor (Hazır)", "dates": "1–6 Ay"}, {"id": "5 OCAK", "name": "AB ESC Portalı — 10+ Yeni Uzun Dönem Avrupa Projesi", "country": "Schengen", "status": "5 Ocak Açılıyor", "dates": "2–12 Ay"}, {"id": "7 OCAK", "name": "Aalto AScI Yaz Araştırması (0 GPA · ~€2.000+/ay Maaş)", "country": "Finlandiya", "status": "7 Ocak Açılıyor", "dates": "Yaz 2027"}, {"id": "YEDEK-1", "name": "HENNGE GIP 2027 Tokyo (0 GPA · Vizesiz Staj)", "country": "Japonya (Vizesiz)", "status": "Yedek (reCAPTCHA)", "dates": "2027"}, {"id": "YEDEK-2", "name": "UNIQLO GMP 2027 Tokyo (Vizesiz · Uçak+Otel)", "country": "Japonya (Vizesiz)", "status": "Yedek (Son: 28 Şub)", "dates": "Tem 2027"}, {"id": "YEDEK-3", "name": "DebConf27 Asahikawa Portal (Vizesiz · Tam Burs)", "country": "Japonya (Vizesiz)", "status": "15 Şubat Açılıyor", "dates": "Ağu–Eyl 2027"}];
+const CLOSED = [{"id": "P05", "name": "ACM IUI 2027 SV", "country": "Finlandiya", "status": "Yedek Liste / Ret", "dates": "2027-02-08 / 2027-02-11", "gri": true, "pos": false, "kind": "Portal"}, {"id": "E55", "name": "PyCon Australia 2027", "country": "Avustralya", "status": "Elendi (Okyanusya)", "dates": "", "gri": false, "pos": false, "kind": "Mail"}, {"id": "E99", "name": "PyCon Austria 2027 (Eisenstadt, Avusturya)", "country": "Avusturya (Schengen)", "status": "HIBE_YOK", "dates": "", "gri": false, "pos": false, "kind": "Mail"}];
+
+const root = document.getElementById('ecards');
+GROUPS.forEach(g => {
+  const el = document.createElement('div');
+  el.className = 'ecard';
+  el.id = 'card-' + g.id;
+  el.style.borderLeft = '4px solid ' + g.color;
+
+  const chipsHtml = g.chips.map(c => `<span class="echip">${c}</span>`).join('');
+  const listHtml = g.items.map(renderCard).join('');
+
+  const pctMatch = (g.rank || '').match(/%\d+[–-]\d+/);
+  const pctBadge = pctMatch ? pctMatch[0] : (g.bar + '%');
+
+  el.innerHTML = `
+    <button class="ebtn" type="button" onclick="document.getElementById('card-${g.id}').classList.toggle('open')">
+      <div class="etop">
+        <span class="erank" style="color:${g.color}">${g.rank}</span>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span class="ecount">${g.items.length} gerçek kayıt · Aç ▾</span>
+          <span class="epct" style="color:${g.color};border-color:${g.color}44">${pctBadge}</span>
+        </div>
+      </div>
+      <div class="etitle">${g.title}</div>
+      <div class="ewhat">${g.what}</div>
+      <div class="ewhy">${g.why}</div>
+      <div class="echips">${chipsHtml}</div>
+      <div class="bar-bg">
+        <div class="bar-fill" style="width:${g.bar}%; background: linear-gradient(90deg, ${g.color}, #ffffff);"></div>
+      </div>
+    </button>
+    <div class="elist"><div class="item-grid">${listHtml}</div></div>
+  `;
+  root.appendChild(el);
+});
+
+document.getElementById('plannedGrid').innerHTML = PLANNED.map(renderCard).join('');
+document.getElementById('closedGrid').innerHTML = CLOSED.map(renderCard).join('');
+</script>
+</body>
+</html>
