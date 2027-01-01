@@ -60,6 +60,20 @@
       a.href = 'https://wa.me/905343503630?text=' + encodeURIComponent(waMsg);
     });
 
+    const langLabels = { tr: 'Türkçe', en: 'English', ru: 'Русский' };
+    const othersMap = { tr: ['en', 'ru'], en: ['tr', 'ru'], ru: ['tr', 'en'] };
+    const btn1 = document.getElementById('lang-btn-1');
+    const btn2 = document.getElementById('lang-btn-2');
+    if (btn1 && btn2) {
+      const [l1, l2] = othersMap[lang] || ['en', 'ru'];
+      btn1.textContent = langLabels[l1];
+      btn1.dataset.targetLang = l1;
+      btn1.setAttribute('aria-label', langLabels[l1]);
+      btn2.textContent = langLabels[l2];
+      btn2.dataset.targetLang = l2;
+      btn2.setAttribute('aria-label', langLabels[l2]);
+    }
+
     const langBtn = document.getElementById('lang-toggle-btn');
     if (langBtn) {
       const nextMap = { tr: 'en', en: 'ru', ru: 'tr' };
@@ -103,6 +117,16 @@
     const qLang = (params.get('lang') || '').toLowerCase();
     const initialLang = detectLang();
     applyLang(initialLang, VALID_LANGS.includes(qLang));
+
+    const btn1 = document.getElementById('lang-btn-1');
+    const btn2 = document.getElementById('lang-btn-2');
+    [btn1, btn2].forEach(b => {
+      if (b) {
+        b.addEventListener('click', () => {
+          applyLang(b.dataset.targetLang || 'en', true);
+        });
+      }
+    });
 
     const langBtn = document.getElementById('lang-toggle-btn');
     if (langBtn) {

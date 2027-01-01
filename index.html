@@ -212,7 +212,7 @@
 <link rel="stylesheet" href="portfolio.css?v=20270109">
 <link rel="stylesheet" href="experience.css?v=20270104">
 <link rel="stylesheet" href="welcome-modal.css?v=20270104">
-<script src="lang-auto.js?v=20270114" defer></script>
+<script src="lang-auto.js?v=20270115" defer></script>
 <script src="hero.js?v=20270114" defer></script>
 <script src="navigation.js?v=20270102" defer></script>
 <script src="portfolio.js?v=20270114" defer></script>
@@ -236,7 +236,10 @@
       <li><a href="#iletisim" data-tr="İletişim" data-en="Contact" data-ru="Контакты">İletişim</a></li>
     </ul></nav>
     <div class="nav-cta">
-      <button type="button" id="lang-toggle-btn" class="lang-pill-btn" data-next-lang="en">EN · English</button>
+      <div class="lang-switch-group" style="display:inline-flex;gap:6px;align-items:center">
+        <button type="button" id="lang-btn-1" class="lang-pill-btn" data-target-lang="en" style="padding:6px 11px;font-size:12.5px;white-space:nowrap">English</button>
+        <button type="button" id="lang-btn-2" class="lang-pill-btn" data-target-lang="ru" style="padding:6px 11px;font-size:12.5px;white-space:nowrap">Русский</button>
+      </div>
       <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-pressed="false" aria-label="Koyu tema / Dark mode">🌙</button>
       <a href="teklif-formu.html" class="btn btn-primary" data-tr="Proje Talebi" data-en="Start a Project" data-ru="Обсудить проект">Proje Talebi</a>
       <button class="burger" type="button" aria-label="Menüyü aç" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
