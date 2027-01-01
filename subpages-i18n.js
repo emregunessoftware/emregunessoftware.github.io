@@ -101,7 +101,19 @@
     'Hemen ara: 0534 350 36 30': { en: 'Call now: +90 534 350 36 30', ru: 'Позвонить: +90 534 350 36 30' },
     '0534 350 36 30 numarasını arayın': { en: 'Call +90 534 350 36 30', ru: 'Позвонить по номеру +90 534 350 36 30' },
     'WhatsApp üzerinden 0534 350 36 30 numarasına yazın (yeni sekme)': { en: 'Message +90 534 350 36 30 on WhatsApp (new tab)', ru: 'Написать в WhatsApp на +90 534 350 36 30 (новая вкладка)' },
-    'WhatsApp üzerinden 0534 350 36 30 numarasına yazın': { en: 'Message +90 534 350 36 30 on WhatsApp', ru: 'Написать в WhatsApp на +90 534 350 36 30' }
+    'WhatsApp üzerinden 0534 350 36 30 numarasına yazın': { en: 'Message +90 534 350 36 30 on WhatsApp', ru: 'Написать в WhatsApp на +90 534 350 36 30' },
+    'Dil seçimi': { en: 'Language switcher', ru: 'Выбор языка' },
+    'Sipariş paneli önizlemesi': { en: 'Order dashboard preview', ru: 'Превью панели заказов' }
+  };
+
+  const ALT_MAP = {
+    'Alanya Klima Temizliği projesinin gerçek ekranı': { en: 'Live screenshot of the Alanya Klima Temizliği website', ru: 'Скриншот живого сайта Alanya Klima Temizliği' },
+    'Alanya Klima Temizliği web sitesi ana ekran görüntüsü': { en: 'Alanya Klima Temizliği website homepage screenshot', ru: 'Скриншот главной страницы сайта Alanya Klima Temizliği' },
+    'Alanya Ev Temizlik projesinin gerçek ekranı': { en: 'Live screenshot of the Alanya Ev Temizlik website', ru: 'Скриншот живого сайта Alanya Ev Temizlik' },
+    'Eliva Moss projesinin gerçek ekranı': { en: 'Live screenshot of the Eliva Moss website', ru: 'Скриншот живого сайта Eliva Moss' },
+    'Eliva Moss web sitesi ana ekran görüntüsü': { en: 'Eliva Moss website homepage screenshot', ru: 'Скриншот главной страницы сайта Eliva Moss' },
+    'Trendyol mobil uygulaması mağaza ekran görüntüsü': { en: 'Trendyol mobile app official store screenshot', ru: 'Официальный скриншот мобильного приложения Trendyol из магазина' },
+    'Trendyol uygulamasının resmî mağaza görseli; mobil deneyim örneği': { en: 'Official store screenshot of the Trendyol app; mobile UX reference', ru: 'Официальный скриншот приложения Trendyol из магазина; пример мобильного UX' }
   };
 
   // Complete exact-text dictionary for every shared & subpage text node across the 18 pages
@@ -112,6 +124,8 @@
     'Yazılım Geliştirici & Dijital Reklam Uzmanı. Türkiye ve dünya genelinde her sektör için web, mobil, yapay zeka ve reklam çözümleri.': ['Software Developer & Digital Advertising Specialist. Web, mobile, AI, and ad solutions for businesses in Türkiye and worldwide.', 'Разработчик ПО и специалист по цифровой рекламе. Веб, мобайл, ИИ и реклама для бизнеса в Турции и по всему миру.'],
     '© 2027 Emre Güneş Digital. Tüm hakları saklıdır.': ['© 2027 Emre Güneş Digital. All rights reserved.', '© 2027 Emre Güneş Digital. Все права защищены.'],
     'Yazılım · Tasarım · Dijital reklam': ['Software · Web Design · Digital Advertising', 'Разработка ПО · Веб-дизайн · Цифровая реклама'],
+    'Yazılım Geliştirici · Dijital Reklam Uzmanı': ['Software Developer · Digital Advertising Specialist', 'Разработчик ПО · Специалист по цифровой рекламе'],
+    'Alanya Rehberleri': ['Alanya Guides', 'Гиды по Аланье'],
     'Hizmetler': ['Services', 'Услуги'],
     'Hakkımızda': ['About', 'О нас'],
     'İletişim': ['Contact', 'Контакты'],
@@ -383,6 +397,10 @@
     '1. Çok Dilli Proje Vitrini (TR / EN / RU)': ['1. Multilingual Project Showcase (TR / EN / RU)', '1. Многоязычный сайт проектов (TR / EN / RU)'],
     'Devam eden ve tamamlanan projelerinizi, daire tiplerini ve konum avantajlarını telefonda kusursuz açılan lüks bir kurumsal sitede sergiliyoruz.': ['Showcase active and completed projects, floor plans, and locations in a fast, polished multilingual website.', 'Презентация строящихся и готовых объектов, планировок и локаций на быстром многоязычном сайте.'],
     '2. Google Arama & Haritalar Üst Sıra': ['2. Google Search & Maps Visibility', '2. Видимость в Google Поиске и Картах'],
+    'Alanya\'da daire, villa veya inşaat firması arayan gerçek alıcıların karşısına ilk sırada çıkmanız için Google Ads ve Haritalar kurulumunu yapıyoruz.': ['We set up Google Ads and Google Maps so real buyers searching for apartments, villas, or developers in Alanya find you first.', 'Настраиваем Google Ads и Google Карты, чтобы реальные покупатели квартир и вилл в Аланье находили вашу компанию первыми.'],
+    'Keşif': ['Discovery', 'Охват'],
+    'İlgi': ['Interest', 'Интерес'],
+    'Haritalar': ['Maps', 'Карты'],
     '3. Instagram & AI Tanıtım Videoları': ['3. Instagram & AI Promo Videos', '3. Instagram и ИИ-промо видео'],
     'Yerli ve yabancı yatırımcıya yönelik hedefli Meta reklamları ve 7/24 otomatik WhatsApp ön karşılama sistemiyle hiçbir alıcıyı kaçırmazsınız.': ['Targeted Meta ads for domestic and international buyers paired with fast WhatsApp greeting flows.', 'Таргетированная реклама Meta на локальных и зарубежных покупателей + быстрые ответы в WhatsApp.'],
     '4. Yüz Yüze Alanya Desteği': ['4. Direct Local Support in Alanya', '4. Прямая поддержка в Аланье'],
@@ -752,10 +770,24 @@
     });
   }
 
+  function updateAltTexts(lang) {
+    document.querySelectorAll('img[alt]').forEach(img => {
+      if (img.dataset.altOrig === undefined) {
+        img.dataset.altOrig = img.getAttribute('alt') || '';
+      }
+      const orig = img.dataset.altOrig;
+      const hit = ALT_MAP[orig];
+      if (!hit) return;
+      if (lang === 'tr') img.setAttribute('alt', orig);
+      else if (hit[lang]) img.setAttribute('alt', hit[lang]);
+    });
+  }
+
   function applyAll(lang) {
     applyHeroOverrides(lang);
     translateTextNodes(lang);
     updateAriaLabels(lang);
+    updateAltTexts(lang);
     updateSeoMeta(lang);
   }
 

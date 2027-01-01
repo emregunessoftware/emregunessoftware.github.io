@@ -154,8 +154,8 @@
     }
 
     document.querySelectorAll('[data-tr][data-en]').forEach(el => {
-      if (lang === 'ru' && el.dataset.ru !== undefined) {
-        el.textContent = el.dataset.ru;
+      if (lang === 'ru') {
+        el.textContent = el.dataset.ru !== undefined ? el.dataset.ru : el.dataset.en;
       } else if (lang === 'en') {
         el.textContent = el.dataset.en;
       } else {
@@ -164,8 +164,8 @@
     });
 
     document.querySelectorAll('[data-tr-html][data-en-html]').forEach(el => {
-      if (lang === 'ru' && el.dataset.ruHtml !== undefined) {
-        el.innerHTML = el.dataset.ruHtml;
+      if (lang === 'ru') {
+        el.innerHTML = el.dataset.ruHtml !== undefined ? el.dataset.ruHtml : el.dataset.enHtml;
       } else if (lang === 'en') {
         el.innerHTML = el.dataset.enHtml;
       } else {
@@ -183,15 +183,34 @@
       }
     });
 
-    // Update WhatsApp prefilled links for TR / EN / RU
-    const waMsg = lang === 'ru'
-      ? 'Здравствуйте, Эмре! Пишу с вашего сайта emregunesdigital.com.tr.'
-      : (lang === 'en'
-        ? 'Hello Emre, I am reaching out from your website emregunesdigital.com.tr.'
-        : 'Merhaba Emre Bey, web sitenizden ulaşıyorum.');
+    // Update only generic WhatsApp links; preserve page/topic-specific WhatsApp messages and #wa-send
+    const genericWa = {
+      tr: 'Merhaba Emre Bey, web sitenizden ulaşıyorum.',
+      en: 'Hello Emre, I am reaching out from your website emregunesdigital.com.tr.',
+      ru: 'Здравствуйте, Эмре! Пишу с вашего сайта emregunesdigital.com.tr.'
+    };
+    const topicWaMap = [
+      { match: /web sitesi/i, en: 'Hello Emre, I would like information about building a business website.', ru: 'Здравствуйте, Эмре! Хочу узнать о создании сайта для бизнеса.' },
+      { match: /google harita|haritam|askıya/i, en: 'Hello Emre, I need help with Google Maps setup / verification.', ru: 'Здравствуйте, Эмре! Нужна помощь с настройкой или восстановлением Google Карт.' },
+      { match: /instagram/i, en: 'Hello Emre, I would like information about Instagram ad management.', ru: 'Здравствуйте, Эмре! Интересует настройка рекламы в Instagram.' },
+      { match: /inşaat|emlak/i, en: 'Hello Emre, I would like information about real estate / construction website and ads.', ru: 'Здравствуйте, Эмре! Интересует сайт и реклама для недвижимости / строительства.' },
+      { match: /otel|spa|esnaf|müşteri/i, en: 'Hello Emre, I would like a free 15-minute marketing review for my business.', ru: 'Здравствуйте, Эмре! Хочу получить бесплатный 15-минутный разбор для моего бизнеса.' },
+      { match: /hizmetleriniz|bilgi almak/i, en: genericWa.en, ru: genericWa.ru }
+    ];
     document.querySelectorAll('a[href^="https://wa.me/905343503630?text="]').forEach(a => {
-      if (a.id === 'wa-send') return; // teklif-formu.js manages #wa-send
-      a.href = 'https://wa.me/905343503630?text=' + encodeURIComponent(waMsg);
+      if (a.id === 'wa-send' || a.id === 'project-quote') return;
+      if (a.dataset.waOrigHref === undefined) {
+        a.dataset.waOrigHref = a.href;
+      }
+      if (lang === 'tr') {
+        a.href = a.dataset.waOrigHref;
+        return;
+      }
+      let origText = '';
+      try { origText = decodeURIComponent(a.dataset.waOrigHref.split('text=')[1] || ''); } catch (e) {}
+      const topic = topicWaMap.find(item => item.match.test(origText));
+      const msg = topic ? topic[lang] : genericWa[lang];
+      a.href = 'https://wa.me/905343503630?text=' + encodeURIComponent(msg);
     });
 
     // Preserve unique per-page <title>
@@ -235,10 +254,10 @@
     applyTheme(resolveInitialTheme(), false);
     ensureUniformLangSwitcher();
 
-    const params = new URLSearchParams(location.search);
-    const qLang = (params.get('lang') || '').toLowerCase();
+    // Never overwrite saved user preference in localStorage during passive load or browser Back/Forward;
+    // only explicit clicks on TR / EN / RU persist to localStorage.
     const initialLang = detectLang();
-    applyLang(initialLang, VALID_LANGS.includes(qLang), false);
+    applyLang(initialLang, false, false);
 
     const themeBtn = document.getElementById('theme-toggle-btn');
     if (themeBtn && !themeBtn.dataset.egBound) {

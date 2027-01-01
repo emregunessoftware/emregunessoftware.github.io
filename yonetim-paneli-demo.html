@@ -9,13 +9,13 @@
 <link rel="canonical" href="https://emregunesdigital.com.tr/yonetim-paneli-demo.html">
 <link rel="icon" type="image/jpeg" href="images/emre-profile.jpg?v=3">
 <link rel="stylesheet" href="service-pages.css">
-<link rel="stylesheet" href="theme.css?v=20270119">
+<link rel="stylesheet" href="theme.css?v=20270120">
 <link rel="stylesheet" href="content-pages.css">
-<script src="lang-auto.js?v=20270119" defer></script>
-<script src="subpages-i18n.js?v=20270119" defer></script>
-<script src="navigation.js?v=20270119" defer></script>
+<script src="lang-auto.js?v=20270120" defer></script>
+<script src="subpages-i18n.js?v=20270120" defer></script>
+<script src="navigation.js?v=20270120" defer></script>
 <script src="order-demo.js" defer></script>
-<link rel="stylesheet" href="dark-mode.css?v=20270119">
+<link rel="stylesheet" href="dark-mode.css?v=20270120">
 </head>
 <body>
 <header>
@@ -39,7 +39,7 @@
 <main class="detail-main content-page">
   <section class="detail-hero">
     <div class="wrap">
-      <nav class="detail-breadcrumb" aria-label="İçerik yolu"><a href="/" data-tr="Ana sayfa" data-en="Home" data-tr="Ana sayfa" data-en="Home" data-ru="Главная">Ana sayfa</a><span aria-hidden="true">/</span><span data-tr="Canlı Yönetim Paneli Demosu" data-en="Live Admin Panel Demo">Canlı Yönetim Paneli Demosu</span></nav>
+      <nav class="detail-breadcrumb" aria-label="İçerik yolu"><a href="/" data-tr="Ana sayfa" data-en="Home" data-ru="Главная">Ana sayfa</a><span aria-hidden="true">/</span><span data-tr="Canlı Yönetim Paneli Demosu" data-en="Live Admin Panel Demo" data-ru="Демо панели управления">Canlı Yönetim Paneli Demosu</span></nav>
       <div class="detail-copy">
         <div class="eyebrow" data-tr="Özel Yazılım · Canlı Demo" data-en="Custom Software · Live Demo">Özel Yazılım · Canlı Demo</div>
         <h1 data-tr="Bir paneli kullanarak keşfedin." data-en="Try a live management panel." data-tr-html="Bir paneli kullanarak keşfedin." data-en-html="Explore a live admin dashboard demo." data-ru-html="Протестируйте демо панели управления.">Bir paneli kullanarak keşfedin.</h1>
@@ -51,26 +51,26 @@
     <div class="wrap">
       <div class="demo-panel" id="order-demo">
         <div class="demo-top">
-          <div><div class="eyebrow" data-tr="CANLI ARAYÜZ DEMOSU" data-en="LIVE INTERACTIVE DEMO">CANLI ARAYÜZ DEMOSU</div><h2 data-tr="Sipariş &amp; Müşteri Çalışma Alanı" data-en="Order &amp; Client Workspace">Sipariş &amp; Müşteri Çalışma Alanı</h2></div>
-          <button type="button" class="btn btn-ghost" id="demo-reset" data-tr="Örnek verileri sıfırla" data-en="Reset sample data">Örnek verileri sıfırla</button>
+          <div><div class="eyebrow" data-tr="CANLI ARAYÜZ DEMOSU" data-en="LIVE INTERACTIVE DEMO" data-ru="ИНТЕРАКТИВНОЕ ДЕМО">CANLI ARAYÜZ DEMOSU</div><h2 data-tr="Sipariş &amp; Müşteri Çalışma Alanı" data-en="Order &amp; Client Workspace" data-ru="Заказы и клиенты">Sipariş &amp; Müşteri Çalışma Alanı</h2></div>
+          <button type="button" class="btn btn-ghost" id="demo-reset" data-tr="Örnek verileri sıfırla" data-en="Reset sample data" data-ru="Восстановить примеры">Örnek verileri sıfırla</button>
         </div>
         <div class="demo-stats" aria-live="polite">
-          <div><span data-tr="Toplam sipariş" data-en="Total orders">Toplam sipariş</span><strong id="demo-total">3</strong></div>
-          <div><span data-tr="Devam eden" data-en="Active">Devam eden</span><strong id="demo-active">2</strong></div>
-          <div><span data-tr="Örnek toplam tutar" data-en="Total volume">Örnek toplam tutar</span><strong id="demo-amount">₺26.250</strong></div>
+          <div><span data-tr="Toplam sipariş" data-en="Total orders" data-ru="Всего заказов">Toplam sipariş</span><strong id="demo-total">3</strong></div>
+          <div><span data-tr="Devam eden" data-en="Active" data-ru="В работе">Devam eden</span><strong id="demo-active">2</strong></div>
+          <div><span data-tr="Örnek toplam tutar" data-en="Total volume" data-ru="Общая сумма заказов">Örnek toplam tutar</span><strong id="demo-amount">₺26.250</strong></div>
         </div>
         <form id="demo-form" class="demo-form">
-          <label><span data-tr="Örnek işletme" data-en="Sample client">Örnek işletme</span><select id="demo-customer"><option value="A">Örnek İşletme A</option><option value="B">Örnek İşletme B</option><option value="C">Örnek İşletme C</option></select></label>
-          <label><span data-tr="Tutar (TL)" data-en="Amount (TRY)">Tutar (TL)</span><input id="demo-price" type="number" min="1" max="1000000" step="0.01" required value="3500"></label>
-          <button class="btn btn-primary" type="submit" data-tr="Örnek sipariş ekle" data-en="Add sample order">Örnek sipariş ekle</button>
+          <label><span data-tr="Örnek işletme" data-en="Sample client" data-ru="Клиент для примера">Örnek işletme</span><select id="demo-customer"><option value="A" data-tr="Örnek İşletme A" data-en="Sample Client A" data-ru="Клиент A">Örnek İşletme A</option><option value="B" data-tr="Örnek İşletme B" data-en="Sample Client B" data-ru="Клиент B">Örnek İşletme B</option><option value="C" data-tr="Örnek İşletme C" data-en="Sample Client C" data-ru="Клиент C">Örnek İşletme C</option></select></label>
+          <label><span data-tr="Tutar (TL)" data-en="Amount (TRY)" data-ru="Сумма (₺)">Tutar (TL)</span><input id="demo-price" type="number" min="1" max="1000000" step="0.01" required value="3500"></label>
+          <button class="btn btn-primary" type="submit" data-tr="Örnek sipariş ekle" data-en="Add sample order" data-ru="Добавить тестовый заказ">Örnek sipariş ekle</button>
         </form>
         <div class="demo-filters">
-          <label><span data-tr="Sipariş veya müşteri ara" data-en="Search order or client">Sipariş veya müşteri ara</span><input type="search" id="demo-search" maxlength="80"></label>
-          <label><span data-tr="Durum filtresi" data-en="Status filter">Durum filtresi</span><select id="demo-filter"><option value="all" data-tr="Tümü" data-en="All">Tümü</option><option value="new" data-tr="Yeni" data-en="New">Yeni</option><option value="active" data-tr="İşlemde" data-en="In Progress">İşlemde</option><option value="done" data-tr="Tamamlandı" data-en="Completed">Tamamlandı</option></select></label>
+          <label><span data-tr="Sipariş veya müşteri ara" data-en="Search order or client" data-ru="Поиск по заказу или клиенту">Sipariş veya müşteri ara</span><input type="search" id="demo-search" maxlength="80"></label>
+          <label><span data-tr="Durum filtresi" data-en="Status filter" data-ru="Фильтр по статусу">Durum filtresi</span><select id="demo-filter"><option value="all" data-tr="Tümü" data-en="All" data-ru="Все">Tümü</option><option value="new" data-tr="Yeni" data-en="New" data-ru="Новый">Yeni</option><option value="active" data-tr="İşlemde" data-en="In Progress" data-ru="В работе">İşlemde</option><option value="done" data-tr="Tamamlandı" data-en="Completed" data-ru="Завершён">Tamamlandı</option></select></label>
         </div>
         <div class="demo-table-wrap" role="region" aria-label="Örnek sipariş tablosu" tabindex="0">
           <table class="demo-table">
-            <thead><tr><th scope="col" data-tr="Sipariş" data-en="Order">Sipariş</th><th scope="col" data-tr="Müşteri" data-en="Client">Müşteri</th><th scope="col" data-tr="Tutar" data-en="Amount">Tutar</th><th scope="col" data-tr="Durum" data-en="Status">Durum</th></tr></thead>
+            <thead><tr><th scope="col" data-tr="Sipariş" data-en="Order" data-ru="Заказ">Sipariş</th><th scope="col" data-tr="Müşteri" data-en="Client" data-ru="Клиент">Müşteri</th><th scope="col" data-tr="Tutar" data-en="Amount" data-ru="Сумма">Tutar</th><th scope="col" data-tr="Durum" data-en="Status" data-ru="Статус">Durum</th></tr></thead>
             <tbody id="demo-rows"></tbody>
           </table>
         </div>
@@ -80,8 +80,8 @@
   </section>
   <section class="detail-bottom">
     <div class="wrap"><div class="detail-bottom-inner">
-      <div><h2 data-tr="İşletmenize özel yönetim paneli kuralım." data-en="Let’s build a custom panel for your business.">İşletmenize özel yönetim paneli kuralım.</h2><p data-tr="WhatsApp bildirimleri, kullanıcı yetkileri ve veritabanı bağlantısıyla tam size özel sistemler." data-en="With WhatsApp alerts, role permissions, and database integrations tailored to your workflow.">WhatsApp bildirimleri, kullanıcı yetkileri ve veritabanı bağlantısıyla tam size özel sistemler.</p></div>
-      <a class="btn btn-primary" href="teklif-formu.html?services=yazilim,entegrasyon" data-tr="Proje Talebi Gönder →" data-en="Request Custom Build →">Proje Talebi Gönder →</a>
+      <div><h2 data-tr="İşletmenize özel yönetim paneli kuralım." data-en="Let’s build a custom panel for your business." data-ru="Создадим панель управления для вашего бизнеса">İşletmenize özel yönetim paneli kuralım.</h2><p data-tr="WhatsApp bildirimleri, kullanıcı yetkileri ve veritabanı bağlantısıyla tam size özel sistemler." data-en="With WhatsApp alerts, role permissions, and database integrations tailored to your workflow." data-ru="Настроим уведомления в WhatsApp, права доступа и подключение к базе данных с учётом ваших задач.">WhatsApp bildirimleri, kullanıcı yetkileri ve veritabanı bağlantısıyla tam size özel sistemler.</p></div>
+      <a class="btn btn-primary" href="teklif-formu.html?services=yazilim,entegrasyon" data-tr="Proje Talebi Gönder →" data-en="Request Custom Build →" data-ru="Оставить заявку →">Proje Talebi Gönder →</a>
     </div></div>
   </section>
 </main>
