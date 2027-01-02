@@ -123,7 +123,7 @@
   </div>
 
   <div class="footer">
-    Son derleme: 02.01.2027 04:07 · Ortak Repo: <code>emre-2027-ortak-sistem</code> · 0 Şifre · 0 TC · 0 Pasaport · Herhangi bir seviyeye tıkla, yan yana karşılaştır.
+    Son derleme: 02.01.2027 04:09 · Ortak Repo: <code>emre-2027-ortak-sistem</code> · 0 Şifre · 0 TC · 0 Pasaport · Herhangi bir seviyeye tıkla, yan yana karşılaştır.
   </div>
 </div>
 
@@ -140,7 +140,8 @@ const STOP = new Set([
   'genclik','antalya','turkiye','dernegi','together','belediyesi','uluslararasi','dijital',
   'teknik','gonulluluk','basvuru','egitimi','projesi','calisma','ziyareti','hibeli',
   'vizesiz','schengen','burs','bursu','destek','teklifi','tam','yeni','2026','2028',
-  'open','source','summer','school','diversity','scholarship','fellowship','fund','lfx'
+  'open','source','summer','school','diversity','scholarship','fellowship','fund','lfx',
+  'eye','host','inquiry','studio','agency','yazilim','gun','uzun','donem','medya','proje'
 ]);
 function tokens(s) {
   return (s || '').toLowerCase()
@@ -149,22 +150,40 @@ function tokens(s) {
     .filter(w => w.length >= 3 && !STOP.has(w));
 }
 
-function isSharedInBucket(name, otherBucketToks) {
-  const t = tokens(name);
-  if (!t.length) return false;
-  return otherBucketToks.some(o => {
-    let hit = 0;
-    for (const w of t) if (o.has(w)) hit++;
-    if (t.length === 1) return hit === 1;
-    if (hit >= 2) return true;
-    return hit === 1 && t.some(w => w.length >= 7 && o.has(w));
-  });
+// Strict 1-to-1 matching: Emre's ORTAK count ALWAYS equals Osman's ORTAK count in every level!
+function pairOneToOne(eArr, tArr) {
+  const eToks = eArr.map(x => new Set(tokens(x.name)));
+  const tToks = tArr.map(x => new Set(tokens(x.name)));
+  const pairs = [];
+  for (let i = 0; i < eArr.length; i++) {
+    for (let j = 0; j < tArr.length; j++) {
+      let hit = 0, strong = false;
+      for (const w of eToks[i]) {
+        if (tToks[j].has(w)) {
+          hit++;
+          if (w.length >= 6) strong = true;
+        }
+      }
+      const minLen = Math.min(eToks[i].size, tToks[j].size);
+      if ((minLen === 1 && hit === 1) || hit >= 2 || (hit === 1 && strong)) {
+        pairs.push({ i, j, score: hit * 10 + (strong ? 5 : 0) });
+      }
+    }
+  }
+  pairs.sort((a, b) => b.score - a.score);
+  const usedE = new Set(), usedT = new Set();
+  for (const p of pairs) {
+    if (!usedE.has(p.i) && !usedT.has(p.j)) {
+      usedE.add(p.i);
+      usedT.add(p.j);
+    }
+  }
+  return { usedE, usedT };
 }
 
-function renderList(arr, otherBucketItems) {
+function renderPairedList(arr, usedSet) {
   if (!arr.length) return '<div class="it" style="color:#9ca3af">Bu seviyede henüz kayıt yok.</div>';
-  const otherToks = otherBucketItems.map(x => new Set(tokens(x.name)));
-  const enriched = arr.map(x => ({ ...x, shared: isSharedInBucket(x.name, otherToks) }));
+  const enriched = arr.map((x, idx) => ({ ...x, shared: usedSet.has(idx) }));
   enriched.sort((a, b) => Number(b.shared) - Number(a.shared));
   return enriched.map(x => `
     <div class="it" style="${x.shared ? 'border-color:rgba(16,185,129,0.28)' : 'border-color:rgba(251,191,36,0.35)'}">
@@ -189,7 +208,9 @@ LEVELS.forEach(lv => {
   el.style.borderLeft = '4px solid ' + lv.color;
   const ec = lv.emre_items.length;
   const tc = lv.temel_items.length;
-  const diffTxt = ec === tc ? 'Eşit ✅' : (ec > tc ? `Emre +${ec - tc} önde` : `Osman +${tc - ec} önde`);
+  const { usedE, usedT } = pairOneToOne(lv.emre_items, lv.temel_items);
+  const ortakCnt = usedE.size;
+  const diffTxt = `🤝 ${ortakCnt} Ortak · ` + (ec === tc ? 'Eşit ✅' : (ec > tc ? `Emre +${ec - tc}` : `Osman +${tc - ec}`));
 
   el.innerHTML = `
     <button class="ebtn" type="button" onclick="document.getElementById('lv-${lv.id}').classList.toggle('open')">
@@ -209,8 +230,8 @@ LEVELS.forEach(lv => {
     </button>
     <div class="elist">
       <div class="col2">
-        <div class="col"><h4 style="color:var(--emre)">👤 Emre Güneş (${ec})</h4>${renderList(lv.emre_items, lv.temel_items)}</div>
-        <div class="col"><h4 style="color:var(--osman)">👤 Muhammet (Osman) Temel (${tc})</h4>${renderList(lv.temel_items, lv.emre_items)}</div>
+        <div class="col"><h4 style="color:var(--emre)">👤 Emre Güneş (${ec} · ${ortakCnt} Ortak)</h4>${renderPairedList(lv.emre_items, usedE)}</div>
+        <div class="col"><h4 style="color:var(--osman)">👤 Muhammet (Osman) Temel (${tc} · ${ortakCnt} Ortak)</h4>${renderPairedList(lv.temel_items, usedT)}</div>
       </div>
     </div>
   `;
